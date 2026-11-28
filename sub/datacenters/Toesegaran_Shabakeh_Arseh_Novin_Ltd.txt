@@ -1,7 +1,7 @@
-trojan://tjhh7wij-1qd8-26g1-qktj-ibtrvhvub042@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://9wxl3730-8ka7-8x9y-cx2y-dii8qusrueon@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://vhsbnbuk-ghfh-sgr7-ut3y-5gy0f2cx6eob@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://3wxut42d-ndm8-qhgp-ooea-y5et43r67mrw@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://uu8v6csl-eb3g-2tgv-bcch-jx6nvy3pbema@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://lbdkfuku-cd9v-vyz5-vohe-jaz27jzzn1dm@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://ca39b355-b488-9297-918f-9d011d075ba2@185.209.42.72:2084?type=xhttp&security=reality&sni=www.aparat.com&fp=chrome&pbk=yeEgcP0ehhicUQZdFGJBhLuU3wsEMSRyg8l2voakZBs&sid=2f567c6d#IR 🇮🇷 ┇ VLESS-XHTTP-RLT - Toesegaran Shabakeh Arseh Novin Ltd ┇ 185.209.42.72
 vless://7b5fec7a-c221-4054-835e-cc4620fff2ad@185.228.59.54:443?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Toesegaran Shabakeh Arseh Novin Ltd ┇ 185.228.59.54
-trojan://yotrawl9-pa2s-ls70-7sir-zdj09y3ibjjx@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://vllyuwm0-qwmf-w7ns-od1f-o76tjvzi3yya@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://rvo0nmu0-dg9j-zblb-zibs-xmoxpb80bmr0@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://ci1t6v5z-ictj-ai23-6bb4-3r6dyzcvnoff@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

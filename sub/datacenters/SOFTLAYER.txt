@@ -1,7 +1,7 @@
-trojan://7f0xg8cb-6lya-gfhd-dkv2-d00q5g2d22p4@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://xcmyf04o-64bl-8d8z-imrd-yztdch0n35y9@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://fsl9vtl7-f9wc-1sz9-wsla-f0f8qmdp7axk@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3NGNmN2dzWEpnZDlaNE1BVzQyTA@169.62.109.140:8389#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - SOFTLAYER ┇ 169.62.109.140
+trojan://oc05v7qs-pp7t-47wr-is60-i9qap7k1qmg0@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://1o8d450d-xa3y-c14b-aupa-t6pop2b2fewt@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://3mftbg30-oici-rv1q-ofk9-7bkc934cbhrg@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3RDRHWU5EYUZ5NGVlYmU0N3R2Rg@169.38.107.52:8389#IN 🇮🇳 ┇ SHADOWSOCKS-TCP-NTLS - SOFTLAYER ┇ 169.38.107.52
-trojan://nbb09ecf-8whl-cxho-mo78-vlrcvsk5xe9j@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://hg5tursh-zup2-bi5n-ie8m-zay8r3mx30bb@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3NGNmN2dzWEpnZDlaNE1BVzQyTA@169.62.109.140:8389#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - SOFTLAYER ┇ 169.62.109.140
+trojan://xgs267ze-c24u-fh1f-41co-du8s2k4auo8f@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://iq37xe18-gzmc-h6mi-6npi-c7i261jb8rqc@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

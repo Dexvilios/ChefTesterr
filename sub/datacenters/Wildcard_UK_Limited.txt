@@ -1,6 +1,6 @@
-trojan://ur55x8te-drlh-rx0l-kikp-xqtuwyrt3foz@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://owfuzwly-kj72-ti6k-ubtr-v556vbo1rjeb@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://i75vtuwe-k80o-3aoo-kgwj-cb1q7hyp195a@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://81fz8lma-sivb-zmt9-9j5q-8xxp7fpmduuw@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://z3lzhzp7-a4kg-ap8z-ypxg-hssj7jzn13fn@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://xonvn678-veot-fk33-yfuh-73ndzdb38uzm@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://088472ec-700f-4735-9201-8cf6a73f0851@makefree.internet.000.pe:25885?type=tcp&security=tls&sni=makefree.internet.000.pe&fp=random&flow=xtls-rprx-vision#GB 🇬🇧 ┇ VLESS-TCP-TLS - Wildcard UK Limited ┇ 185.27.134.24
-trojan://oudc5rxu-b2qg-3ukb-hl15-hbht8j3clkkw@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://mhapsslh-5kps-dwcg-rnuu-yepbfggf14ih@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://y1rqom2l-r41c-c41x-42zg-hhylqoddorij@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://1c44qe38-9add-i5cm-m3nv-ihpgg4lig0i0@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

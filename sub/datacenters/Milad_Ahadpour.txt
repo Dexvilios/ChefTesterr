@@ -1,7 +1,7 @@
-trojan://fchomktj-oxai-son6-zras-j9xcprc72xwm@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://bipgpq56-fikx-140v-ql90-2eh1iojo66b3@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://odtxcear-vo19-ociy-e09i-ped80x25q3l1@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://a2816850-dbff-4f1c-a18a-559079c5fcad@iran.powerpanel.space:443?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Milad Ahadpour ┇ 185.215.229.79
+trojan://gw5t18v8-h2fp-iolp-ei7u-ame0tm5ykgv9@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://y52luoag-4ia2-hket-k4yj-45nt4t4pe89m@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://v9etpsrn-gxsx-sbhc-lv3x-3o2wkoyxppjb@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://c9312e8b-28db-4c47-a968-3656a25a4173@ir2f2.artativa.ir:1320?type=tcp&security=reality&sni=soft98.ir&fp=chrome&flow=xtls-rprx-vision&pbk=KZLp_cZajilUYAQ8guKDfeG_gJWKhqBV3d3ZL23PwDk&sid=9995846367252a27#IR 🇮🇷 ┇ VLESS-TCP-RLT - Milad Ahadpour ┇ 185.215.229.164
-trojan://nar1qi9e-n7gv-kim1-6l8r-kvbrc9gy3kkj@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://vof1wg58-dily-rf6g-mz54-q0r1vz8jbz08@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://a2816850-dbff-4f1c-a18a-559079c5fcad@iran.powerpanel.space:443?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Milad Ahadpour ┇ 185.215.229.79
+trojan://h0m10qh1-e0nq-0wej-k3x0-g93osx2hwx3n@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://mtu277rz-4tfr-lifs-gk70-nzrmejvnag3v@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,12 +1,12 @@
-trojan://ib4iyida-2iiv-rsra-deyh-tnn85abi3dn1@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://ow8gdnrr-nb51-uh8r-mk06-iwv7xc8nr3gk@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://hzugse7d-d3ar-puab-alyd-jpslzcnkn78i@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://rc2q9reh-kogv-6ix8-etx8-8sw61fjq0xuy@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://poztsb60-u16h-yc94-clhv-ac2tcxsp04kq@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://s3yo174e-qv9u-zibu-9jkh-ji2tacwtr029@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://0098262c-48dc-49f0-874d-599d78474453@78.157.42.130:48837?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Dade Samane Fanava Company (PJS) ┇ 78.157.42.130
+vless://0292e6d7-2c8c-4404-b980-04a0b8365028@ge03bot.joyboy03.shop:47561?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Dade Samane Fanava Company (PJS) ┇ 78.157.40.106
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtVExTIC0gRGFkZSBTYW1hbmUgRmFuYXZhIENvbXBhbnkgKFBKUykgXHUyNTA3IDc4LjE1Ny42MC43MiIsImFkZCI6ImFsMS52aXBzaXRlMi50b3AiLCJwb3J0IjoyMDUyLCJpZCI6ImQ3Y2U3NDNjLTc2YWQtNDE1OC1iMmYwLTFjNTljMDM5M2ExMiIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6ImFsbWFuMS5yZW5kYWkuaXIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJhbG1hbjEucmVuZGFpLmlyIn0
 vless://7d4d9b64-a44e-4b5c-9343-7081586929ad@78.157.32.99:18044?type=ws&security=none&path=/ALMAS1#IR 🇮🇷 ┇ VLESS-WS-NTLS - Dade Samane Fanava Company (PJS) ┇ 78.157.32.99
 vless://90b3475a-d8c8-451b-a906-2d84bd8714cf@78.157.60.153:443?type=tcp&security=tls&sni=lolo.w3school.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-TCP-TLS - Dade Samane Fanava Company (PJS) ┇ 78.157.60.153
-vless://0292e6d7-2c8c-4404-b980-04a0b8365028@ge03bot.joyboy03.shop:47561?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Dade Samane Fanava Company (PJS) ┇ 78.157.40.106
-vless://0098262c-48dc-49f0-874d-599d78474453@78.157.42.130:48837?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Dade Samane Fanava Company (PJS) ┇ 78.157.42.130
 vless://90b3475a-d8c8-451b-a906-2d84bd8714cf@78.157.61.72:443?type=tcp&security=tls&sni=smyker-shop.myket.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-TCP-TLS - Dade Samane Fanava Company (PJS) ┇ 78.157.61.72
 vless://90b3475a-d8c8-451b-a906-2d84bd8714cf@78.157.60.193:2054?type=xhttp&security=tls&path=/&sni=par-dish-5123.myket.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Dade Samane Fanava Company (PJS) ┇ 78.157.60.193
-trojan://qsc16jen-yaoi-3v53-4c2b-4e5o6hm7vdvd@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://56xws1gd-h6jk-icae-dk06-vb4k466awxj4@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://ikhmce9p-hrmg-crc6-xine-wxvsfido4evp@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://i336q810-qlxy-h9ki-f9h4-lw20kbqqtdg3@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

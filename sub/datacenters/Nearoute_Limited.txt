@@ -1,6 +1,6 @@
-trojan://gh5vj7rw-95s2-l858-lvcc-nq603pzmmn9i@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://fiezxyt7-ozw5-lu06-qq28-onb8zyiu2kvw@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://74dx48mc-ikd0-5urh-77d6-tvbdcz24x205@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-trojan://d9064589-74af-432a-9390-5d8a9da281bf@sclass-c2.catcat321.com:20051?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - Nearoute Limited ┇ 157.254.38.210
-trojan://yh5hgvky-sxul-ht21-3w6f-mtd4rkg7onvm@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://fckzrwxw-d8er-laml-o1oe-mjzwro1rn914@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://97wtihn7-wz5d-xyhd-jef8-j83e3ux1dj9z@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://oev2076u-ii9j-u9jy-skjl-l6zj3aj967i5@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://v91u4jnh-d8qu-7sqb-6eun-58m056oka5nl@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://40a8a71b-91d3-4b63-9907-5e12ad2259c1@sclass-01.catcat321.com:20101?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - Nearoute Limited ┇ 157.254.38.210
+trojan://jdby46hj-qr4e-2ye3-i9un-zq72u0nutpd9@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://vkh66qcd-g7ab-x2oh-o7uw-7pp0j4kme059@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

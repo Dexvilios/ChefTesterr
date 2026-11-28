@@ -1,7 +1,6 @@
-trojan://rh3qwlru-vp39-0m0m-5mih-j4evs3zgd4r8@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://ni7cw21z-ldip-6t55-zlu0-7g7vw2h04tjx@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://spdghv2e-4a5j-nncj-wld3-d0bzly31s4v4@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://284htyjt-qpgm-sydz-crmq-ihnnhjo0vzh0@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://ar9fj7fw-ivqg-6m7z-5y7g-ok7or6wd9xwl@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://2zgybdze-dt81-o45t-z1tw-o71r5r3q8rtr@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://7ce93cef-119d-4cba-9d9d-da0056ba979c@185.200.244.37:443?type=xhttp&security=reality&path=/api/v2/7d94497a&sni=es1.green-tg.com&pbk=EhKlZ3cHsJQRkNH7Qeya0ZeAy5jovCT-H4VNivwPyls&sid=0bf13fb706784403#FR 🇫🇷 ┇ VLESS-XHTTP-RLT - CloudIP LLC ┇ 185.200.244.37
-vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@alsu.deev-guard.ir:1289?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - CloudIP LLC ┇ 79.172.204.133
-trojan://b85fw9t7-6f2e-tme4-kc5j-wb5no2lwx00m@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://t276k8sw-t3dr-8tr3-ohtb-hhvgss0ylhqd@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://ogjwz1qo-l3pg-pxvz-ou89-chqb5wjrlmdi@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://3c4ey44c-jydd-6fqt-k58z-htecqdn7cenp@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

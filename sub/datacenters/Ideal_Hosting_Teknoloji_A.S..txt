@@ -1,6 +1,7 @@
-trojan://5yix9wjj-dxpj-anx5-g21o-xpodvl2vew4d@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://f4njsw35-i7wc-sec9-ucvd-gkcvgcecj5ir@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://scghw7h3-a02z-it9s-230p-q92xhzisnsu3@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://7s129is3-f1rv-hg1t-f1qn-85ans7u926sx@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://r8lvk5sb-5te6-k2y8-j6av-o8a6m7od2lux@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://qjxwihjy-6cvz-ki19-0h5r-v96uq3jld9hj@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://a38f5da6-ce38-4270-9ced-12a4df9b2811@139.28.241.152:443?type=xhttp&security=tls&path=/api-test2&sni=origin2.pd-service.shop&fp=chrome#TR 🇹🇷 ┇ VLESS-XHTTP-TLS - Ideal Hosting Teknoloji A.S. ┇ 139.28.241.152
 vmess://eyJ2IjoiMiIsInBzIjoiVFIgXHVkODNjXHVkZGY5XHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIElkZWFsIEhvc3RpbmcgVGVrbm9sb2ppIEEuUy4gXHUyNTA3IDEzOS4yOC4yNDAuNjgiLCJhZGQiOiIxMzkuMjguMjQwLjY4IiwicG9ydCI6MjA4NiwiaWQiOiJmNjM2MWFmOC1iYjhmLTQ2MDktYmY1ZC0zZmMwZjY4OGY0N2IiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
-trojan://uxaqs2tt-gd79-h17q-wxtc-knmvs09swg8e@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://p26z9enp-u1za-ju8u-huzc-nzvsvk2vd1ch@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://dmw99bdf-iw0x-t5ze-g09v-mf6rgtbdmh6c@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://gwx6uaj3-tdkd-s262-3j5i-36dg5pclvhib@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,7 +1,7 @@
-trojan://xnij1rx9-cq0p-cyw1-x1kk-08g8ik36ohhm@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://rtknix5p-omh4-6f78-uwjt-zf3nlo7bgu24@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://un5y2vh5-a6oh-snv8-wbhh-14et7bgo0m2x@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://4cftkfn7-2tck-4mhe-0esz-1iv3i3ldx50p@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://be0kkm0i-jr2w-85v8-f8xu-55t9vvlxjdqp@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ema5iz49-72s4-n515-zcun-p7jfozxph4dw@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://dns68@66.179.48.88:443?sni=trojan.putata.us.kg&peer=trojan.putata.us.kg&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - AS-PHREESIA-1 ┇ 66.179.48.88
 vless://a3c075ab-51cd-4947-e8a4-aad55e19bec2@66.179.48.46:443?type=ws&security=tls&path=/lzjjj&sni=hy2.xiaozi.cc.ua&fp=chrome#US 🇺🇸 ┇ VLESS-WS-TLS - AS-PHREESIA-1 ┇ 66.179.48.46
-trojan://4s1cbd6i-zmfr-dgld-k66e-sztw64up31z5@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://xd2po7g5-ipq7-u8hs-9449-2v159g7ex3ns@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://hs3dxbnj-r2d1-upqp-50rf-9l1tbnrtvxha@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://rqfbxiwp-9rus-h98l-0icn-e7351qd35p88@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

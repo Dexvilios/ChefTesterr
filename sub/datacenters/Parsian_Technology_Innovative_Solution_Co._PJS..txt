@@ -1,6 +1,6 @@
-trojan://h7jtg43p-jswo-d2wn-4ny9-wjo44eboh2bj@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://spcjk04v-93pp-fl98-rqt9-n23a0c9h94ey@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://nf8y3ser-wi1o-2s3o-i5uq-1ojd5whohzzt@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://t8bze282-wbam-762g-xfhv-749n487t1983@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://1h6rxttp-mnz5-th6b-qrbc-8j0jtjhs1w8q@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://89ywthjp-gww0-le8h-mpxz-lz4503g7ca1i@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpqbTI3TlVfaTB5aUQwbWdjLUdtVkhqQ1lSelN0T3BGUg@tun1.chipsomast.ir:9851#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Parsian Technology Innovative Solution Co., PJS. ┇ 80.249.113.247
-trojan://ut1xrxc3-4r5g-lccx-jnnc-eoldohujlqdm@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://542p2f7z-b26u-kext-95yy-jgyjhgwk9g08@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://mfo1rm4a-wi49-1cd4-vul4-zk2fknla5ozl@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://rn22ysut-raxn-9v20-fu1p-gnfn7ysnz3bt@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

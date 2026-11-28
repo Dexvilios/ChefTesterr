@@ -1,9 +1,9 @@
-trojan://7i3wtlbe-jur1-zmtp-2hew-kq93sb282291@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://8qso6xpk-u5hc-2ooo-l4v9-vtvmgzvex9c7@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://2eepae7p-fk7s-4gv7-zz0q-gmgpbr3vaqu6@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://7hkfzyij-ns0i-1pp4-phda-ilgdr0i1qq11@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://h4mq0s44-ln8y-9r3h-zuz0-p0oynmb7gcta@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://iyvwcrdn-7g9f-6mfq-srsu-i7jchavsnt29@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://slch2024@199.68.156.195:2096?sni=ocost-dy.wmlefl.cc&peer=ocost-dy.wmlefl.cc&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - VISANET ┇ 199.68.156.195
-trojan://dns68@199.68.156.69:443?sni=trojan.putata.us.kg&peer=trojan.putata.us.kg&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - VISANET ┇ 199.68.156.69
 trojan://slch2024@199.68.156.87:2096?sni=ocost-dy.wmlefl.cc&peer=ocost-dy.wmlefl.cc&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - VISANET ┇ 199.68.156.87
 trojan://dns68@199.68.156.68:443?sni=trojan.putata.us.kg&peer=trojan.putata.us.kg&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - VISANET ┇ 199.68.156.68
-trojan://bu24ashe-7a0u-kdof-yo47-9241rjmhn9z8@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://s6dzvfdp-qi00-yidi-t449-x7vmfirurdlc@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://dns68@199.68.156.69:443?sni=trojan.putata.us.kg&peer=trojan.putata.us.kg&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - VISANET ┇ 199.68.156.69
+trojan://7954lv9d-kh5u-8632-dy0u-esa0paa2mmng@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://zvqnmjjk-rziy-0s00-sei3-n80wlzr6byc6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

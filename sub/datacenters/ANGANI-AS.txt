@@ -1,6 +1,6 @@
-trojan://8w0q57dn-g1ki-tmqn-66fe-eey4n2qjb1bk@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://tker6kk2-o15k-tm8q-fke0-3jc7gwekbq3x@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://smggbse7-5iuf-vhxp-lnk0-rwalh0ytbx48@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://t1f664f2-hu4v-fm05-5gnf-wwn8x3awqm3b@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://anzeqa1m-91d8-6t4a-lw9o-c37wadko9u75@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://myu2e3m0-949y-gmg2-ml2k-bmx3psfz5kwb@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@62.12.116.66:989#KE 🇰🇪 ┇ SHADOWSOCKS-TCP-NTLS - ANGANI-AS ┇ 62.12.116.66
-trojan://vrnx28ql-5xcl-lduh-zwgd-g08sbk8gfvie@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://qfc4j8ta-f8za-r08a-mh7j-s3ay0w56og88@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://869xku32-x0e7-mnq0-qpze-b7u8og7fqq4m@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://0nff03sq-tmpq-u4ue-l1e7-hrdo4p8310ad@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

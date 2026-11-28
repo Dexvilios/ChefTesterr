@@ -1,6 +1,6 @@
-trojan://fag3w0z6-glj4-fzio-uu2a-g79j0x7p0k7z@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://cwbybquo-fykl-y57y-hg82-vnhqbae40ou2@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://v21n9lh5-rbvd-0l4a-71y6-2lkh75f0ojq1@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://nfx3rrv5-74tv-jpqi-981n-ensh09fcesub@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://cuu97k12-ckcg-o202-ysvm-hvr10bptdazz@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://5c01sv3w-ry1f-k6k4-byoj-591artsxjjha@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://M2QzYjE1OWQtZTMxMy00YjRmLWIyNDgtOTliZjEwNjQxNzVhOg@zula.ir:80#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Sourena Pardazesh Arya Software co. LLC ┇ 194.50.216.61
-trojan://bkfbfql3-r4s7-7tyw-5x5p-32ldm1wm31vv@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://3ogqc37m-mwtg-bnow-2kq5-ule48hj6j3fw@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://pvs3581c-ul0a-i014-hemv-to14w7rbtcsa@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://zh646pgn-fa2m-vjzo-iekj-8lznttad87om@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

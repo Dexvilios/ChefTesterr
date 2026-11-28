@@ -1,7 +1,8 @@
-trojan://sxxk1r8y-n21v-spu2-n1z4-7ibwfybplm6h@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://rw5a1dfp-eqb2-ycxe-7z9b-ov1d2o662lld@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://r1iqsntq-m9yr-hzqh-ypim-stfsbe4lbslc@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://9yc5vzyj-nppd-n5p3-hcou-kb2qzb3o3lti@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://8qe86s41-9yis-nhe1-5c2b-k7l6kwa8e3y1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://o2rjd9b7-z6ih-4j20-h8h8-34cq9a6k6vgf@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://81f705b5-9039-4adf-8671-783095bba0e8@95.57.50.158:443?type=tcp&security=reality&sni=kz2.sky-vault.top&fp=chrome&flow=xtls-rprx-vision&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 95.57.50.158
 vless://392fcc7e-b995-11f1-a6b7-1b2272a86bd5@89.218.15.90:10002?type=ws&security=tls&path=/vpnjantit&sni=kz1.vpnjantit.com#KZ 🇰🇿 ┇ VLESS-WS-TLS - JSC Kazakhtelecom ┇ 89.218.15.90
 vmess://eyJ2IjoiMiIsInBzIjoiS1ogXHVkODNjXHVkZGYwXHVkODNjXHVkZGZmIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gSlNDIEthemFraHRlbGVjb20gXHUyNTA3IDkyLjQ2LjEwOC4xMDYiLCJhZGQiOiI5Mi40Ni4xMDguMTA2IiwicG9ydCI6ODAsImlkIjoiZWNiYTViMzMtZjc2OC00ZDhhLWIwMDQtYjI5ZThlNWM2NzZmIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiYXV0byIsInBhdGgiOiIvIn0
-trojan://jghtquvb-2zi5-e0c6-rw4i-yktxv3gy3ajg@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://siwb6na4-hmlj-yn5s-wkan-fp6da5x23kjw@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://pk2xqw5g-0447-lwfk-h1oc-gfo9sdzyspqn@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://svne57mv-vrb6-9ldh-ig7v-51vzhnjrywn7@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

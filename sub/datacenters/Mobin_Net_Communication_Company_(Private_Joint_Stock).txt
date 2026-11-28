@@ -1,7 +1,7 @@
-trojan://1jg0jkrn-pvte-tclp-yz8d-bo3f9f0exjs5@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://iaf0mhfe-ghqu-fsse-ii1k-x0q6vgy5j23i@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://d5nh46p4-v8u5-060u-o2up-aze1v2j59d2h@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://uh4e5fo1-rydt-0xow-3p06-cj973yda5iwn@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://kbszr81e-ryra-903c-e305-zkd1icamqlys@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://o3wmdemb-w1th-ft43-2uw7-5dk3wmir6ctj@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://3febabbb-b2da-5372-5068-992c610b0966@faramarz.keluma.ir:443?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Mobin Net Communication Company (Private Joint Stock) ┇ 92.114.24.189
 vless://3febabbb-b2da-5372-5068-992c610b0966@login.avomi.ir:443?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Mobin Net Communication Company (Private Joint Stock) ┇ 92.114.24.21
-trojan://08kby0ha-s6en-gnhv-ska3-uxmmlnzwk8nn@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://rwxtwuft-fnzt-v8vq-7sdu-b45wyielggo1@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://y14cnhzo-g73p-68h9-js7g-z4umu3thzbnv@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://scze77ex-ae0t-kt6a-5ax8-cr3gyjkry08r@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

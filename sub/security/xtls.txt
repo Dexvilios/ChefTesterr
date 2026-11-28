@@ -1,7 +1,7 @@
-trojan://doavzjhi-ysnj-j42w-ffhe-m29nt6f4quq2@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://gbe8d6j0-z6y4-35jk-dizr-bxf58nv2of0c@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://fsx2etfh-02sp-1lp6-sbd2-rm8zyuocwmm9@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://29281351-acf2-4b08-9dcc-97de24aed5da@id.artunnel57.host:443?type=tcp&security=xtls&sni=id.artunnel57.host&flow=xtls-rprx-direct#XX 🏳️ ┇ VLESS-TCP-XTLS ┇ None
+trojan://y7l7w130-k4hs-2xt4-8f11-fuavl5cmdbxn@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://lws4hjp9-ynkj-rd7v-maxm-mcgpnwk9rut7@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ib4l68oa-mzmf-9k0g-fvw8-5rxdrcv6bjub@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://8099cb0f-d19d-4252-af27-1527c00b64c5@sk.abadanvpn.host:443?type=tcp&security=xtls&flow=xtls-rprx-direct#XX 🏳️ ┇ VLESS-TCP-XTLS ┇ None
-trojan://5zgrve3s-wtlu-qkbx-1tkr-eezewk3aozrk@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://4drnvmmn-5uv0-lk80-umwc-bx7r8q7w5ydk@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://29281351-acf2-4b08-9dcc-97de24aed5da@id.artunnel57.host:443?type=tcp&security=xtls&sni=id.artunnel57.host&flow=xtls-rprx-direct#XX 🏳️ ┇ VLESS-TCP-XTLS ┇ None
+trojan://q3t88rch-8p7z-o4cy-65wi-5skb3pf764xd@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://kflqvz55-sjmv-iojd-z2gu-aqwvkzrdc6o8@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

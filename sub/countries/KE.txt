@@ -1,7 +1,7 @@
-trojan://vn4b10qh-sak2-g7az-99jr-p0kjf19qb2ma@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://bhokp6td-rwtp-qtgu-pzn3-t3ur6qhr8bds@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://31sodyjd-tmdo-2ep2-01ml-zka09no3tyoi@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@62.12.116.66:989#KE 🇰🇪 ┇ SHADOWSOCKS-TCP-NTLS - ANGANI-AS ┇ 62.12.116.66
+trojan://d3etifzv-uluc-7rry-iage-hk9gbfx1dtux@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://ivoz0g0v-uglz-mxe0-47pa-lwnqvhjx8q7h@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://jtgejfh7-014m-hlpr-j3kj-4brj3w0yg89m@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://5469c1d9-e949-4553-a146-ac3ad363a705@91.233.121.32:443?type=tcp&security=reality&sni=www.apple.com&flow=xtls-rprx-vision&pbk=Ez3w5uLzFlysA6Owr7SguTK5kzlIFZ09TgalzUHGAR4&sid=9f51e98fb874846b#KE 🇰🇪 ┇ VLESS-TCP-RLT ┇ 91.233.121.32
-trojan://ne9uyiae-9gyn-cfne-ipek-94tw2vjqxmib@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://o8nu79ha-otj0-huwj-qclw-2ix6nax6bpd0@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@62.12.116.66:989#KE 🇰🇪 ┇ SHADOWSOCKS-TCP-NTLS - ANGANI-AS ┇ 62.12.116.66
+trojan://tmdu26au-1mm4-exnx-xtlg-zwqfdjocqju6@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://d7e02nb1-czod-sc7g-4rxs-grf738y4x70m@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

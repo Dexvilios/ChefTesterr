@@ -1,7 +1,7 @@
-trojan://j3yqu7c9-6q2b-7uel-opsg-ps53irwt0bd5@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://w5ekc4uf-ckvm-bw00-d5c4-2dr341oc23r9@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://dw3koali-nu02-iz01-zgf7-yp4mn253cjuv@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://doacaoth-zq05-tfer-ljis-yuk4ee4cub30@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://zvwwplc8-8884-0abb-g9y8-haplm1w7yaay@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://jlulhmjg-vdvm-lghq-i68e-0xjzpmy8e81m@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://b57f94c6-7385-47f7-9c8a-55de6098bd2b@zzjp01.fuqiangren.com:20220?security=tls#JP 🇯🇵 ┇ TROJAN-TCP-TLS - MIKU NETWORK LIMITED ┇ 157.254.193.251
 vmess://eyJ2IjoiMiIsInBzIjoiSlAgXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gTUlLVSBORVRXT1JLIExJTUlURUQgXHUyNTA3IDE1Ny4yNTQuMTkzLjY4IiwiYWRkIjoiMTU3LjI1NC4xOTMuNjgiLCJwb3J0IjoxMDAyMCwiaWQiOiJmMWY0NTAwNS1mMDc0LTQzMGItYTRkYi03MTA5ZjUwYzNiY2UiLCJhaWQiOjQsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJhdXRvIiwicGF0aCI6Ii8ifQ
-trojan://9ufzsk9c-fobo-zozx-4gaq-3hyrvjtjbsa8@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://kq0itb6b-n8yt-cdcz-cqc4-7j1y1mr2utnm@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://pmzun9ow-3r0x-7ikz-1v2q-dwm0we6or7ia@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://kuja6gi9-1s8c-noc3-de8r-nfdmohxcu9dl@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,6 +1,6 @@
-trojan://b0x65bbv-g5s3-k8r9-q0i6-anx6ihlpow9k@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://jghn5jb9-uj19-e9vw-vwk8-87qv634occjh@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://2dccacku-9w05-01sa-kq1a-gl9xq72rw1sh@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://2144e802-a64f-4261-af53-41309fee1d99@221.133.21.135:8444?type=ws&security=tls&path=/tkfp=chrome&sni=www.bing.com#VN 🇻🇳 ┇ VLESS-WS-TLS - Sai gon Postel Corporation ┇ 221.133.21.135
-trojan://1yv9rbwn-lsj1-2w23-nlpr-32vt1g26sbji@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://pyp4310a-do4y-va2b-5258-pi85nmf3lobb@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://y81x44y6-de7q-j1ju-d6kd-dr5rhx4ugchy@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://3cbb85rq-rdtj-6dax-f1qn-9pfadlr4gp6c@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://oiyaki08-xchd-to72-tr7j-vt1t4wj520og@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://2144e802-a64f-4261-af53-41309fee1d99@221.133.21.135:8444?type=ws&security=tls&path=/tk&sni=www.bing.com&fp=chrome#VN 🇻🇳 ┇ VLESS-WS-TLS - Sai gon Postel Corporation ┇ 221.133.21.135
+trojan://jicg8nip-oqah-kldi-n01u-wg7u8fptad24@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://mdibsz7l-g2dw-9wk8-pysc-9hcysxcssygj@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,6 +1,6 @@
-trojan://rfus3mf1-gs5t-pgb1-7mrw-32cr7vaq7n9c@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://ychgk4zo-ughh-3j1p-uyu8-2wsi448shbge@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://tttn6528-icxj-ljwo-8cou-7ku9lr3w0khe@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://9z87aqel-33aw-546t-ah5q-0deytzk3wzr1@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://iqpuqp8l-kgq3-i8bw-lpd6-7k7907h3h7ow@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://i8cyt5le-arvo-ekvk-yx9q-ma84yerz2pns@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://274c1b23-2bfe-40ac-943c-ebc1aa044b22@41.216.177.41:443?security=tls#ID 🇮🇩 ┇ TROJAN-TCP-TLS - CV Atha Media Prima ┇ 41.216.177.41
-trojan://yx2gk5hc-szb1-x0b8-ft9g-3931wotgup8c@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://e6hctbit-j2b5-3ems-juy5-91d17jqyf6pi@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://c4jceewy-ypql-e2cx-82ao-sa2jb1v03k9y@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://c0y36x12-prck-qppm-gw9f-6bm5boa3pnml@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

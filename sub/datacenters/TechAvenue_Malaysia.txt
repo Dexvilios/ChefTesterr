@@ -1,6 +1,6 @@
-trojan://mi13m4zv-kqge-sc1j-036k-iqquhlob49wl@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://oywpl2u3-fhqd-nbri-7ij7-bp9hveplxei1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://xom0x3p6-d1b4-dhxu-fcvv-sgisx6a3j29z@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://8fot98g3-uxfx-sdoh-o7y5-uk8s8c87s9em@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://98g9m6mx-nsrq-zr4o-9hla-36csfnu3gagc@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ux4xovc2-qny1-d15i-fv68-vnzulxj7c90n@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@my.singaporenodeserverone.kyiv.ua:443?sni=45.32.28.232&peer=45.32.28.232&security=tls#MY 🇲🇾 ┇ TROJAN-TCP-TLS - TechAvenue Malaysia ┇ 202.43.102.57
-trojan://buoeuc8w-sg7h-t2rd-f9x1-vhaoju5mevxe@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://akyk5ikr-3bqb-sfvh-g5xv-vtagjjyzzdqw@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://ns9mkgyt-dkk5-fj9b-t36i-5y2u2ehnv3ut@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://z1r7vkzb-x0wi-azmh-7wir-22yttxd20i11@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

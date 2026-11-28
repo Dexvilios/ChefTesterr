@@ -1,7 +1,7 @@
-trojan://n2bwleyt-y7rk-x4yg-wfo9-ilvnrwn27pc9@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://3tzsx5hq-dkii-u7om-8hwx-6fewmego5ber@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://mxytakec-08ic-7a0q-imj5-rwbvl6of1cbf@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://nugznxpv-f7zr-elaq-cae4-ryua7adoijr7@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://0e2y59wb-pbhn-b941-q6ro-b0xg9r7jtnga@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://frkwge6v-n7oj-89kv-k4lb-4j3abq3k2dlv@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3YnJXWGZxTmlXV2JXNThLUlZMelA0@185.254.204.240:443#ES 🇪🇸 ┇ SHADOWSOCKS-TCP-NTLS - Cloudi Nextgen Sl ┇ 185.254.204.240
 vless://9e739716-99c0-53e0-96c6-d0fde1a16b1d@79.143.92.57:443?type=xhttp&security=reality&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&sni=gitlab.io&pbk=8IZiiBEPszvgBeDmpdO2hpSi4K9_dm_fzNCrNxOprRY&sid=c86d3b1b#ES 🇪🇸 ┇ VLESS-XHTTP-RLT - Cloudi Nextgen Sl ┇ 79.143.92.57
-trojan://6p6psh4i-s2k5-s7al-xpg1-9maqaive7fka@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://hjl5uxp8-bi0j-rqe0-y5r7-706ugf60ub5j@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://qz8ka3pw-04sq-z596-tk6a-55wwn9e1wil7@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://0t2phsmn-1vml-54ix-bqg9-uhxf17ot6wi6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

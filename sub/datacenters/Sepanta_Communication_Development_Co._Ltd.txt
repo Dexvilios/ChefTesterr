@@ -1,6 +1,6 @@
-trojan://ifitxfru-4a89-7cmy-50cr-nmr7r9bukqkc@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://m9gdzxp0-qxm4-3rv3-nwgn-6moq42gm9zxb@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://2btlv5w6-b67o-a37r-s2rg-m4t9rwnxo72e@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://iz8685ay-pnii-m7sy-zo61-rw7xw61erfoi@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://gucwwgc2-1bmb-k9v5-nyji-f2zrozhvizev@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://qz8aufz1-e2al-56dx-42tr-oyu6lpejqwt9@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://fb5c43f4-bd23-453d-a3cf-45ad5b9c020b@85.133.244.214:443?type=ws&security=none&path=/#IR 🇮🇷 ┇ VLESS-WS-NTLS - Sepanta Communication Development Co. Ltd ┇ 85.133.244.214
-trojan://gv6gy4fk-gj5j-wfk9-cm34-lvlvs6kt9708@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://dkvbu8gk-7rx6-e3wm-hszs-r3ym8j7l87gk@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://r2xdy82h-d7az-h6dk-qz0c-be7a2h1lj31w@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://xbkuekj7-2tcc-uvov-vi11-ff5c4jsuhgn6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

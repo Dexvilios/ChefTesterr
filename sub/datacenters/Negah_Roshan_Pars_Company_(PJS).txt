@@ -1,6 +1,6 @@
-trojan://16g3ek7t-cm85-vx7r-95e9-4b1b8e8guyqr@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://uoevl8dn-ms08-ymqu-23l3-3g29igwb8vqt@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://2c3iapa6-lboy-pwwz-sq8i-0dwudicl545f@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://7eghmnlx-27c6-8b2d-ndon-stasn5hf1u6n@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://n1i1hvxu-epao-k5d6-r3zc-axrl6cvop5jh@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://3bmml4gp-j41h-mwaj-yyxn-yg9r8lubqseu@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://989c4f14-a0fb-4375-ba5d-082fb7167b70@kitab.ir:443?type=ws&security=tls&path=Path/Telegram@V2ray_alpha/?ed=2048&sni=AzAdNetByFt65433GhgFR5677JGFR557774ThyYT8766wWqW346678UUJj.pAGeS.deV&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Negah Roshan Pars Company (PJS) ┇ 5.61.30.202
-trojan://jicxqhbi-4o78-sli8-nz7l-sfmzsdmo1sr2@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://hcm9gtw1-jm0f-2qts-eiq3-642thj3r6sel@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://b5ekqb5f-92ik-po5r-zm77-imp90d93tyyq@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://7lu6fzn1-3zye-6nfw-v6o5-6hocve8buvzw@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

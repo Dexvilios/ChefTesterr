@@ -1,7 +1,7 @@
-trojan://6qfrxuk5-pu9t-k3e3-79z1-0z7azuzu87c8@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://fszybzao-mvwk-4eki-7r95-7fq1qt1281je@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://9cgiyqvx-tqej-cyjr-4i6z-c5nb6pvgzsv4@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@45.88.148.237:28443?sni=sbank.ir&peer=sbank.ir&security=tls#RU 🇷🇺 ┇ TROJAN-TCP-TLS - Moshonkin Ilia Sergeevich ┇ 45.88.148.237
+trojan://03ao1iw9-zo7q-yl4m-gm5b-e1hviyr61hpx@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://in5hxlcz-7r80-ko54-vsrz-lzc0nxek3p8y@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ihhvupta-g2vk-uqkf-z94i-nt8hvgicq61k@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@45.88.148.234:28443?security=tls#RU 🇷🇺 ┇ TROJAN-TCP-TLS - Moshonkin Ilia Sergeevich ┇ 45.88.148.234
-trojan://7q7qfs1n-5yfa-3fcb-zj2d-5quavwqq92rr@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://uu4g6ptv-xlt6-r3qd-y0ib-yik2lvv9e98j@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@45.88.148.237:28443?sni=sbank.ir&peer=sbank.ir&security=tls#RU 🇷🇺 ┇ TROJAN-TCP-TLS - Moshonkin Ilia Sergeevich ┇ 45.88.148.237
+trojan://ucjsn1xn-lkly-166o-8kva-wq5i7mtlzexq@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://75t1pfe0-cy0k-qi92-6j7o-ebt7whgepgot@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

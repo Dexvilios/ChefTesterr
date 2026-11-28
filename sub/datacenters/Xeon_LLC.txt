@@ -1,7 +1,9 @@
-trojan://l10fzqd6-zit5-0be7-b6tz-qzuoz6azayc3@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://lrs7i3ts-0dmh-knz4-ufo6-fybg5jpie344@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://xqr1m3gg-7767-50kr-je56-3k27urlyezac@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://8822fe1c-7a83-49c0-af96-c2027cb6ddd5@82.202.179.107:12443?type=tcp&security=reality&sni=smartcaptcha.yandexcloud.net&fp=chrome&flow=xtls-rprx-vision&pbk=6RMior0_TlChA0R_T8yXvjrrpb_nUiS50uRJrLqFeWM&sid=780f5e#RU 🇷🇺 ┇ VLESS-TCP-RLT - Xeon LLC ┇ 82.202.179.107
+trojan://vim2h0u6-jr0v-r3l9-krxa-99rfutmq9dyd@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://7bv8b0bc-ttfl-rrtc-k0tn-3jy6kwkoofmi@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://4o056lhk-2sd7-1tqv-f6pn-iaywqu0n533k@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://03218c7c-acd1-45c0-87a1-9cc77101c6b4@mobile-api-12.sova.toys:443?type=grpc&security=reality&sni=mobile-api-12.sova.toys&fp=firefox&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&sid=70c20a2f5a7d542e#RU 🇷🇺 ┇ VLESS-GRPC-RLT - Xeon LLC ┇ 82.202.178.132
-trojan://tlub61z6-8xbm-fnuo-p489-sr7b5douyj7z@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://n3h6i2ce-lr3o-8t5a-s74b-jmgdvy9epw1k@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?type=tcp&security=tls&sni=max.ru&fp=chrome#RU 🇷🇺 ┇ VLESS-TCP-TLS - Xeon LLC ┇ 82.202.182.32
+vless://8822fe1c-7a83-49c0-af96-c2027cb6ddd5@82.202.179.107:12443?type=tcp&security=reality&sni=smartcaptcha.yandexcloud.net&fp=chrome&flow=xtls-rprx-vision&pbk=6RMior0_TlChA0R_T8yXvjrrpb_nUiS50uRJrLqFeWM&sid=780f5e#RU 🇷🇺 ┇ VLESS-TCP-RLT - Xeon LLC ┇ 82.202.179.107
+vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.183.11:443?type=raw&security=reality&sni=smart-api02.burevestnik.io&fp=firefox&flow=xtls-rprx-vision&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI#RU 🇷🇺 ┇ VLESS-RAW-RLT - Xeon LLC ┇ 82.202.183.11
+trojan://yyzl5ro7-k369-eq0q-60dz-0wibwprerd3p@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://xij1z2vw-lsz3-h22r-m5pe-vdfu5nvngn02@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

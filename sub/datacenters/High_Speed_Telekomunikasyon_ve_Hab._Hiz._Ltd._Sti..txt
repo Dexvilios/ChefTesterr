@@ -1,6 +1,6 @@
-trojan://921i2mif-fr5t-g3zq-ewol-oib5msxb7f5w@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 15:20 ]
-trojan://ild36iki-irhn-2xbb-kgfl-oza291by54ef@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://ls0esgfd-shyd-wvlr-90gp-b9hcag0z6pra@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://5mk1x91i-t189-ugfr-5gy9-7cmfiwl7ioqy@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
+trojan://3bsfxzos-tbkb-hsti-pd28-s4gzki8h1tc4@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://n4v1iyfb-syho-2t1q-8ihp-pd5e7cg5rohq@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://7b102311-43fd-4e8f-877e-8090623c101d@185.200.36.36:443?type=ws&security=tls&path=/TelegramU0001F1E8U0001F1F3 @VPNine1fp=chrome&sni=vp58.cc.cd&fp=chrome#TR 🇹🇷 ┇ VLESS-WS-TLS - High Speed Telekomunikasyon ve Hab. Hiz. Ltd. Sti. ┇ 185.200.36.36
-trojan://fab0qqpl-2c82-4ndz-bshw-5d2xhx37ybir@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://olz54tod-27pj-6aw3-v7i8-nmdvxlkvnvgh@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://k1m58aws-pfj0-c73e-yp57-ek3yx4xglvdb@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://4jtqcpg8-qqn1-mi6x-ob9z-llgmjo182hv1@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
