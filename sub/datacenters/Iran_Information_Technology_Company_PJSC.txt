@@ -1,8 +1,8 @@
-trojan://n570018y-oixy-b3ha-s4bl-e5n9j31sd1co@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://iz2zoizd-bc75-at6b-22kz-2npi20lw0kqh@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://rdvp4zwz-buya-no84-fxwp-o8uowr7grue5@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://9ybxjay7-a13v-n4kh-15w1-70ldxy0iup0j@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://6bd1taxk-533u-1mfa-wdug-uzbcjho83qia@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://8iedx1sx-19ko-x6s4-54ov-7jmwhla5qbna@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://6f82c4ba-8e5d-4e18-976d-aac0a22a4ed9@2.189.59.6:443?type=grpc&security=tls&sni=v2raxx-all.amalfatm.ir.&fp=chrome#IR 🇮🇷 ┇ VLESS-GRPC-TLS - Iran Information Technology Company PJSC ┇ 2.189.59.6
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1XUy1UTFMgLSBJcmFuIEluZm9ybWF0aW9uIFRlY2hub2xvZ3kgQ29tcGFueSBQSlNDIFx1MjUwNyAyLjE4OS41OS4yIiwiYWRkIjoiMi4xODkuNTkuMiIsInBvcnQiOjQ0MywiaWQiOiI2MmFhNWY4MC0wMzI4LTQwMDQtYTM3NS03ZjVhNTlkZjQwMjIiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsImhvc3QiOiJwYWdlcy5kZXYiLCJwYXRoIjoiL1RlbGVncmFtL1hWMnJheSIsInRscyI6InRscyIsInNuaSI6InBhZ2VzLmRldiJ9
 vless://8@cert.ir:80?type=ws&security=none&path=/#IR 🇮🇷 ┇ VLESS-WS-NTLS - Iran Information Technology Company PJSC ┇ 78.38.239.170
-trojan://djjt9ay0-y8m1-fr92-yf4c-ym1s5odwl4ir@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://mmjqpfzh-e91o-f5sw-wvw5-z1f8lob3lv9c@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://oizez40j-hlan-6pwi-lne1-knaehx1fsodn@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://vi7pnrdb-fm0j-4y2p-1nu7-9y7vg55any7c@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

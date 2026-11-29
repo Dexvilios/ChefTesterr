@@ -1,8 +1,8 @@
-trojan://ofm0o0fj-kjt3-dxl9-23mf-bk85t83883tx@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://se2r1bwz-zh0x-qcwl-j52j-ycmhfej4elj5@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://714b93g6-dy0k-t9wh-eyag-pujt9byzcsnk@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://bnVsbDpudWxs@185.232.152.92:8080#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Tebyan-e-Noor Cultural-Artistic Institute ┇ 185.232.152.92
+trojan://na1p65h8-rvod-nb3s-p8cw-lawjfk86l3cu@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://5cjazqfi-tw63-e0tk-37mr-gz8hxivlrklm@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://egemy1fk-gz8i-9rgs-5e6g-ichoaes2c8x5@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://9a7ac68e-d1c1-4544-8d85-f8a9f95e6060@94.232.168.16:30501?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Tebyan-e-Noor Cultural-Artistic Institute ┇ 94.232.168.16
+ss://bnVsbDpudWxs@185.232.152.92:8080#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Tebyan-e-Noor Cultural-Artistic Institute ┇ 185.232.152.92
 vless://875ec245-7366-48dc-8756-e8889fec8816@185.78.20.20:8080?type=ws&security=none&path=/#IR 🇮🇷 ┇ VLESS-WS-NTLS - Tebyan-e-Noor Cultural-Artistic Institute ┇ 185.78.20.20
-trojan://2u3rl4c0-s31u-nb8z-s0fj-3p4eh6gvh6ww@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://klrpbo8n-gz47-f2r6-goe9-yk5hv316n0du@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://dg85nrzc-kk3h-87jk-tpq3-1bdpgobko9y3@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://de7zlgfy-sddl-r600-lgdn-436mu72ydo04@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

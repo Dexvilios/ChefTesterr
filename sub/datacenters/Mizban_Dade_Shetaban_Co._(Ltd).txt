@@ -1,7 +1,7 @@
-trojan://9g71nv0m-xwh3-q7fo-w32h-bvy77qyhmm37@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://nff62kpd-ergu-uxcc-lkwy-9mjcqeaqn68f@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://olcaayf1-fvzj-1tei-e3ka-d7cxjg2gvv93@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJbFNZK0QrdHR4cDhPTTh0WENDc1duS2gzRWg2S2w0ckFBdjNuRTBYMDhRPQ@e3.cover20.ir:56985#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Mizban Dade Shetaban Co. (Ltd) ┇ 87.107.190.242
+trojan://jxpgyziw-yvje-sk7s-3kcu-37jds3l44qdh@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://wt1jicvi-63qh-9w5n-6xhw-6747bct69krr@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://mecc1tov-nj34-hc34-1gr3-xs2u2gh9ti76@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZaTVrMUo1S1ZiZlR1UDV2SHplTE84K1VEUHlBQzByU0ljWlVCaG5kK2lnPQ@e1.cover20.ir:51570#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Mizban Dade Shetaban Co. (Ltd) ┇ 87.107.190.228
-trojan://1m41ec9o-f7o8-y1gf-5gqp-3zjkacdyo5u7@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://jvaerdcz-5zoy-2x8e-x7nb-xyxv88wzsqfv@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJbFNZK0QrdHR4cDhPTTh0WENDc1duS2gzRWg2S2w0ckFBdjNuRTBYMDhRPQ@e3.cover20.ir:56985#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Mizban Dade Shetaban Co. (Ltd) ┇ 87.107.190.242
+trojan://54ft2e0q-zv1q-3py3-ovir-q2i68lmcqbof@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://uh6bsyhr-uhl2-m3b4-thrx-6cyofpdtkx61@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

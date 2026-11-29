@@ -1,6 +1,6 @@
-trojan://gtgm5bez-8b2p-pasf-u5ij-yftv20edtjt9@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://6dsx2ldw-hk0y-m8w5-geur-iitf1d0pn5jv@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://m5k6vsv6-omqs-7hfq-xp7u-21wqt50ljg9h@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://8un3xbj8-o92s-5fuw-zn37-gwox4w78lgxt@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://9hrdm35l-3twk-i346-b8cc-o5cghgu56os6@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://5lc6bnd9-lx57-gqu9-8aqr-mmby4op0k9uw@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://8001fbf7-4b59-4415-a4bd-8bfded02c9c6@69.28.82.253:443?sni=joss.gpj1.web.id&peer=joss.gpj1.web.id&security=tls#CA 🇨🇦 ┇ TROJAN-TCP-TLS - ATLANTIC-NET-1 ┇ 69.28.82.253
-trojan://zfx2u4ie-z7bb-8bwp-7c76-d8jfbht5739u@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://49vaxpqw-ui9i-cwxg-iqjq-78bmhw39haoj@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://wazb75tq-mdal-xvx1-r8be-h237lsuh8hzv@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://hr2vgxu8-ehlp-icyy-99ca-fosdx7l43a5w@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

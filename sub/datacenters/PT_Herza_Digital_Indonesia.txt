@@ -1,7 +1,6 @@
-trojan://u3eoolcw-epfy-03ze-8kxt-bzj7oomqlxz2@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://reah17bd-ak3c-sk6c-t8dw-bxhn872fed58@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://htk3wm2a-4uq3-bt65-5r5n-kmg9go9y1vwb@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://a19fd311-c343-4b54-9ca3-fe6dcd84c0fc@38.47.176.134:59967?type=tcp&security=none#SG 🇸🇬 ┇ VLESS-TCP-NTLS - PT Herza Digital Indonesia ┇ 38.47.176.134
+trojan://x0hy5ert-50zr-jved-xuej-eqihqdbef4og@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://0wbutdgr-hkwu-btme-z0fx-sjdfkcm0ege0@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://xktzolp6-1bo0-girv-f2i3-2mm2seyo503f@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4QzV2YWxoT2Q4dmZ3YVRYVVNaNlp5YjBJcDM0bFJSNXo3UDhheg@103.160.63.199:31348#ID 🇮🇩 ┇ SHADOWSOCKS-TCP-NTLS - PT Herza Digital Indonesia ┇ 103.160.63.199
-trojan://r2xarlo8-cyvq-boux-ffda-2yiv83tx2cex@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://xvkfx374-oofl-wtg6-h6mk-1vca2582kqz4@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://lsp45v67-mlfh-7x87-8i9h-f1gojrrybd4g@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://ehp2drz7-yt9z-ik5l-pb85-xv9u2tbmas9y@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,16 +1,16 @@
-trojan://8zvwqmbi-6mv6-16f3-ccd0-agbwvqlkhlw8@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://z5anlsez-37nm-yjij-kzxg-4oi99ofcrvts@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://4mh3sfo3-h9sj-6srd-unsa-g67dl37uj8j3@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://2c20cd0b-16a9-4dc4-9a13-16f47822c9b0@mn1.hirbilon.net:443?type=tcp&security=reality&sni=mn1.hirbilon.net&fp=chrome&flow=xtls-rprx-vision&pbk=pakeMwqKbfmqo9jOwgIJTCMIn2MYGKk95TpcYLDyEEI&sid=05f6a5418c2a6865#CA 🇨🇦 ┇ VLESS-TCP-RLT - IWEB-AS ┇ 86.107.168.60
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.77:8388#CA 🇨🇦 ┇ SHADOWSOCKS-TCP-NTLS - IWEB-AS ┇ 184.107.106.77
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#CA 🇨🇦 ┇ SHADOWSOCKS-TCP-NTLS - IWEB-AS ┇ 184.107.106.78
-vless://716426fa-bcb7-4eb9-b460-36399ebf740d@lizca2.footballfantasyforum.com:443?type=tcp&security=tls&sni=lizca2.footballfantasyforum.com#CA 🇨🇦 ┇ VLESS-TCP-TLS - IWEB-AS ┇ 184.107.106.68
-vless://2c20cd0b-16a9-4dc4-9a13-16f47822c9b0@mn5.hirbilon.net:443?type=tcp&security=reality&sni=mn5.hirbilon.net&fp=chrome&flow=xtls-rprx-vision&pbk=fvj5mNVpyGagjF-7ebmJQcAqs3zSAzmxjjZeHPlY6lw&sid=05f6a5418c2a6865#CA 🇨🇦 ┇ VLESS-TCP-RLT - IWEB-AS ┇ 86.107.168.161
+trojan://dturcscl-i5rw-t913-ytpb-6cfmxew79l0p@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://jq3c2ffk-mz9z-4qh9-0buq-ivtmz315m2ay@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://wr6qf4tf-o5be-67zg-ml46-icrq3opbfd9i@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://2c20cd0b-16a9-4dc4-9a13-16f47822c9b0@mn06.hirbilon.net:443?type=tcp&security=reality&sni=mn06.hirbilon.net&fp=chrome&flow=xtls-rprx-vision&pbk=HOrXNkH_IfWvuuLqci20ufZgMSIagpxK6oQwud9-YAk&sid=05f6a5418c2a6865#CA 🇨🇦 ┇ VLESS-TCP-RLT - IWEB-AS ┇ 86.107.168.80
-vless://e2be0db4-4110-42eb-bca1-ba8df0897319@198.50.119.86:8080?type=ws&security=none&path=/39427/Nextlife#CA 🇨🇦 ┇ VLESS-WS-NTLS - IWEB-AS ┇ 198.50.119.86
-vless://2c20cd0b-16a9-4dc4-9a13-16f47822c9b0@mn02.hirbilon.net:443?type=tcp&security=reality&sni=mn02.hirbilon.net&fp=chrome&flow=xtls-rprx-vision&pbk=3LyOfYxF1pSJQDM1rhIm6xbiSC897TzOWw79vXpUPGI&sid=05f6a5418c2a6865#CA 🇨🇦 ┇ VLESS-TCP-RLT - IWEB-AS ┇ 86.107.168.129
-vless://36c3dcc2-17b6-4478-b8a7-3978e6d5afe9@184.107.88.177:8080?type=ws&security=none&path=/#CA 🇨🇦 ┇ VLESS-WS-NTLS - IWEB-AS ┇ 184.107.88.177
+vless://716426fa-bcb7-4eb9-b460-36399ebf740d@184.107.106.68:443?type=tcp&security=tls&sni=lizca2.footballfantasyforum.com#CA 🇨🇦 ┇ VLESS-TCP-TLS - IWEB-AS ┇ 184.107.106.68
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.77:8388#CA 🇨🇦 ┇ SHADOWSOCKS-TCP-NTLS - IWEB-AS ┇ 184.107.106.77
 vless://2c20cd0b-16a9-4dc4-9a13-16f47822c9b0@mn05.hirbilon.net:443?type=tcp&security=reality&sni=mn05.hirbilon.net&fp=chrome&flow=xtls-rprx-vision&pbk=B08PYFn9V_dsy4EE4bSqjfilyJy8RYLnqoRGsWYRdwU&sid=05f6a5418c2a6865#CA 🇨🇦 ┇ VLESS-TCP-RLT - IWEB-AS ┇ 86.107.168.231
+vless://e2be0db4-4110-42eb-bca1-ba8df0897319@198.50.119.86:8080?type=ws&security=none&path=/39427/Nextlife#CA 🇨🇦 ┇ VLESS-WS-NTLS - IWEB-AS ┇ 198.50.119.86
+vless://36c3dcc2-17b6-4478-b8a7-3978e6d5afe9@184.107.88.177:8080?type=ws&security=none&path=/#CA 🇨🇦 ┇ VLESS-WS-NTLS - IWEB-AS ┇ 184.107.88.177
 vless://2c20cd0b-16a9-4dc4-9a13-16f47822c9b0@mn03.hirbilon.net:443?type=tcp&security=reality&sni=mn03.hirbilon.net&fp=chrome&flow=xtls-rprx-vision&pbk=sOihvb9lCHfYgNJ5FlE_7EHChjI27qnKfPF7ULdbFnA&sid=05f6a5418c2a6865#CA 🇨🇦 ┇ VLESS-TCP-RLT - IWEB-AS ┇ 86.107.168.253
-trojan://we1vjgtt-0dkd-h9f7-5mm3-g3m8khk6zutu@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://dd8fbf2k-99l9-s798-pwhc-xgflmeq6ole5@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://2c20cd0b-16a9-4dc4-9a13-16f47822c9b0@mn5.hirbilon.net:443?type=tcp&security=reality&sni=mn5.hirbilon.net&fp=chrome&flow=xtls-rprx-vision&pbk=fvj5mNVpyGagjF-7ebmJQcAqs3zSAzmxjjZeHPlY6lw&sid=05f6a5418c2a6865#CA 🇨🇦 ┇ VLESS-TCP-RLT - IWEB-AS ┇ 86.107.168.161
+vless://2c20cd0b-16a9-4dc4-9a13-16f47822c9b0@mn1.hirbilon.net:443?type=tcp&security=reality&sni=mn1.hirbilon.net&fp=chrome&flow=xtls-rprx-vision&pbk=pakeMwqKbfmqo9jOwgIJTCMIn2MYGKk95TpcYLDyEEI&sid=05f6a5418c2a6865#CA 🇨🇦 ┇ VLESS-TCP-RLT - IWEB-AS ┇ 86.107.168.60
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#CA 🇨🇦 ┇ SHADOWSOCKS-TCP-NTLS - IWEB-AS ┇ 184.107.106.78
+vless://2c20cd0b-16a9-4dc4-9a13-16f47822c9b0@mn02.hirbilon.net:443?type=tcp&security=reality&sni=mn02.hirbilon.net&fp=chrome&flow=xtls-rprx-vision&pbk=3LyOfYxF1pSJQDM1rhIm6xbiSC897TzOWw79vXpUPGI&sid=05f6a5418c2a6865#CA 🇨🇦 ┇ VLESS-TCP-RLT - IWEB-AS ┇ 86.107.168.129
+trojan://auawe3fe-ipf4-25vp-p59v-vtlt0oxi3w05@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://8hq38xxx-qxr8-hsqb-opy1-t2v171zougof@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

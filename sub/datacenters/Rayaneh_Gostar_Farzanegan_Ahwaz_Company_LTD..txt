@@ -1,7 +1,7 @@
-trojan://dr5qlg0u-i33z-0oiq-uv7r-m5p4k1q73gmf@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://ca8kc92s-taaf-w1io-7w0o-pqq73emt2daj@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://nsbwezei-fwe1-ectb-zjt2-39npn5mr5pef@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://ygpuqqb9-c1wg-2mif-46uf-0702pc6owsec@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://efmojfka-v307-o00y-cg1a-2p199qgct9bq@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://fm7nice6-ubdz-1cul-dssv-ewian1gpxy4l@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://be6eef5f-9ca9-4dd4-867a-5b2b71c828ce@fi.ultimatesvc.net:2083?type=ws&security=tls&path=/&sni=fi.ultimatesvc.net#IR 🇮🇷 ┇ VLESS-WS-TLS - Rayaneh Gostar Farzanegan Ahwaz Company LTD. ┇ 185.42.214.38
 vless://be6eef5f-9ca9-4dd4-867a-5b2b71c828ce@tr.ultimatesvc.net:2087?type=ws&security=tls&path=/&sni=tr.ultimatesvc.net#IR 🇮🇷 ┇ VLESS-WS-TLS - Rayaneh Gostar Farzanegan Ahwaz Company LTD. ┇ 185.42.212.171
-trojan://y3g1xliv-4rnz-uxke-h0pc-44kn204b8xrl@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://h7kmvr08-rz9n-mrtg-kwd9-z03qk0tvmt1x@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://odejjtcx-uuji-48i7-9uvb-4qm7l0uiubb2@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://i37o2ufy-rbcw-3ybe-c058-ii7g6c7u3qf5@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

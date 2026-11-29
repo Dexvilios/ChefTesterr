@@ -1,8 +1,8 @@
-trojan://xyp8rrgy-0efu-rq4b-8yra-8v1h6t8mnp3q@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://et40koa9-59zu-td2w-i0li-j0id53ft763i@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://5tbp3chs-pahu-ppg4-6mrz-j3ejit2uz707@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.174.159.247:989#NL 🇳🇱 ┇ SHADOWSOCKS-TCP-NTLS - DataWeb Global Group B.V. ┇ 213.174.159.247
+trojan://zm3x4fq3-pq6i-16vt-rg0c-1l1c4bmo56rg@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://257q0mm7-izcu-enae-oymx-g67u44enbz01@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://8i6rjzr5-gco9-7ras-n8r7-78t7eexp0sx6@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.174.158.181:989#NL 🇳🇱 ┇ SHADOWSOCKS-TCP-NTLS - DataWeb Global Group B.V. ┇ 213.174.158.181
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.174.129.4:989#NL 🇳🇱 ┇ SHADOWSOCKS-TCP-NTLS - DataWeb Global Group B.V. ┇ 213.174.129.4
-trojan://aami9ud5-pgu6-2pwl-32pp-kl2y638f70pv@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://g3z29860-shpm-i1ql-lvo5-obn83u5vhq8z@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@213.174.159.247:989#NL 🇳🇱 ┇ SHADOWSOCKS-TCP-NTLS - DataWeb Global Group B.V. ┇ 213.174.159.247
+trojan://rhjg6avq-xn09-948u-c7tx-xzxswwbrywrd@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://b03p534i-ssz6-56wi-j9va-bj4ig28na4ws@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

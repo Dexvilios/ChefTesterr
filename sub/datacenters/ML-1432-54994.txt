@@ -1,10 +1,12 @@
-trojan://qjrkij4d-qy2x-52sk-tvyx-6cuvdznwvk0h@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://ze2lcc2x-5e9j-7z1i-3wtr-x1dt3582e8m7@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://ge6q71mt-rtfh-0ryu-qv9c-c0wkq7k1kgfv@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://kkb5rpb9-3gqk-1iod-7f6d-ci6q3kbzzfcp@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://3q7trj9q-yz9x-wlmt-5541-vef3hyc9rx4w@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://b16zttpk-8by0-vufr-9idc-l5aadzqact40@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozMmE5YTE2ZDhhMDQxYzk4@163.171.181.30:11201#KW 🇰🇼 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 163.171.181.30
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NzdjM2IwNjljMzM1ZmZj@163.171.181.49:42936#KW 🇰🇼 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 163.171.181.49
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5N2ZlNmIwN2NiZmFmN2U3@157.185.173.60:18427#BR 🇧🇷 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 157.185.173.60
 vless://4c642cae-1a6d-4e51-a1c3-fa5892437aa3@101.79.165.113:443?type=ws&security=tls&path=/?ed=2560&Telegram🇨🇳 @WangCai2&sni=5465765525.ccfly.tech&fp=chrome#KR 🇰🇷 ┇ VLESS-WS-TLS - ML-1432-54994 ┇ 101.79.165.113
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5N2ZlNmIwN2NiZmFmN2U3@157.185.173.60:18424#BR 🇧🇷 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 157.185.173.60
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5ZDk3NDMzNjg4ZTdlZmQ1@163.171.206.24:44234#IN 🇮🇳 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 163.171.206.24
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NzdjM2IwNjljMzM1ZmZj@163.171.181.49:42935#KW 🇰🇼 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 163.171.181.49
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplYWZhZDk2ODI2Yzc5ZGRk@163.171.137.76:47392#UA 🇺🇦 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 163.171.137.76
-trojan://zuzfp8qq-q6ec-aylp-v6ja-ruxpui3ur4wb@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://duvxh5ky-qr5x-p414-p4md-i3f7e6cq83qr@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3MzU1ODJlNTEzMjhhZjk5@163.171.206.24:28028#IN 🇮🇳 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 163.171.206.24
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowOGU0MDkwYmM0NmZkOGE2@163.171.213.47:46281#IL 🇮🇱 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 163.171.213.47
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplYWZhZDk2ODI2Yzc5ZGRk@163.171.137.76:47394#UA 🇺🇦 ┇ SHADOWSOCKS-TCP-NTLS - ML-1432-54994 ┇ 163.171.137.76
+trojan://hvpqdln2-ymt3-zuk4-2wuc-elxpxi44lr2e@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://9ihwvt23-z1ip-skfu-fhic-fmcd33vlgv2m@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,6 +1,6 @@
-trojan://rgq456qw-6xal-4o08-nnw7-pumnr0ed7qdf@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://659hwt3g-bmf6-xh97-6xvl-gymucihzye1x@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://g3g250n3-he53-ml8v-e12t-r3gw1xyzskec@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxZDFiYzU0Njg5ZWQ0Yjc1@119.159.245.24:26739#PK 🇵🇰 ┇ SHADOWSOCKS-TCP-NTLS - Pakistan Telecommunication Company Limited ┇ 119.159.245.24
-trojan://rbkfemzn-12wp-6mnf-xct1-mt4f3ulioysk@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://9k7sz45n-aans-prni-nfda-9f88uq1nqedt@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://sqec0mqd-gkvv-448h-0vcy-89bkvffzdawl@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://bde3e1mr-mvia-7mtx-zber-svg335l0a1bz@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://gsbp7i2q-mv12-q0j9-hr2k-c9vgz52pow9t@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxZDFiYzU0Njg5ZWQ0Yjc1@119.159.245.24:26738#PK 🇵🇰 ┇ SHADOWSOCKS-TCP-NTLS - Pakistan Telecommunication Company Limited ┇ 119.159.245.24
+trojan://3k9cgxln-xz4d-orle-mvg3-7wmj08dkm9ac@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://jwa4thxd-9lc1-1yvr-r18f-f4ij7du6r2e7@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

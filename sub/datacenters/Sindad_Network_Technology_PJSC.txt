@@ -1,7 +1,7 @@
-trojan://pndbt14z-buja-yxu2-3hiz-4c1wfcqvbi92@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://bcmjtw1m-aqnm-1z1x-0ipz-5xckn8ueo7s2@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://gdpd3q5r-taut-0dht-h69y-bthuc4c37b8m@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://828n0g9t-w58z-l1p2-ljgo-mlxhzkb20cil@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://9imnzpaz-2oqz-mu2d-lmk7-p6of6qrhv3u3@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://3pusvaod-6xfq-ye5u-l1b2-ea15ljfvt8nc@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://f4f18ac0-cfc3-427a-af8c-a847bc516cca@arzdigital.com:80?type=ws&security=none&path=/graphql#IR 🇮🇷 ┇ VLESS-WS-NTLS - Sindad Network Technology PJSC ┇ 45.94.255.74
 vless://50414e45-4c5f-5a45-5553-31c10d21b463@popupplus.ir:443?type=ws&security=tls&path=/stream/PANEL_ZEUS/31c10d21b463/loc-0&sni=vnzrvgegufns.jqzq9wehu7os.workers.dev&fp=unsafe#IR 🇮🇷 ┇ VLESS-WS-TLS - Sindad Network Technology PJSC ┇ 157.119.191.50
-vless://f4f18ac0-cfc3-427a-af8c-a847bc516cca@arzdigital.com:80?type=ws&security=none&path=/graphql#IR 🇮🇷 ┇ VLESS-WS-NTLS - Sindad Network Technology PJSC ┇ 31.193.186.248
-trojan://q5zydp04-1hft-z3y6-8nlw-neiddtknf7vb@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://3xcfy01r-ac0w-v00z-eat2-hypvbulk53r2@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://0k2oi5jg-78yn-lrnk-e84v-xkr60pzeobnk@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://sy77v0o3-e0o4-afkz-lqkr-znh2fbbjjeb3@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

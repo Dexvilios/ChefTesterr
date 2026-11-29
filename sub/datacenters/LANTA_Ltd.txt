@@ -1,6 +1,7 @@
-trojan://f1m7yk3w-1xg5-j4ij-97qm-xgzjujfvydu5@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://auzgksgo-gawj-uksu-5u4b-8l9byiie2rxe@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://nzynqtgu-d31t-ztiv-qan2-ixukho66nzez@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://bwxuui9v-fz4j-ek02-6d86-eqw4hdzozvso@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://xhhac4l8-okyw-sa7m-06jg-1ojk5enar4e7@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://efzbiew1-tptx-zr0z-bydh-3s0b5ep51go7@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://2ae0670d-0bdf-409e-9a55-4e970252d378@37.235.247.81:8443?type=tcp&security=reality&sni=apple.com&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sid=6ba85179e30d4fc2#RU 🇷🇺 ┇ VLESS-TCP-RLT - LANTA Ltd ┇ 37.235.247.81
-trojan://2xnvh59h-ejal-yvn8-wlma-tuzmjt4jgv75@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://dj4ts4o3-8778-dt8r-rm8j-0b2gv9vu60sb@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://70371ff1-20f5-426f-b381-e8781bcc2a71@37.235.196.22:8443?type=tcp&security=reality&sni=apple.com&fp=firefox&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sid=6ba85179e30d4fc2#RU 🇷🇺 ┇ VLESS-TCP-RLT - LANTA Ltd ┇ 37.235.196.22
+trojan://6m7bkqmy-5ei3-8x06-a5rg-5nnswhw312ja@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://p2zm9u31-8whe-jj62-dp0o-gqur9wkfdbkd@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

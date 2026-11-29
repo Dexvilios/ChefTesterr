@@ -1,6 +1,6 @@
-trojan://9lqv2l6k-pr8p-afxv-d00m-sval4fcbh1uz@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://io15y5hf-k7gx-mf5u-2eny-eg4gqhdrp328@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://cmf8krqe-50ml-8wqi-vbj3-2jkf9bvano66@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://sveai51b-qtpm-wo3f-hhfv-z7vgcykczg44@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://8vzfm5u1-bei9-80im-y08u-7tourg42k5es@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://6fp1fp48-rhp4-twds-u1jm-7yt8zojcggl7@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://435954ab-38f3-40bf-b303-77e3f6576fa0@am.synatra.net:4430?type=tcp&security=reality&sni=deepl.com&fp=chrome&flow=xtls-rprx-vision&pbk=ve_gRq67ZmwVXig3oTSuvgh0UHLktlcwyI5XYP4UMyg&sid=657e6f4ccdb8a092#AM 🇦🇲 ┇ VLESS-TCP-RLT - Telecom Armenia OJSC ┇ 178.160.230.133
-trojan://hkt8ae6o-x8i1-5bjo-uq1y-7mu69iueph8v@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://yg9leg85-za9t-l5oi-vkow-zi9662grprr3@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://vv4x1dx2-j2p1-4i8g-jnnz-42qfh8qhkfwr@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://vknzjdf7-nhsl-wzp0-j1aj-39nc407ofqdf@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

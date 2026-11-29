@@ -1,8 +1,8 @@
-trojan://qk9g1s2z-shnm-yo8u-nj4i-olc3b43xi4o0@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
-trojan://zyas3858-745d-2xz1-pgch-jkoeiuodq5rm@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://hwc227ib-iwpy-6tlt-ni0z-mw0p9xghv0vv@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://f61a4285-7264-4d07-9408-7b9ba1922c26@167.179.27.92:443?type=ws&security=tls&path=/&sni=gaosir.unfeeling.sbs#TW 🇹🇼 ┇ VLESS-WS-TLS - ARYAKA-ARIN ┇ 167.179.27.92
+trojan://l5iztgup-vdqv-b1pq-08nh-l8l53wmwyttp@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
+trojan://eqry473x-7107-r0w6-odxk-t72oxwvp5byp@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://4lwueloh-7vw3-cv5i-drzq-1gyjwavgsh5s@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vmess://eyJ2IjoiMiIsInBzIjoiSEsgXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwIFx1MjUwNyBWTUVTUy1XUy1UTFMgLSBBUllBS0EtQVJJTiBcdTI1MDcgMTU5LjEwMC4yMDYuODgiLCJhZGQiOiIxNTkuMTAwLjIwNi44OCIsInBvcnQiOjQ0MywiaWQiOiI5MTY0NmY5YS1iNGU5LTRhY2EtYmZlMy04ODkyYjNlNThmZTciLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsImhvc3QiOiJsZzMwLmNmY2RuMy54eXoiLCJwYXRoIjoiL3JheSIsInRscyI6InRscyIsInNuaSI6ImxnMzAuY2ZjZG4zLnh5eiJ9
+vless://6202b230-417c-4d8e-b624-0f71afa9c75d@167.179.27.92:443?type=ws&security=tls&path=/?ed=2560&Telegram🇨🇳 @WangCai2&sni=sni.111000.dynv6.net&fp=chrome#TW 🇹🇼 ┇ VLESS-WS-TLS - ARYAKA-ARIN ┇ 167.179.27.92
 vless://6202b230-417c-4d8e-b624-0f71afa9c75d@147.75.237.72:443?type=ws&security=tls&path=/?ed=2560&Telegram🇨🇳@WangCai2&sni=sni.111000.indevs.in#US 🇺🇸 ┇ VLESS-WS-TLS - ARYAKA-ARIN ┇ 147.75.237.72
-trojan://3bl13lce-ywy8-kwq6-46wh-hbh9hr18bzrv@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://2thzlszj-x6yj-6wau-z7zy-pavbtzc4pgl3@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://2me4y1n8-jag6-5srp-7txh-gpd2xz5dxlru@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://eylj22n9-6zrc-e4ro-fu2j-zr5ev2hh7zwv@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
