@@ -1,6 +1,6 @@
-trojan://tvxi3rl4-1nw2-2oav-ov1y-kbthdmqwapwn@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-22 | 02:49 ]
-trojan://zmygmkko-3do8-4lno-unbm-xpbagsf1evl1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://c1z8gzis-yn9h-nzo7-044c-msnkm31fib9o@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://401c23eb-191b-4934-abb4-4a277d5870ba@out2.amirport.ir:82?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Pars Fonoun Ofogh Information Technology and Communications Company LTD ┇ 185.155.9.35
-trojan://7bvbgtki-1j74-q5nk-vrh6-1gtm6qzogf8i@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://rk96l9f3-ok37-0u0m-bpkt-yfs0po1kdf7w@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://jcicx9z1-uq3o-eh0u-gy8l-gni0r0b61vsh@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://28n7ldfz-ujxp-9865-g0ld-l9cn08npd4s1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://2h14ne3o-6vgj-nbgs-wfm5-6p0u0n8nl9pm@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gUGFycyBGb25vdW4gT2ZvZ2ggSW5mb3JtYXRpb24gVGVjaG5vbG9neSBhbmQgQ29tbXVuaWNhdGlvbnMgQ29tcGFueSBMVEQgXHUyNTA3IDE4NS4xNTUuOS4zNiIsImFkZCI6InJtYTIucm1hYWNjc2hvcC5pciIsInBvcnQiOjEyMTQ2LCJpZCI6ImZiNzYyNjk4LTk3NGUtNDU4NC04NTlmLTg5YjU3NTVjYWE5ZSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Ii0tLSIsInBhdGgiOiIvcm1hIn0
+trojan://gwbczopt-6rwf-tzli-okeb-s3r7zbeaecxr@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://zua4481b-ljme-t6es-xalz-xvaub089qlso@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

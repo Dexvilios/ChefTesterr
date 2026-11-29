@@ -1,6 +1,6 @@
-trojan://5ke6gfvr-811t-d1mv-wdu9-igbi682yp3g0@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://n3n04vff-oo1h-qurv-weyw-53dd29iri0o6@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://rkl067d1-wijy-if5e-m1yf-y8a3edihtbij@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://nd51slw7-91n3-83ux-uk3z-31vy1zeufuhf@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://6jge8zv7-np3y-nims-a0of-egndr5aw0iiw@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://pflhq34q-bmsb-517m-esj0-ssao5cjkz6o2@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dktOdWRWLU44QVVDcnlrUGl5em5B@location15.cpanel-host16.ir:56137#AU 🇦🇺 ┇ SHADOWSOCKS-TCP-NTLS - Ferdowsi University of Mashhad ┇ 87.236.166.52
-trojan://rr4ibic1-u34k-8u1x-64pq-vgb52r92jozs@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://w9v4nz2f-vsni-egid-5mdh-4bjvs72wt0n0@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://4oozpxbf-idt5-k5ev-2xld-h0psdxk8zdag@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://16sr5r4i-keux-1r4p-8h48-bjtw3ga37s4n@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

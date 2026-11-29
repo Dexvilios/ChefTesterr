@@ -1,8 +1,8 @@
-trojan://am6d0csc-j1od-mvni-rkkj-ilebrx39nl1d@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://z7rkyq8y-c1it-3fou-onlv-6weqyhw5hql1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://ybv8cda0-2kpv-32ns-44h8-bi24k3ygfwpt@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://ouzbwbyt-2j9w-vf8n-l0i3-o41fjaxv5rco@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://o3x1x7ng-scip-r3a2-317v-utayvou1ocbp@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://0o88cxr3-e91q-iuz5-p37i-fljnnfmh3mjc@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpzY0RqNjhmdjZ4a01nMm5wOVJnVw@212.199.61.55:8389#IL 🇮🇱 ┇ SHADOWSOCKS-TCP-NTLS - Partner Communications Ltd. ┇ 212.199.61.55
+vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?type=tcp&security=reality&sni=www.apple.com&fp=random&flow=xtls-rprx-vision&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab#IL 🇮🇱 ┇ VLESS-TCP-RLT - Partner Communications Ltd. ┇ 185.95.231.156
 vless://1ffa8e68-3378-4cf4-b8f6-44bf3d46d106@185.95.231.233:443?type=tcp&security=none#IL 🇮🇱 ┇ VLESS-TCP-NTLS - Partner Communications Ltd. ┇ 185.95.231.233
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?type=tcp&security=reality&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab#IL 🇮🇱 ┇ VLESS-TCP-RLT - Partner Communications Ltd. ┇ 185.95.231.156
-trojan://zume2k65-o8wc-q8pl-vt6h-xc8h26sx5dnr@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://3sueptem-sx11-59hz-r721-3md2d8p8o6mz@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://27c9xc80-hive-4d5e-yf9u-xea9qyosvw8w@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://d5anzeh0-4hfj-8e8t-qd2k-ijde41bvl943@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

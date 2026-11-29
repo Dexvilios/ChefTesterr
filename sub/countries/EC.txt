@@ -1,9 +1,9 @@
-trojan://fevbw0zz-8z79-wpmg-7iag-nij6jhxgwq6z@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://xiw4c1d5-a5ex-lw7t-bvmh-cs4m36n1knrs@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://vw67p25q-5vqi-na4p-s9u7-byxmamrgljxq@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://8qjskkhe-jp3g-x2ny-s7s7-vwib5s5gs5yu@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://hmdi8v6u-9bmd-wrnj-pthm-vid6b21emyut@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://cujhaovk-vc61-tc7u-g9j0-v8g5x9wkr68h@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ@38.165.231.25:990#EC 🇪🇨 ┇ SHADOWSOCKS-TCP-NTLS - SONDATECH S.A.S. ┇ 38.165.231.25
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@185.47.253.227:990#EC 🇪🇨 ┇ SHADOWSOCKS-TCP-NTLS - BrainStorm Network, Inc ┇ 185.47.253.227
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@179.49.5.114:989#EC 🇪🇨 ┇ SHADOWSOCKS-TCP-NTLS - PUNTONET S.A. ┇ 179.49.5.114
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@185.47.253.171:990#EC 🇪🇨 ┇ SHADOWSOCKS-TCP-NTLS - BrainStorm Network, Inc ┇ 185.47.253.171
-trojan://7zu0s5x9-xxg4-am94-6v32-kjg5ysxw3xjs@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://ky4fl9b3-14ph-sad1-p8nx-7ziy17qk56mc@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@179.49.5.114:989#EC 🇪🇨 ┇ SHADOWSOCKS-TCP-NTLS - PUNTONET S.A. ┇ 179.49.5.114
+trojan://ks65j332-lwj7-kjpf-oxqz-53kgwqw3bq82@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://1s8dgj2c-0yjz-1ycn-qjef-v70rtokc5vl2@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

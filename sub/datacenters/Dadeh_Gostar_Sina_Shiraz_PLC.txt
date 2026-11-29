@@ -1,6 +1,6 @@
-trojan://2b2wvurb-vrex-zmdj-7c07-m1tb5a7z6x7q@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://0ac4dh02-c8dq-srrj-1210-ec4luhfvq2b2@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://bxr2wzvf-cri3-uzib-w5rq-itzpqili652t@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://59eadf7a-23d3-459f-8e8b-ed1581940f98@dl2.mbndadwsdf132131.torkey.ir:443?type=ws&security=tls&path=/games/fortnite&sni=dl2.mbndadwsdf132131.torkey.ir#IR 🇮🇷 ┇ VLESS-WS-TLS - Dadeh Gostar Sina Shiraz PLC ┇ 188.212.96.177
-trojan://8ch1uolc-2nuu-hj77-3odb-94e9blt4a29b@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://jo663r7t-lmsh-s9z6-pvfw-0ymqnjqmkvpy@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://kjqikgfm-dy3i-q6yc-v6pz-nis3to71ydue@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://l6uqbtao-lcke-v91n-ibls-l0r4nbfefiz9@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://iz91evev-4ql9-yz3d-9fcs-4178dirqwwwm@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://b856294d-5767-4878-8cf5-c1d5ffbfb284@dl2.mbndadwsdf132131.torkey.ir:2096?type=ws&security=tls&path=/assets/ws&sni=dl2.mbndadwsdf132131.torkey.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Dadeh Gostar Sina Shiraz PLC ┇ 188.212.96.177
+trojan://fwf7q2z2-fvak-9dvg-7zlk-90om0zhw94us@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://70rs980t-rgq6-f4n4-6hfc-ol93u8gub51x@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

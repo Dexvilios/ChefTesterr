@@ -1,10 +1,10 @@
-trojan://edpburxm-n3gj-nq7p-e84x-x8puy59jldus@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://zrsbsgn0-8dcf-6poh-iezy-8enhjklrhvg7@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://k4q6t4jc-b3x2-d9ku-32kp-ptuch7xu3md1@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-trojan://eea50240-af91-11ed-b638-205c6d5f5d78@104.251.123.106:443?sni=bmi.ir&peer=bmi.ir&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - 1GSERVERS ┇ 104.251.123.106
-vless://0cf7bb7c-cf49-4e1c-aa98-f33cbe3cb156@pq.us02.yydjc.top:443?type=tcp&security=reality&sni=updates.cdn-apple.com&fp=ios&flow=xtls-rprx-vision&pbk=AzQlCUikY30iQK5pgK2nW_AiYJkvi2Lm5rDjWGHvzUo&sid=182dc224#US 🇺🇸 ┇ VLESS-TCP-RLT - 1GSERVERS ┇ 142.202.242.146
-trojan://1d4ddd40-3134-11ee-8623-1239d0255272@206.168.190.219:8443?sni=ba24.ir&peer=ba24.ir&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - 1GSERVERS ┇ 206.168.190.219
+trojan://d5t858ta-85pt-vy3s-jgro-qo8daam8ezc5@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://maen9fed-q7dg-xfi9-8twc-mi0g2z9ktbgb@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://v23ep2uf-6oyp-swnh-p2x1-3751cy1yx0js@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://0cf7bb7c-cf49-4e1c-aa98-f33cbe3cb156@pq.us01.yydjc.top:443?type=tcp&security=reality&sni=updates.cdn-apple.com&fp=ios&flow=xtls-rprx-vision&pbk=XpaYw0-hwSPxgV8K-WUbEaxbAwxjYVpDkDGOMONwUiA&sid=79f44f5c#US 🇺🇸 ┇ VLESS-TCP-RLT - 1GSERVERS ┇ 142.202.241.250
+trojan://1d4ddd40-3134-11ee-8623-1239d0255272@206.168.190.219:8443?sni=ba24.ir&peer=ba24.ir&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - 1GSERVERS ┇ 206.168.190.219
 vmess://eyJ2IjoiMiIsInBzIjoiVVMgXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFx1MjUwNyBWTUVTUy1XUy1UTFMgLSAxR1NFUlZFUlMgXHUyNTA3IDIwNi4xNjguMTkwLjIxOCIsImFkZCI6IjIwNi4xNjguMTkwLjIxOCIsInBvcnQiOjIwODcsImlkIjoiNjhiZDBjYTAtMzEzMS0xMWVlLWIwMzItMjA1YzZkNWY1ZDc4IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiYXV0byIsInBhdGgiOiIvVjJSYXl5Tkd2cG4iLCJ0bHMiOiJ0bHMifQ
-trojan://8jqiminy-ut4f-x3jx-vfft-5ljbw2j99ona@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://pw37ellk-6g1l-9ay7-l9rw-0se646ohlut5@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://0cf7bb7c-cf49-4e1c-aa98-f33cbe3cb156@pq.us02.yydjc.top:443?type=tcp&security=reality&sni=updates.cdn-apple.com&fp=ios&flow=xtls-rprx-vision&pbk=AzQlCUikY30iQK5pgK2nW_AiYJkvi2Lm5rDjWGHvzUo&sid=182dc224#US 🇺🇸 ┇ VLESS-TCP-RLT - 1GSERVERS ┇ 142.202.241.210
+trojan://eea50240-af91-11ed-b638-205c6d5f5d78@104.251.123.106:443?sni=bmi.ir&peer=bmi.ir&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - 1GSERVERS ┇ 104.251.123.106
+trojan://5g6wx75y-z8f2-bhaf-c6a1-heg6fbqwg3tk@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://z6w96ufd-6muk-r89l-f2uc-t3252ab4087h@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

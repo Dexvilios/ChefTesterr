@@ -1,8 +1,8 @@
-trojan://knfiy1co-69vr-g856-xr4r-egyp2dedaj9z@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://4digghjh-ttfs-6zco-2kys-qdoskgye9x7e@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://21sk68dl-6874-2d50-y3o1-kltrhh886ava@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://966f0699-c63c-4509-af6c-3ebbfd28dd01@connectivitycheck.clients3.gstatic-com.android.generate-204.edge-cache.deepcloudview.com:443?type=xhttp&security=reality&path=/generate_204&sni=connectivitycheck.gstatic.com&fp=chrome&pbk=zMeFpcu-ppUKh_am7bNYWtLehvtvhjocEPP8efg1Jg4&sid=c19a7e3b42#CA 🇨🇦 ┇ VLESS-XHTTP-RLT - TELUS Communications ┇ 99.199.83.4
-vless://71f7fdd0-cb8d-4347-8130-13825dd99d02@edgedl.android.updates.redirector-gvt1-com.edge-cache.deepcloudview.com:443?type=tcp&security=reality&sni=redirector.gvt1.com&fp=chrome&flow=xtls-rprx-vision&pbk=zMeFpcu-ppUKh_am7bNYWtLehvtvhjocEPP8efg1Jg4&sid=8c1f3a9e7b#CA 🇨🇦 ┇ VLESS-TCP-RLT - TELUS Communications ┇ 99.199.83.29
+trojan://4pq7zfi0-460c-inm0-1cey-y2z1ok7tepkb@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://kf7xyebh-65f9-nvek-fhk6-b9oheb8s9opy@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://47pwob8y-ktzt-9fbz-5j5a-fxtfxzn1gfwj@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://de9e93dc-9ce2-4c8f-839c-f6f3a58a10bb@99.199.73.47:6068?type=tcp&security=none#CA 🇨🇦 ┇ VLESS-TCP-NTLS - TELUS Communications ┇ 99.199.73.47
-trojan://len3gpop-iuap-8mu6-22in-3jfdsncc53fq@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://yf3d07k9-5s5n-dvgz-s3ml-i2y32j2l3tfi@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://71f7fdd0-cb8d-4347-8130-13825dd99d02@edgedl.android.updates.redirector-gvt1-com.edge-cache.deepcloudview.com:443?type=tcp&security=reality&sni=redirector.gvt1.com&fp=chrome&flow=xtls-rprx-vision&pbk=zMeFpcu-ppUKh_am7bNYWtLehvtvhjocEPP8efg1Jg4&sid=8c1f3a9e7b#CA 🇨🇦 ┇ VLESS-TCP-RLT - TELUS Communications ┇ 99.199.83.29
+vless://966f0699-c63c-4509-af6c-3ebbfd28dd01@connectivitycheck.clients3.gstatic-com.android.generate-204.edge-cache.deepcloudview.com:443?type=xhttp&security=reality&path=/generate_204&sni=connectivitycheck.gstatic.com&fp=chrome&pbk=zMeFpcu-ppUKh_am7bNYWtLehvtvhjocEPP8efg1Jg4&sid=c19a7e3b42#CA 🇨🇦 ┇ VLESS-XHTTP-RLT - TELUS Communications ┇ 99.199.83.4
+trojan://owr1ivak-odlj-11x7-cq2m-w9bj9k5z48ts@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://r2wic3yn-17pm-jfez-cn64-xdhp01x3slac@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

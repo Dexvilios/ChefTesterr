@@ -1,8 +1,8 @@
-trojan://nxqtp5h4-lgm3-az9a-j99b-pcjhzsatqovd@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://oslxygnc-8z8s-841f-dmzm-g06ygibzpc96@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://9dcyyscv-7q4d-ix8e-8ztv-jy1enf94fsrr@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://yzbbiho6-pn7g-n7nx-892v-gg9lzz2xtaiq@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://drqsi5oj-pkgr-0jaw-37mg-vccbqm0inpv1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://b92ak4w0-jcg8-4ap6-m65r-ix09r2nbcqug@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@suqmci.deev-guard.ir:3036?type=tcp&security=none#VE 🇻🇪 ┇ VLESS-TCP-NTLS - COGENT-174 ┇ 38.17.65.129
 vless://d5b44b89-ca73-4b82-a494-a72054c31df3@45.195.228.198:443?type=tcp&security=reality&sni=storage.yandex.net&fp=chrome&flow=xtls-rprx-vision&pbk=66-fz0xjwauydj29EfFKyPHjJ2CIGaGSsJ6hsB--zAc&sid=de8d3223e7d85761#VE 🇻🇪 ┇ VLESS-TCP-RLT - COLNETWORK C.A. ┇ 45.195.228.198
-vless://ec572cf0-1337-4c51-b4ec-ff2f538c1f4c@tr2.h1cloud.net:25375?type=grpc&security=reality&sni=www.bing.com&fp=random&pbk=PdiXtqIEtNpVRKgB1WCKnmIOC7yJ-VR4uUe1uYjcqXM&sid=8e2a0cd6de5dc50a#VE 🇻🇪 ┇ VLESS-GRPC-RLT - COGENT-174 ┇ 38.17.65.114
 vless://e96114fa-8fb6-43fb-90c8-ebfce914fc8e@tu.g-boot.ir:443?type=tcp&security=reality&sni=www.nvidia.com&fp=chrome&flow=xtls-rprx-vision&pbk=KaVqOudPdBy9TIEDxGMN_fcOGlKJmNg2e2grikDJ2lE&sid=9a597f16c2171bab#VE 🇻🇪 ┇ VLESS-TCP-RLT - COGENT-174 ┇ 38.17.65.8
-trojan://q033564q-r95j-rowx-r4zu-7e1qt2vyk48s@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://dbs3uu62-web1-b13b-tvcv-3rj7q3aka75z@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://fv3npkfs-9oaa-6ylf-bl6e-aeeslonqsj4v@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://7acfx3z7-phbe-13jr-2a19-f5cnlfbwgvg0@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

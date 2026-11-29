@@ -1,7 +1,7 @@
-trojan://7ez22njj-ou80-83yx-k2ws-azdrilpmperr@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://r9slwvp0-usq7-trr6-lv1t-ekiifgk4bzbm@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://9lcsh34t-654e-dail-b75h-68fsjjxguonn@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://is94sjtw-fzji-8xww-m48t-xiy4l4vi48l2@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://3hv1vy4h-2bz3-ku5z-0vvg-ao2r2ug649s2@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://66oim0ta-xt7u-lyvk-mcpl-bnznfemo22yy@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://3977434d-6a9b-4858-8ced-80326ba5e367@103.172.197.2:29172?type=tcp&security=tls&sni=aws.amazon.com&fp=chrome&flow=xtls-rprx-vision#ID 🇮🇩 ┇ VLESS-TCP-TLS - PT Cahaya Solusindo Internusa ┇ 103.172.197.2
 vless://f8c9d2a1-da40-4f90-b671-11772a0b13d6@103.172.197.3:16006?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=ll7JTP628PuBMZJvx6fuhGSmCRSURnReAetmhCEL8GU#ID 🇮🇩 ┇ VLESS-TCP-RLT - PT Cahaya Solusindo Internusa ┇ 103.172.197.3
-trojan://miegww9o-bhjf-rk50-zsuf-9zp8odnp2xio@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://rxrj6a2y-co3k-esxy-a4df-wmd6w3ug110x@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://c9l7681q-gqd5-l4l6-8cnp-t4qwznzxge0e@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://sofkixlr-m62k-z4uw-e1l7-dz3ymbv01dk5@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

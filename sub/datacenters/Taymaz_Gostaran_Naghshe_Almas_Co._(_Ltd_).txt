@@ -1,7 +1,8 @@
-trojan://5g6oa21t-v7km-9w88-o1e6-swajcyqryzcw@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://7awv2udc-r1ok-6uzb-xvmi-34lnq0mguv5z@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://j7oyqrtg-slkd-lpa7-lxoo-j72l1ri0i8h7@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://f55t87o8-2zzj-t0lq-6qf4-al649zypkf6f@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://l7htay79-nua6-9l9f-xlsz-8vehz05olr9h@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://qt00ysxo-oo7e-ui1p-bm8w-sr0lu30ww2l7@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://0292e6d7-2c8c-4404-b980-04a0b8365028@finbot.zoro03.shop:47541?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Taymaz Gostaran Naghshe Almas Co. ( Ltd ) ┇ 185.235.197.226
+vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFRheW1heiBHb3N0YXJhbiBOYWdoc2hlIEFsbWFzIENvLiAoIEx0ZCApIFx1MjUwNyAxOTQuMS4xNTUuMjMxIiwiYWRkIjoiZGwxLmFybWQuZnVuIiwicG9ydCI6NDQzLCJpZCI6IjcyZWM4ZWFmLTZhNjctNDAyNi1hZWE2LTk2M2UzYTljYTE2YSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIn0
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFRheW1heiBHb3N0YXJhbiBOYWdoc2hlIEFsbWFzIENvLiAoIEx0ZCApIFx1MjUwNyAxOTQuMS4xNTUuMTc1IiwiYWRkIjoiZGUxLnRyYjJ2LmJsb2ciLCJwb3J0Ijo4ODgwLCJpZCI6IjI1NTlmMzZhLTllN2EtNDFkNC04NGYyLTBmNjBlMGU3YWUyNyIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIn0
-trojan://bvxwxg6a-ts7w-jyye-weqq-zknnq4oha7nq@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://1j2icp99-76sw-gq6v-3tej-wbb7eyhpffuy@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://j68kv2hz-db5a-zzt9-lgd4-7ypufn5p7kjf@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://2e1qpd7y-zfzr-0dv3-2k3n-oyzsgp5aufab@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,11 +1,11 @@
-trojan://upk3708l-1wo5-w4ig-6oh7-gqf7o9ka72ms@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-28 | 23:37 ]
-trojan://n279yv9r-0azu-2djv-qc6u-m8hj5bpt3q84@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://j6ya6nut-ob4y-n6t6-ypa0-mwisyhsrqije@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://bikvlfxw-jc2p-bfvc-2ula-66g8luth7lrx@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
+trojan://chww052x-p1fo-pwn1-mz18-6tu4olygufd6@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://oxl8f2zv-j978-r9ae-yux4-u98c60udcbp8@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://fbb74aa8-b89a-4f20-9504-6b25aadf6681@pol3.freeinternat.com:443?type=tcp&security=reality&sni=pol3.freeinternat.com&fp=chrome&flow=xtls-rprx-vision&pbk=bZpzmeWiEJyJQy0W2hHc34Nr6BuFXj1UDd80Cbwh1Fk&sid=ff776ff77be48b88#PL 🇵🇱 ┇ VLESS-TCP-RLT - Korbank S. A. ┇ 83.168.108.179
 vless://17360870-9c2f-4bfc-9e0c-9aca386606a3@83.168.91.61:443?type=tcp&security=reality&sni=ya.ru&fp=randomized&flow=xtls-rprx-vision&pbk=bkQ2euy5Ls1EELvms1JGr4Bwey673s5CAvSs6b3XzwA#PL 🇵🇱 ┇ VLESS-TCP-RLT - Korbank S. A. ┇ 83.168.91.61
+vless://9cb8d71c-fe06-4402-a591-eaa1f173b890@83.168.91.16:443?type=grpc&security=tls&sni=pl-exit-02.10media.top&fp=chrome#PL 🇵🇱 ┇ VLESS-GRPC-TLS - Korbank S. A. ┇ 83.168.91.16
 vless://a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a@83.168.71.216:443?type=tcp&security=reality&sni=ads.x5.ru&fp=chrome&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=2f49bccf11150ef2#PL 🇵🇱 ┇ VLESS-TCP-RLT - Korbank S. A. ┇ 83.168.71.216
 vless://9cb8d71c-fe06-4402-a591-eaa1f173b890@stratafolio.10media.top:443?type=grpc&security=tls&sni=stratafolio.10media.top&fp=firefox#PL 🇵🇱 ┇ VLESS-GRPC-TLS - Korbank S. A. ┇ 83.168.90.20
-vless://9cb8d71c-fe06-4402-a591-eaa1f173b890@83.168.91.16:443?type=grpc&security=tls&sni=pl-exit-02.10media.top&fp=chrome#PL 🇵🇱 ┇ VLESS-GRPC-TLS - Korbank S. A. ┇ 83.168.91.16
-vless://fbb74aa8-b89a-4f20-9504-6b25aadf6681@pol3.freeinternat.com:443?type=tcp&security=reality&sni=pol3.freeinternat.com&fp=chrome&flow=xtls-rprx-vision&pbk=bZpzmeWiEJyJQy0W2hHc34Nr6BuFXj1UDd80Cbwh1Fk&sid=ff776ff77be48b88#PL 🇵🇱 ┇ VLESS-TCP-RLT - Korbank S. A. ┇ 83.168.108.179
 vless://17360870-9c2f-4bfc-9e0c-9aca386606a3@212.127.78.105:443?type=tcp&security=reality&sni=ya.ru&fp=randomized&flow=xtls-rprx-vision&pbk=bkQ2euy5Ls1EELvms1JGr4Bwey673s5CAvSs6b3XzwA#PL 🇵🇱 ┇ VLESS-TCP-RLT - Korbank S. A. ┇ 212.127.78.105
-trojan://3c1orw4t-cu9x-lfg7-9sn5-4oiodlciqe4e@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://wdm4u4q7-hdmm-15e5-hup9-hr0d3brrodjp@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://n5npehur-d7ww-nkzg-pwqm-1smzwmspsus0@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://iuenoj6m-iim4-ays3-hfwm-lv8xcjq1khcy@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
