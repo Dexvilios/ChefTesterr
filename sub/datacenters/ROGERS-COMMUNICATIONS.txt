@@ -1,7 +1,7 @@
-trojan://u6ajuh7l-ud2u-cgkf-8hgg-o3zrjo2zrvpo@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://q4mlmylp-zgl2-0cly-7yjk-dzu6xfb8u36s@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://vv7e3aw1-3vo6-3hko-dit7-cich35z4rc6t@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8@72.140.224.197:812#CA 🇨🇦 ┇ SHADOWSOCKS-TCP-NTLS - ROGERS-COMMUNICATIONS ┇ 72.140.224.197
+trojan://2hbryidl-10hy-cruv-c527-x8pcej692pk5@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://nwtody2i-s34u-pwcp-pkfo-qjgdaa0j33pi@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://o9scosdr-2wnw-jzhf-g3xx-3ov9bib9wgnl@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8@72.140.224.195:800#CA 🇨🇦 ┇ SHADOWSOCKS-TCP-NTLS - ROGERS-COMMUNICATIONS ┇ 72.140.224.195
-trojan://3ws4lyhn-pt7q-hcyy-g8ca-ifjpsz207byp@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://dia4vwqt-umiz-8ail-sw2y-rk4xl5wj8s4s@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8@72.140.224.197:812#CA 🇨🇦 ┇ SHADOWSOCKS-TCP-NTLS - ROGERS-COMMUNICATIONS ┇ 72.140.224.197
+trojan://h6wsvh8z-4rjd-gg1k-f9yz-4h11t442f2f3@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://hieb2k6f-va40-4dh2-frvu-53l53gorij84@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,14 +1,14 @@
-trojan://241njj25-ormw-m3vi-r9gv-fku2poed5euc@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://fbuw49em-lf2o-hwjl-n6tl-6xgzaljaw6pn@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://cifu5exu-givj-m5lb-yqrr-psh905diqy9e@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://q6za73l6-3bvt-bpqu-uzgn-ra5ov96dwvb6@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://0ov2uh7j-9vp6-juhb-myow-bobv3dj4e2r5@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://77bpuacb-ehmt-pylp-qgea-ku2c9j5sm5pp@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://4d77a5d2-51ed-4494-b38a-87f340591db6@che.pink-service.ru:443?type=tcp&security=reality&sni=www.google.com&fp=chrome&flow=xtls-rprx-vision&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad#CH 🇨🇭 ┇ VLESS-TCP-RLT - Private Layer INC ┇ 141.255.162.164
+vless://90157e25-cee1-4217-921e-91f300bc1a24@31.7.60.250:443?type=tcp&security=reality&sni=perevodchiki.su&fp=chrome&flow=xtls-rprx-vision&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32#CH 🇨🇭 ┇ VLESS-TCP-RLT - Private Layer INC ┇ 31.7.60.250
+ss://YWVzLTEyOC1nY206Mzk3OTFhMDA3OTQ3ZjMwNzFlMTA1Yjc2MzVlM2VmMTg3@38.180.162.98:14821#CH 🇨🇭 ┇ SHADOWSOCKS-TCP-NTLS - Private Layer INC ┇ 38.180.162.98
 vless://8007dda2-aed2-4514-8299-6e3edbdb015b@179.43.170.84:443?type=tcp&security=reality&sni=si2.greenzone12.com&flow=xtls-rprx-vision&pbk=hyOYRfDSIYyqALQt3N2H0RjK8gbV1JvPTkNACC4PJF8&sid=8718c58d3d51db59#CH 🇨🇭 ┇ VLESS-TCP-RLT - Private Layer INC ┇ 179.43.170.84
 vless://2cbba076-cadf-4f45-9335-ab1dc46c8d04@179.43.178.29:8443?type=xhttp&security=reality&path=/edge/7cb87eae5259/&sni=swing-21cdn.cachenova-cdn.cc&pbk=8QMMl_kMbeWlk7jKTsxMKYY_gjUsTOa07ubb_LUIzGM&sid=7fc3b6ea907a1a21#CH 🇨🇭 ┇ VLESS-XHTTP-RLT - Private Layer INC ┇ 179.43.178.29
-vless://90157e25-cee1-4217-921e-91f300bc1a24@31.7.60.250:443?type=tcp&security=reality&sni=perevodchiki.su&fp=chrome&flow=xtls-rprx-vision&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32#CH 🇨🇭 ┇ VLESS-TCP-RLT - Private Layer INC ┇ 31.7.60.250
-vless://4d77a5d2-51ed-4494-b38a-87f340591db6@che.pink-service.ru:443?type=tcp&security=reality&sni=www.google.com&fp=chrome&flow=xtls-rprx-vision&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad#CH 🇨🇭 ┇ VLESS-TCP-RLT - Private Layer INC ┇ 141.255.162.164
-vmess://eyJ2IjoiMiIsInBzIjoiQ0ggXHVkODNjXHVkZGU4XHVkODNjXHVkZGVkIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFByaXZhdGUgTGF5ZXIgSU5DIFx1MjUwNyAxNzkuNDMuMTQwLjI0IiwiYWRkIjoiMTc5LjQzLjE0MC4yNCIsInBvcnQiOjQyODMxLCJpZCI6ImE5MjVhOThjLWFkN2EtNDBjNi05ZmRmLTEzMGExZGU2OTQxNiIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwicGF0aCI6Ii8zeCJ9
-vless://90157e25-cee1-4217-921e-91f300bc1a24@46.19.138.214:443?type=tcp&security=reality&sni=perevodchiki.su&fp=firefox&flow=xtls-rprx-vision&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32#CH 🇨🇭 ┇ VLESS-TCP-RLT - Private Layer INC ┇ 46.19.138.214
-vless://90157e25-cee1-4217-921e-91f300bc1a24@prvtch.titun.su:443?type=tcp&security=reality&sni=perevodchiki.su&flow=xtls-rprx-vision&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32#CH 🇨🇭 ┇ VLESS-TCP-RLT - Private Layer INC ┇ 179.43.166.189
-ss://YWVzLTEyOC1nY206Mzk3OTFhMDA3OTQ3ZjMwNzFlMTA1Yjc2MzVlM2VmMTg3@38.180.162.98:14821#CH 🇨🇭 ┇ SHADOWSOCKS-TCP-NTLS - Private Layer INC ┇ 38.180.162.98
 vless://9dd38d60-e683-47c6-bd53-d71bdfee78f3@179.43.187.67:443?type=tcp&security=tls&sni=portal.mavexa.ir#CH 🇨🇭 ┇ VLESS-TCP-TLS - Private Layer INC ┇ 179.43.187.67
-trojan://ie4vlbzo-w4z6-xg11-3l23-8pmubcps08ex@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://t8kgqo6g-2uhx-kqht-o21v-nxgvfbrlfeo2@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://90157e25-cee1-4217-921e-91f300bc1a24@46.19.138.214:443?type=tcp&security=reality&sni=perevodchiki.su&fp=firefox&flow=xtls-rprx-vision&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32#CH 🇨🇭 ┇ VLESS-TCP-RLT - Private Layer INC ┇ 46.19.138.214
+vmess://eyJ2IjoiMiIsInBzIjoiQ0ggXHVkODNjXHVkZGU4XHVkODNjXHVkZGVkIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFByaXZhdGUgTGF5ZXIgSU5DIFx1MjUwNyAxNzkuNDMuMTQwLjI0IiwiYWRkIjoiMTc5LjQzLjE0MC4yNCIsInBvcnQiOjQyODMxLCJpZCI6ImE5MjVhOThjLWFkN2EtNDBjNi05ZmRmLTEzMGExZGU2OTQxNiIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwicGF0aCI6Ii8zeCJ9
+vless://90157e25-cee1-4217-921e-91f300bc1a24@prvtch.titun.su:443?type=tcp&security=reality&sni=perevodchiki.su&flow=xtls-rprx-vision&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32#CH 🇨🇭 ┇ VLESS-TCP-RLT - Private Layer INC ┇ 179.43.166.189
+trojan://qrlj5gga-bnhv-71so-tofo-i1oky0oqwryg@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://ylr60qy3-5s4l-klw4-m46u-6cp1joj0khdh@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

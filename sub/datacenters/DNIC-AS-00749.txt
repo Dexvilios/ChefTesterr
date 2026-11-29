@@ -1,11 +1,11 @@
-trojan://z9sja7sm-wtpl-b1c6-xs5p-vz5gt91ehv9s@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://6a7459wt-8f67-at2m-smh3-hksoc87wm726@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://exkk9zv9-tsqe-s50q-su0b-fscwgsluutqe@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://mcndhac3-7my5-7iac-3y3t-dc4oaynfqg30@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://53q31jrt-lycq-3vhm-h7r5-y919tq4wc9on@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://2sf6g9jo-d5va-g48b-795g-cr4a9463seaf@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+ss://YWVzLTI1Ni1nY206MTIzNDU2@6.1.2.2:4#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - DNIC-AS-00749 ┇ 6.1.2.2
+ss://YWVzLTI1Ni1nY206MTIzNDU2@7.1.6.7:2#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - DNIC-AS-00749 ┇ 7.1.6.7
 ss://YWVzLTI1Ni1nY206MTIzNDU2@7.6.2.3:6#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - DNIC-AS-00749 ┇ 7.6.2.3
 ss://YWVzLTI1Ni1nY206MTIzNDU2@7.2.0.8:1#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - DNIC-AS-00749 ┇ 7.2.0.8
-ss://YWVzLTI1Ni1nY206MTIzNDU2@7.2.9.8:6#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - DNIC-AS-00749 ┇ 7.2.9.8
-ss://YWVzLTI1Ni1nY206MTIzNDU2@7.1.6.7:2#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - DNIC-AS-00749 ┇ 7.1.6.7
 ss://YWVzLTI1Ni1nY206MTIzNDU2@6.1.4.2:3#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - DNIC-AS-00749 ┇ 6.1.4.2
-ss://YWVzLTI1Ni1nY206MTIzNDU2@6.1.2.2:4#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - DNIC-AS-00749 ┇ 6.1.2.2
-trojan://hmog66h3-lvsj-f850-akfr-edbkllbc5ooz@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://x0oa89dk-hv46-eacg-d8qt-t7ckf3dghho9@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://YWVzLTI1Ni1nY206MTIzNDU2@7.2.9.8:6#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - DNIC-AS-00749 ┇ 7.2.9.8
+trojan://gpugpr5x-u6wq-0yt7-25mk-0jcek8jk3g36@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://32z27h6o-gk6g-i07v-4bya-tkeshpu492k1@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

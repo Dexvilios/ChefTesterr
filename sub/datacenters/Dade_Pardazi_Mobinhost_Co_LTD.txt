@@ -1,6 +1,6 @@
-trojan://xv81502l-zxvs-tjsi-s95l-p2e1xud6javr@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://w5pshwdp-0pqr-0lto-nrak-ad3i00fi6apr@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://f5ovsbeh-f39j-0isf-g3nb-hskllxigieis@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://pudl9qqo-wxxl-vquq-uto1-w5evvauh36wa@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://oltosus9-aczx-67ji-0ext-iaza488j74yf@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://16uyhqk8-5mcj-5yfx-p9mj-hr41qequ1bvi@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://38928290-00af-4255-9006-57df913e1f95@gama.ir:80?type=ws&security=none&path=/@custom_config?ed=2056#IR 🇮🇷 ┇ VLESS-WS-NTLS - Dade Pardazi Mobinhost Co LTD ┇ 185.53.142.132
-trojan://j1fw8n8w-fxx1-0ir9-thbq-sz42l4mb54u5@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://5rvtf84r-h157-irrf-lpjg-qvts7bm8msvo@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://jcohr5zd-fo71-qp4q-dr46-8gdxl8xxj1go@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://qa4m2pk3-qni4-gmbn-i91r-4rvumhokkwdx@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,13 +1,12 @@
-trojan://q2wxjlsv-yi1v-irc5-1m47-salc61cgaa1f@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://giutev4f-fdrc-9jyk-obje-wwi9ka034dq3@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://crw1351w-3tec-9k0w-z0l0-84fqx4n3pq8g@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://420349f3-6024-4457-bde6-b3d11183d728@31.216.62.198:20391?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Asiatech Data Transmission company ┇ 31.216.62.198
+trojan://g66r5dgu-n4do-1wxw-016s-tioapyd7vvwe@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://xgis5789-dcjd-ihj1-ikuj-65piug15nkgl@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://g71iozdw-jjuh-pan5-h0t6-n2m2dv6gudsu@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://eLpjAXg6pM@sv1.ahsg.top:5060?sni=vkvd127.mycdn.me&peer=vkvd127.mycdn.me&security=tls#IR 🇮🇷 ┇ TROJAN-TCP-TLS - Asiatech Data Transmission company ┇ 79.127.66.2
-vless://aca7039a-eb24-404d-94ac-28099c5b9afd@79.127.70.123:2083?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Asiatech Data Transmission company ┇ 79.127.70.123
-vless://dfbc8ba5-b414-4910-940d-288ed2596b76@46.245.72.5:21261?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Asiatech Data Transmission company ┇ 46.245.72.5
-vless://c381ed79-f3c9-4028-85ae-687795d89ece@de.ipsenter.org:443?type=tcp&security=reality&sni=play.google.com&fp=chrome&flow=xtls-rprx-vision&pbk=4-ou3SyJYZ2ptF0vXFdc02yIRTF4VF8m2XcUKJPsUyQ&sid=1128da54b05ec30c#IR 🇮🇷 ┇ VLESS-TCP-RLT - Asiatech Data Transmission company ┇ 212.33.205.206
 vless://6a89dc04-7781-46fe-b35c-e14a6b6e60b8@allsms.rozfa.com:443?type=ws&security=tls&path=/Telegram-@V2ray_Alpha/?ed=2048&sni=test-teSt-tEsT-teSt.pagES.DEv&fp=randomized#IR 🇮🇷 ┇ VLESS-WS-TLS - Asiatech Data Transmission company ┇ 79.127.127.68
-vless://c4ec4179-1d0b-41f5-ae98-fd46b1aa98e6@46.245.64.203:2095?type=ws&security=none&path=/#IR 🇮🇷 ┇ VLESS-WS-NTLS - Asiatech Data Transmission company ┇ 46.245.64.203
+vless://c381ed79-f3c9-4028-85ae-687795d89ece@de.ipsenter.org:443?type=tcp&security=reality&sni=play.google.com&fp=chrome&flow=xtls-rprx-vision&pbk=4-ou3SyJYZ2ptF0vXFdc02yIRTF4VF8m2XcUKJPsUyQ&sid=1128da54b05ec30c#IR 🇮🇷 ┇ VLESS-TCP-RLT - Asiatech Data Transmission company ┇ 212.33.205.206
+vless://aca7039a-eb24-404d-94ac-28099c5b9afd@79.127.70.123:2083?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Asiatech Data Transmission company ┇ 79.127.70.123
 vless://50414e45-4c5f-5a45-5553-31c10d21b463@sodyno.ir:443?type=ws&security=tls&path=/stream/PANEL_ZEUS/31c10d21b463/loc-0&sni=vnzrvgegufns.jqzq9wehu7os.workers.dev&fp=unsafe#IR 🇮🇷 ┇ VLESS-WS-TLS - Asiatech Data Transmission company ┇ 31.7.73.177
-trojan://edcspmf8-a07f-i6po-bson-v57y8yrdvf2j@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://6cac03vc-67gw-3kj1-npwu-4u3y1t1qajpu@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://420349f3-6024-4457-bde6-b3d11183d728@31.216.62.198:20391?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Asiatech Data Transmission company ┇ 31.216.62.198
+vless://dfbc8ba5-b414-4910-940d-288ed2596b76@46.245.72.5:21261?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Asiatech Data Transmission company ┇ 46.245.72.5
+trojan://h6474svq-x2bj-zsrd-6p75-ays6ljbe31lz@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://ucsry1pe-60ks-3hvn-0yje-gqsy69axff06@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,12 +1,12 @@
-trojan://p4ifd8tb-u5ze-0lar-qdt3-m3a62i7mer4l@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://7n39l051-4041-jod6-tweq-dbbtav72lmmk@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://6pt1qx7e-t1a4-pbi6-aycp-bsqgw0sjgrr3@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpSZHBtRWRERXRWb3dOcVBqY3YxVnMyVlcxTTc0Tk1Mcg@octpus.qavmuk.ir:2095#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Laser Company Ltd ┇ 94.139.179.52
-vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIExhc2VyIENvbXBhbnkgTHRkIFx1MjUwNyA5NC4xMzkuMTc5LjEyNCIsImFkZCI6Ijk0LjEzOS4xNzkuMTI0IiwicG9ydCI6NTA2NSwiaWQiOiI5Y2I1ZTc5OS1mMzA4LTRkNTItYjc2MS05YjRlOWMyZmY4NDIiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
-vless://be6eef5f-9ca9-4dd4-867a-5b2b71c828ce@94.139.179.86:2087?type=ws&security=tls&path=/&sni=tr.ultimatesvc.net#IR 🇮🇷 ┇ VLESS-WS-TLS - Laser Company Ltd ┇ 94.139.179.86
+trojan://zaj7bn4b-398a-k1oc-ivp2-991filctajr0@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://ytwdg1tl-6owa-i2at-p55q-ohfpywaoxpnt@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://8d474wep-h5e6-viyz-kd8o-t91xylsms4w6@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIExhc2VyIENvbXBhbnkgTHRkIFx1MjUwNyA5NC4xMzkuMTc5LjMyIiwiYWRkIjoidmlwMi5zaG93dGltZWxlc3Muc2l0ZSIsInBvcnQiOjgwNTUsImlkIjoiYjY0MWI0YWItMTNlNi00ZGQ4LTgwM2YtMWI4OTE0MTljM2Q1IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
-vless://19e1ff06-75fb-4729-861a-e73731c4ba87@94.139.180.31:1980?type=xhttp&security=reality&path=/&sni=play.google.com&fp=chrome&pbk=nul73yl3xabE3lUOu9JZpYNE2ahSuPmcuuYcY_OecQo&sid=0ab72b7d6710b4f8#IR 🇮🇷 ┇ VLESS-XHTTP-RLT - Laser Company Ltd ┇ 94.139.180.31
-vless://92e400bc-6590-442e-e40e-4deb818b894b@88.135.43.117:249?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Laser Company Ltd ┇ 88.135.43.117
+vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIExhc2VyIENvbXBhbnkgTHRkIFx1MjUwNyA5NC4xMzkuMTc5LjEyNCIsImFkZCI6Ijk0LjEzOS4xNzkuMTI0IiwicG9ydCI6NTA2NSwiaWQiOiI5Y2I1ZTc5OS1mMzA4LTRkNTItYjc2MS05YjRlOWMyZmY4NDIiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpSZHBtRWRERXRWb3dOcVBqY3YxVnMyVlcxTTc0Tk1Mcg@octpus.qavmuk.ir:2095#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Laser Company Ltd ┇ 94.139.179.52
+vless://be6eef5f-9ca9-4dd4-867a-5b2b71c828ce@94.139.179.86:2087?type=ws&security=tls&path=/&sni=tr.ultimatesvc.net#IR 🇮🇷 ┇ VLESS-WS-TLS - Laser Company Ltd ┇ 94.139.179.86
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIExhc2VyIENvbXBhbnkgTHRkIFx1MjUwNyA2Mi42MC4xNzUuMTEwIiwiYWRkIjoiNjIuNjAuMTc1LjExMCIsInBvcnQiOjg0NDAsImlkIjoiNWVmM2ZhOGUtNzE3ZC00NDI2LWFhMDYtYTE5MGM4NGEwZmQ3IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Imh0dHAiLCJwYXRoIjoiLyJ9
-trojan://voyfu8zy-dodk-k8qr-y9z5-yai1vje9r7ep@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://fm72lmf3-wqkg-fbak-2gme-g6x50jcldqml@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://92e400bc-6590-442e-e40e-4deb818b894b@88.135.43.117:249?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Laser Company Ltd ┇ 88.135.43.117
+vless://19e1ff06-75fb-4729-861a-e73731c4ba87@94.139.180.31:1980?type=xhttp&security=reality&path=/&sni=play.google.com&fp=chrome&pbk=nul73yl3xabE3lUOu9JZpYNE2ahSuPmcuuYcY_OecQo&sid=0ab72b7d6710b4f8#IR 🇮🇷 ┇ VLESS-XHTTP-RLT - Laser Company Ltd ┇ 94.139.180.31
+trojan://midkgdni-cu75-5vzt-grwx-q0k7aj9xvgze@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://xxmezqhy-vzdx-4kmf-8vzl-xoop1vcfd250@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,11 +1,11 @@
-trojan://7m7hscnn-vv2n-uug2-fu6c-d8ockswhf67s@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://05b546s4-445l-yu5g-u5uj-qbfg23ishisr@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://6ju9ei0e-and9-cjbz-k0fb-6945299q72ep@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://0d1vc3qs-bdys-ol6b-3f4e-12eroltxcdhh@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://s21zgjuf-zbzj-e3kr-cb6g-5jmqd3o5gcp4@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://wlqnc0su-jwjl-e039-fe8i-3q22ragg6fah@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://fe75304a-2e17-4eae-b5ce-05b39aff83b2@95.38.233.100:28110?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Fanava Group ┇ 95.38.233.100
-vless://a6cfc07b-964a-4737-a089-69abefcdb509@ir.g-boot.ir:443?type=tcp&security=reality&sni=www.nvidia.com&fp=chrome&flow=xtls-rprx-vision&pbk=KaVqOudPdBy9TIEDxGMN_fcOGlKJmNg2e2grikDJ2lE&sid=9a597f16c2171bab#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fanava Group ┇ 95.38.165.15
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowSkNIVTFzVjM0TTVUVzRkNExIOFNHbkp0NXhtT2ZZMw@bash.mrvservice.ir:3230#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Fanava Group ┇ 95.38.54.207
-vless://e86e49bc-2ea0-482f-9a2f-c234c941f384@95.38.233.174:443?type=tcp&security=reality&sni=www.zoom.com&fp=firefox&pbk=6l6WHp_OlkaoqE0OAW3vN17tG7JW091Q0puhPiNuxRQ&sid=5e76fb5ee25421fd#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fanava Group ┇ 95.38.233.174
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206MUp2bG10VDR2OHkxeUdjekR0VDZXdz09OmtZa2VaUk5vL1VyeE1HeGtKWHRoMGc9PQ@95.38.68.148:2089#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Fanava Group ┇ 95.38.68.148
+vless://e86e49bc-2ea0-482f-9a2f-c234c941f384@95.38.233.174:443?type=tcp&security=reality&sni=www.zoom.com&fp=firefox&pbk=6l6WHp_OlkaoqE0OAW3vN17tG7JW091Q0puhPiNuxRQ&sid=5e76fb5ee25421fd#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fanava Group ┇ 95.38.233.174
 vless://8271f073-e156-4dd5-a4dd-5f6d70cf5f20@95.38.163.77:443?type=tcp&security=reality&sni=www.actionvfx.com&fp=firefox&pbk=_OmNcv89o5SDt4H3ButRX9UynGIVwNZR250w4Zie-yk&sid=73693dea6faae051#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fanava Group ┇ 95.38.163.77
-trojan://6fre6v2v-uvwm-l9bf-8z6g-zvl7xppu1bse@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://se1ke56o-a82j-uld9-vsjd-f6qfmhnlheqh@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://a6cfc07b-964a-4737-a089-69abefcdb509@ir.g-boot.ir:443?type=tcp&security=reality&sni=www.nvidia.com&fp=chrome&flow=xtls-rprx-vision&pbk=KaVqOudPdBy9TIEDxGMN_fcOGlKJmNg2e2grikDJ2lE&sid=9a597f16c2171bab#IR 🇮🇷 ┇ VLESS-TCP-RLT - Fanava Group ┇ 95.38.165.15
+trojan://j9nb19g1-x0mv-i2iz-2m6g-8ktvlkm1vh6b@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://lfk2lxd9-xnpe-ff3s-gbx1-dhx7g0rkkx6e@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

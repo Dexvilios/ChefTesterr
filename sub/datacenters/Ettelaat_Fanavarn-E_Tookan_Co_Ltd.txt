@@ -1,9 +1,9 @@
-trojan://lj1eggz9-qq8u-1xwq-ilxw-cqwbncbno4lt@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://ubkbbxaj-kdjf-0rwt-oddl-bft9wgrwwmcq@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://fi4js5iq-xbla-e6lc-pj6q-3kv4v6ai83tl@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://pr45rbvi-yeht-16o0-lezp-r7jx9gilt5xk@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://7zqo8ze6-2cvx-nlay-tr5j-iccflto6cnhd@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://aapcwaoh-b0wz-b7di-6yda-sj4lan1z3nwu@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVZmF3YnA2eksxVGQwM0lVTDljYXY3X3I2QmJ1MkZvVQ@87.248.154.241:8080#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 87.248.154.241
 vless://b5ea9b62-642e-434d-8605-b7219d141813@91.216.71.69:405?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 91.216.71.69
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZdVJ0NkFYOVA0Tml1dFR3b0RNdkRUcnhJam9fbHNHcg@vip9.myspacex.shop:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 213.176.6.145
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpfWTlXczRuUll3Mnk4Q3RHTERNWi1IbUV0alNXLXU0Ng@vip4.myspacex.shop:20900#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 194.59.215.180
-trojan://f9x359z8-yhds-dvwr-44gc-3bczmla60w0i@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://ucety1s9-ucpf-5mr1-ts7p-m5q84qj0a21w@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://pkg1wr1s-ayuc-1gam-sfvk-o5jzenu5cema@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://2k21usqn-pdo9-jyjo-y0hn-svzpfg53nyvo@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,8 +1,8 @@
-trojan://3ojmg8uu-yggs-sr7d-ulm1-q3lbyki8xgog@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://i0s7fzl4-bl2x-4ryv-0gy0-zo9yjjwl9dfw@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://4dzx9dyf-a81y-o8yj-owpw-3xa39ekxw69x@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://cmar7063-s3ob-x24g-599s-rijb1aig7flb@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://pgd37r6f-9oz4-z95p-6o32-50ud56wscuh1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ur1h2c5d-n0e7-ie7c-1d07-ctyiad9fua5q@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://awlix_ir@85.9.194.75:443?type=tcp&security=none#FI 🇫🇮 ┇ VLESS-TCP-NTLS - UPCLOUDUSA ┇ 85.9.194.75
-vless://924fe46b-b6e0-479e-ae7f-a3661680e706@95.111.212.241:443?type=tcp&security=tls&sni=www.samsung.com&fp=chrome&flow=xtls-rprx-vision#FI 🇫🇮 ┇ VLESS-TCP-TLS - UPCLOUDUSA ┇ 95.111.212.241
 vless://7d5cdbb1-9632-483a-9b50-27932cfa9390@194.113.74.166:443?type=tcp&security=none#US 🇺🇸 ┇ VLESS-TCP-NTLS - UPCLOUDUSA ┇ 194.113.74.166
-trojan://kzwn3i9o-ii7c-coda-34wy-ggksj76o1hn6@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://db2v70uj-bv48-ge4r-4a69-jmdemf9qiwho@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://924fe46b-b6e0-479e-ae7f-a3661680e706@95.111.212.241:443?type=tcp&security=tls&sni=www.samsung.com&fp=chrome&flow=xtls-rprx-vision#FI 🇫🇮 ┇ VLESS-TCP-TLS - UPCLOUDUSA ┇ 95.111.212.241
+trojan://0r0b3yho-tdr4-qubc-innh-xwtm10xj0vjy@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://edkg9ecr-tg0n-x5q4-0et5-c648rdqe6sno@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

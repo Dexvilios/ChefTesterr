@@ -1,6 +1,6 @@
-trojan://1loqjzkm-ns0u-cigh-3zey-4fjexb2j96hg@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://1rtw8u75-ro11-e94n-wlxk-waz8hc2mkna2@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://p4jx0q31-37v8-p87s-17ry-lt0ynj7df208@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://lrykx1ai-fif4-2c36-ukq1-ingw5j7vcpfh@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://2t404tea-2zoe-jesb-lxfg-bmros2jpn440@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://topqqt5y-zs9d-trnr-6499-5j8kgnepk56q@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ@185.113.143.186:990#PT 🇵🇹 ┇ SHADOWSOCKS-TCP-NTLS - Web Solutions, Lda ┇ 185.113.143.186
-trojan://tgwn68bu-2zpm-fm06-ku04-u0mm5ex6i2du@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://efte6t0g-qr8y-gub6-lblj-a0pma47um6v8@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://bqp67ltt-7v1f-4prv-y0w8-vj54p8pd2hxr@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://w4km4he7-2tm2-q7qh-kieo-3drff34j9ppo@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

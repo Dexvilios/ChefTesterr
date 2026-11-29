@@ -1,10 +1,10 @@
-trojan://6o9dja4j-nqbn-j4lm-5csn-8d45m30iheci@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://kzzinsml-yzl7-8j2d-vydo-pgfr0xy4mk0h@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://ohjv1qnh-0gco-2zxu-6ady-g3tu48l0j8ub@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://cc4074d6-f450-4025-833a-a6e0100ceaff@45.88.12.151:2083?type=ws&security=tls&path=/vless-ws&sni=crt.molniya.sbs&fp=chrome#AE 🇦🇪 ┇ VLESS-WS-TLS - BAXET-GROUP ┇ 45.88.12.151
+trojan://a7etcqmv-uufs-9rso-3bsl-gkuybg62hujc@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://0y06x1d4-ob4l-sgy5-cg8q-82i308mrca07@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://xuxq8rxe-mpt6-bz4z-zmel-4xat6rlvcwcd@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://5062e1a7-89aa-4bd0-be2a-4f4a88f6c325@45.88.12.168:2083?type=ws&security=tls&path=/vless-ws&sni=va.stream-room.com&fp=chrome#AE 🇦🇪 ┇ VLESS-WS-TLS - BAXET-GROUP ┇ 45.88.12.168
 vless://533196d3-5d2e-4ff9-be81-cd6a79aca27a@45.88.12.155:2083?type=ws&security=tls&path=/vless-ws&sni=crt.molniya.sbs&fp=chrome#AE 🇦🇪 ┇ VLESS-WS-TLS - BAXET-GROUP ┇ 45.88.12.155
 vless://ecb99a7f-9ea4-4ca5-9eaa-7585240f6b9d@45.88.12.44:2083?type=ws&security=tls&path=/vless-ws&sni=crt.viktorthebest.lol#AE 🇦🇪 ┇ VLESS-WS-TLS - BAXET-GROUP ┇ 45.88.12.44
+vless://cc4074d6-f450-4025-833a-a6e0100ceaff@45.88.12.151:2083?type=ws&security=tls&path=/vless-ws&sni=crt.molniya.sbs&fp=chrome#AE 🇦🇪 ┇ VLESS-WS-TLS - BAXET-GROUP ┇ 45.88.12.151
 vless://1e391858-428b-4051-988f-905ad0c3b451@45.88.12.152:2083?type=ws&security=tls&path=/vless-ws?ed#Telegram---mehrosaboran&sni=crt.molniya.sbs&fp=chrome#AE 🇦🇪 ┇ VLESS-WS-TLS - BAXET-GROUP ┇ 45.88.12.152
-vless://5062e1a7-89aa-4bd0-be2a-4f4a88f6c325@45.88.12.168:2083?type=ws&security=tls&path=/vless-ws&sni=va.stream-room.com&fp=chrome#AE 🇦🇪 ┇ VLESS-WS-TLS - BAXET-GROUP ┇ 45.88.12.168
-trojan://h3r2t625-wvhj-kjd6-abwt-2p4pj4ojn04p@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://3hbljp2t-dhhi-s5wc-j67g-0lc4bj2gcrd8@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://ba18no1x-4dl2-h6zc-u32p-hxq42f7zjtn0@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://btaqwj5e-r5f5-i42a-qn78-6wj0imxecinm@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

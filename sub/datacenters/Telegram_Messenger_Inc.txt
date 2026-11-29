@@ -1,0 +1,6 @@
+trojan://njd55ac9-xev0-r4ox-tdt1-8zrj8wyxex1k@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://y4i18u2y-x4vc-ohky-8jr0-g2j3a4il983e@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://v4rchjbo-i7zv-84ea-ju2q-zuxve3o2q7dm@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://1@azadnet.t.me:1?sni=fake_ip_for_sub_link&peer=fake_ip_for_sub_link&security=tls#GB 🇬🇧 ┇ TROJAN-TCP-TLS - Telegram Messenger Inc ┇ 149.154.167.99
+trojan://706miz2h-785o-vni7-rijq-wvvimnq4rzuu@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://tfn104lp-5pq6-b1oy-8ilo-4qjbqc8ddnh5@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

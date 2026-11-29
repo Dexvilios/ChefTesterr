@@ -1,9 +1,9 @@
-trojan://e4g2k53e-lnpr-5ijj-wuvr-v19p70bwrwgg@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 04:51 ]
-trojan://cfmpbfkd-vb32-dlxj-iv0z-nctdap862xm4@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://aaqkhf8d-5dne-6g2h-hayo-ya5tymo6khu4@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://YWVzLTI1Ni1nY206MTIzNDU2@5.7.1.2:5#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - Telefonica Germany ┇ 5.7.1.2
+trojan://oong39m9-na9q-ir7s-d3t2-irbvpesuur0y@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 13:56 ]
+trojan://5zem5g8f-ph8h-vh43-qn29-f6vzftg5w7ew@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://r0a84rh0-178g-sijp-udtl-mmpmt9oj2w09@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://YWVzLTI1Ni1nY206MTIzNDU2@5.6.3.9:1#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - Telefonica Germany ┇ 5.6.3.9
 ss://YWVzLTI1Ni1nY206MTIzNDU2@5.7.8.5:0#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - Telefonica Germany ┇ 5.7.8.5
 ss://YWVzLTI1Ni1nY206MTIzNDU2@5.7.9.2:6#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - Telefonica Germany ┇ 5.7.9.2
-trojan://go0pqsfa-y5ce-eicr-ct0v-8xv8yhrq4g1b@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://afihisrm-3id8-icco-rken-6muuvwfawefo@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://YWVzLTI1Ni1nY206MTIzNDU2@5.7.1.2:5#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - Telefonica Germany ┇ 5.7.1.2
+trojan://i7bf81do-tx1k-y4ov-pahl-movd8yfyswq6@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://2y1huc6x-y1tf-258y-fplu-0lggkretv4y5@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
