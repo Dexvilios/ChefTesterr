@@ -1,7 +1,7 @@
-trojan://jo1fbk93-ba6h-qm2u-u2g5-a5zl6ohz5dx7@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://4q3r9hdn-9446-az7b-1j8w-r706zlf5tbcx@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://lifaym36-euvl-ewij-6k8o-3y0enkd6uf30@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8@148.66.56.99:803#HK 🇭🇰 ┇ SHADOWSOCKS-TCP-NTLS - Netsec Limited ┇ 148.66.56.99
+trojan://2e8du4s6-3xot-mm0d-ltl7-fm18y0ivk48s@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://ug7l8rip-s1zk-8pn4-xwbj-mwmkwsyg7lui@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://z3t89vop-sj9l-rdgn-e2zm-bttxb5oz8o4b@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8@148.66.56.98:805#HK 🇭🇰 ┇ SHADOWSOCKS-TCP-NTLS - Netsec Limited ┇ 148.66.56.98
-trojan://k3vsca64-z370-zgi0-2jsg-ge3k636fxrpq@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://a6bflyac-kc2q-43fw-g0jj-7hxkeij0x78p@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8@148.66.56.99:800#HK 🇭🇰 ┇ SHADOWSOCKS-TCP-NTLS - Netsec Limited ┇ 148.66.56.99
+trojan://v7dqn9i8-i6nz-530a-1hi1-wgyig23tcatx@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://8ijqd1gp-1gdx-518r-qnv8-s5mj3lmw9lw4@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

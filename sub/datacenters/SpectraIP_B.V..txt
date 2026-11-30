@@ -1,7 +1,7 @@
-trojan://g19rbxwa-yril-y417-wc91-puz0lsmw1dr8@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://bgfbyf8m-t4wy-pnzt-zzf5-phgxe26gh9e8@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://0nduw86h-nl2v-vdgm-ggyz-nvtsclvv7pdq@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-trojan://humanity@45.87.41.18:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#NL 🇳🇱 ┇ TROJAN-TCP-TLS - SpectraIP B.V. ┇ 45.87.41.18
+trojan://2zvyf0zj-84uh-xtom-0h01-dbtezq3yu6d4@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://iklsdzzi-eve7-011j-znvo-8sjnu1jm6ecw@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://lwikw2af-tout-3bbu-tdh5-r8d3tv88ydu1@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://c6037cf7-d931-4027-af06-6bfb0f10684c@84.32.176.6:443?type=tcp&security=reality&sni=apiv13.betust.net&flow=xtls-rprx-vision&pbk=xNzdfy4hPv-IgM_MSn64FNQdb-UPu78pmM-GBE1HhSo&sid=ef5d4ad5#LT 🇱🇹 ┇ VLESS-TCP-RLT - SpectraIP B.V. ┇ 84.32.176.6
-trojan://jdxtxout-t5wy-n98w-z2w3-mwyxfgu01dul@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://83uh8ro6-w9wz-0vys-f63h-jsrw97xpgln8@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://humanity@45.87.41.18:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#NL 🇳🇱 ┇ TROJAN-TCP-TLS - SpectraIP B.V. ┇ 45.87.41.18
+trojan://g18qs1rg-zkpu-hjfm-qasc-vu0p0sigbdt4@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://bs0uvrw5-7axg-64fz-x6sd-w4ig7heotml6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

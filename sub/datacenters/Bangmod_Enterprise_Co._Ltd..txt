@@ -1,7 +1,7 @@
-trojan://dwkhxl9h-uzkl-0sw2-lfjl-k37as3wafrjd@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://2blsbavg-pw7d-pvpo-z89e-mnk1j8nxxo2w@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://l19d8nhx-271p-hb14-vko3-vpxg92u5xl18@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://bgexyzuj-ir29-oddy-n5lj-9m7xejv9w71f@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://br0q6y1g-tqw7-rzvd-vum5-35wup7owk7hq@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://6tqz399l-x19q-61k9-iq70-h1kzqrz03f8a@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://3c52e091-6714-4915-949f-2149fe69951b@116.206.124.228:80?type=ws&security=none&path=/ws#TH 🇹🇭 ┇ VLESS-WS-NTLS - Bangmod Enterprise Co., Ltd. ┇ 116.206.124.228
 vless://3c52e091-6714-4915-949f-2149fe69951b@103.86.49.57:80?type=ws&security=none&path=/ws#TH 🇹🇭 ┇ VLESS-WS-NTLS - Bangmod Enterprise Co., Ltd. ┇ 103.86.49.57
-trojan://4xmdvhh7-uows-h81p-88dd-qz3x24j8gh5p@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://2xq6efne-v7th-tu01-wbnb-vsw5lw4dhz8m@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://pmo6wspl-dufx-gqsz-rlom-m8pbaava6uee@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://2pw8yfzq-xf9x-7gpn-gg5z-4h7roxk6ur80@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

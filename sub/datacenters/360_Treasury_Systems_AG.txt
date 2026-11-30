@@ -1,6 +1,6 @@
-trojan://xjxey729-ta7s-gkd1-hidi-i8qkj9lsqmus@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://bevqj4r8-ipun-csvb-gqdy-hh5ihx9yskd4@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://18tsp1y9-r9n0-9qid-pbpc-djccjjtjvxg0@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://7i7b64so-ucub-gf4c-gjek-a7cixpfp4d63@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://bht52qyh-tixz-ztbv-veyl-220m4itve6ou@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://nqff5a9d-ncw1-36fk-nndh-98zo5qcmv45d@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://54d67aa6-fe54-4b8e-b3b6-62b7e043eb35@195.137.226.11:443?type=xhttp&security=tls&path=/&sni=mobile.zandix.ir&fp=chrome#DE 🇩🇪 ┇ VLESS-XHTTP-TLS - 360 Treasury Systems AG ┇ 195.137.226.11
-trojan://1hgw07x7-0lag-iwh6-6lli-nix2eslubypm@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://5ztz2k51-3p5c-p5ap-7z7w-1vwm51vuy005@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://x083nh8l-pzo3-a5jk-bg9i-xj2ly5u5q2ar@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://4nkr2hq5-5de3-z2qw-bi4w-o758kpf9hup2@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

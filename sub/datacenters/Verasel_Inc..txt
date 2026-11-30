@@ -1,9 +1,9 @@
-trojan://7hcp41kz-oczy-1zpo-plra-h6kk3flfhv03@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://kfo6zn5c-7ftv-rloo-hr3i-kvw917ed1e42@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://j47cg0ml-22gu-jv3x-dkye-bfyhnf7ni9x9@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://8a1f8853-9a71-4ef2-a64c-4f0a94c2e14b@147.45.47.83:443?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Verasel, Inc. ┇ 147.45.47.83
+trojan://42lete8z-pic5-hgop-e2s1-6mlsyctpxqii@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://9vdc5hsg-c435-sndo-49zo-2mb0gfms9vcs@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://8rzxhp4l-ulv9-3qie-vw8r-eqbmk3yrqg5a@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://50e636af-b554-4526-94ad-d0f4b34adecc@147.45.47.47:443?type=tcp&security=reality&sni=sellflow.org&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#RU 🇷🇺 ┇ VLESS-TCP-RLT - Verasel, Inc. ┇ 147.45.47.47
 vless://c28ee61d-0d43-4e69-8e6a-6397ed0ffc03@45.143.201.8:443?type=tcp&security=reality&sni=hasty-dolphin.cdn.cachefleet.com&fp=chrome&flow=xtls-rprx-vision&pbk=SHDdd617KLHHb0qlQFOHepeHFl_Ch2i-K7o891uyo2M#RU 🇷🇺 ┇ VLESS-TCP-RLT - Verasel, Inc. ┇ 45.143.201.8
-vless://27f26dee-9cf1-4cca-93f8-9ac23d311408@147.45.47.101:8443?type=tcp&security=reality&sni=apple.com&fp=chrome&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sid=6ba85179e30d4fc2#RU 🇷🇺 ┇ VLESS-TCP-RLT - Verasel, Inc. ┇ 147.45.47.101
-trojan://6m7lg22w-aef4-zvaz-gwa0-txkja0p23rh4@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://i0usose4-rbzm-spxh-t8af-cmxgwapvzu6v@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://8a1f8853-9a71-4ef2-a64c-4f0a94c2e14b@147.45.47.83:443?type=tcp&security=none#RU 🇷🇺 ┇ VLESS-TCP-NTLS - Verasel, Inc. ┇ 147.45.47.83
+vless://27f26dee-9cf1-4cca-93f8-9ac23d311408@147.45.47.101:8443?type=tcp&security=reality&sni=apple.com&fp=firefox&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sid=6ba85179e30d4fc2#RU 🇷🇺 ┇ VLESS-TCP-RLT - Verasel, Inc. ┇ 147.45.47.101
+trojan://h852je0p-ubnq-bn5u-73ke-gd1y2ua69k7g@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://tww8zk4g-9zty-bab8-hu7w-ptzq4umv6woh@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,10 +1,10 @@
-trojan://u0vm6hpj-ku30-jsse-nrw2-5dp8supmohsl@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://mcigx86f-i2yr-mtym-crb3-jzvycdq5fh2m@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://xd3819ok-kgas-jjdm-5m4x-749oyv4f5fma@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://qdadjpjf-skxa-3z7c-ot6c-4l0ji60oo88a@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://jz3mbuxw-qej3-v8m1-fr2y-s4ndkcy5jll3@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://6spmitn6-fdyk-cuuw-2rfv-5rpgilcupnyb@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://a30903dc-1bf0-4be5-8b1b-603a3a56211c@203.57.82.106:443?type=tcp&security=reality&sni=api-gw-net.galioncc.com&fp=firefox&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&sid=9a3f6c21d8e047b5#GB 🇬🇧 ┇ VLESS-TCP-RLT - GSL Networks Pty LTD ┇ 203.57.82.106
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.9:443#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - GSL Networks Pty LTD ┇ 173.244.56.9
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.6:443#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - GSL Networks Pty LTD ┇ 173.244.56.6
 vless://d53f098c-c146-4c16-b8fc-263743fdb6b3@203.23.179.147:8443?type=tcp&security=reality&sni=palworld.mega-play.app&pbk=ADsgS2NlS_Mi16n8h1beCVgWL4KvNj5tnRg9qYzFG14&sid=ae47480fa46b76b0#DE 🇩🇪 ┇ VLESS-TCP-RLT - GSL Networks Pty LTD ┇ 203.23.179.147
 vless://fa081e9f-7574-0002-8928-31aa5ac923c7@203.23.179.123:443?type=tcp&security=reality&sni=de1-b.sbcweb.net&fp=firefox&flow=xtls-rprx-vision&pbk=drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ&sid=868419504747f6de#DE 🇩🇪 ┇ VLESS-TCP-RLT - GSL Networks Pty LTD ┇ 203.23.179.123
-trojan://6i8gdivy-g9j5-8bp8-5rlr-odcsfplkspr6@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://hzcv2atb-yqtv-xt5i-4if0-59qc59ao6xx1@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.6:443#US 🇺🇸 ┇ SHADOWSOCKS-TCP-NTLS - GSL Networks Pty LTD ┇ 173.244.56.6
+trojan://2g0ofclp-94iz-5y8v-bf2t-bzbshem5fr8h@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://qoxf6dtd-7yir-69pk-ftyg-wzrnc71905a6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

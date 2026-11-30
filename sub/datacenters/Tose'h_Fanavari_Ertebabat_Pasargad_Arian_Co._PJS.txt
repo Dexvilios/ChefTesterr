@@ -1,8 +1,8 @@
-trojan://ftp05s9j-12mt-rwxj-dlk3-3h76gkymq9k2@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://n4h1f9m7-xost-niip-ee7b-5nfonsuq3kjs@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://t4zbj8hz-45eq-89ll-uoc6-wda47xq8nm49@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFRvc2UnaCBGYW5hdmFyaSBFcnRlYmFiYXQgUGFzYXJnYWQgQXJpYW4gQ28uIFBKUyBcdTI1MDcgMTg1LjEzNy4yNC4yNDciLCJhZGQiOiIxODUuMTM3LjI0LjI0NyIsInBvcnQiOjMyMjY0LCJpZCI6ImU0MTY2YWZlLTk3MzYtNDM4OS05MTU5LTE5Nzk0YmJkNDAxOSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwicGF0aCI6Ii8ifQ
+trojan://48rkzj6w-tlc3-ly3m-oc2x-sajelo40ntm9@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://94swuz1i-yn91-35fp-v1fz-w3dxcr6rh6cc@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://wdi3khzf-ogex-8di7-7hth-gfpcibgfjaq8@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NFRyS1RRV3Y2VTdVN3dKc2g4ejgvMEs0TnptR05ENWJNMkZKWC9ZYmVjWT06SDh0LzJKUnJFTkhLZDJOQUhoYVBsVDd6ZGxubTFiSHFHVGgrdmtUSHNLTT0@213.176.20.14:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS ┇ 213.176.20.14
+vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIFRvc2UnaCBGYW5hdmFyaSBFcnRlYmFiYXQgUGFzYXJnYWQgQXJpYW4gQ28uIFBKUyBcdTI1MDcgMTg1LjEzNy4yNC4yNDciLCJhZGQiOiIxODUuMTM3LjI0LjI0NyIsInBvcnQiOjMyMjY0LCJpZCI6ImU0MTY2YWZlLTk3MzYtNDM4OS05MTU5LTE5Nzk0YmJkNDAxOSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwicGF0aCI6Ii8ifQ
 vless://d292fdf9-32a7-d9e8-218e-df2f44c050c6@de-pro.hyperlinkbt.com:11199?type=tcp&security=tls&sni=de-pro.hyperlinkbt.com&fp=chrome&flow=xtls-rprx-vision#IR 🇮🇷 ┇ VLESS-TCP-TLS - Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS ┇ 188.136.159.225
-trojan://4tn84yab-93qa-5bj2-ehl6-0cse3q840z1p@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://7v72dkqn-x311-vxga-5hf8-dyqzkfnm8bdg@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://1ts42zr8-ncxa-5ofu-630f-o308fetj13gr@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://whkj2p2b-i3t9-eflz-2og4-3oz6oivu9jql@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

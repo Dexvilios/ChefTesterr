@@ -1,7 +1,7 @@
-trojan://r9ov665b-zuvy-tzr8-9pd8-492xmcl7o2sm@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://gk0lpyow-zoxc-338c-jp5q-cop7og0qj0uv@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://2orpk0s8-sl4i-r0in-n6fv-6gzx3uysutrn@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://5mk7sl0s-x9o0-h60x-0bc9-lmpjtg9umsvy@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://mxj0fnmd-mmjj-1j4c-19mw-abif8laxjqti@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://e0nw2l8f-p0ts-99m3-e4in-a7pb0jauttqz@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://4f2c305b-9a03-4493-b3e4-2dff2f1af8c9@103.168.56.77:443?security=tls#MN 🇲🇳 ┇ TROJAN-TCP-TLS - iTools JSC ┇ 103.168.56.77
 vmess://eyJ2IjoiMiIsInBzIjoiTU4gXHVkODNjXHVkZGYyXHVkODNjXHVkZGYzIFx1MjUwNyBWTUVTUy1XUy1UTFMgLSBHRU1ORVQgTExDIFx1MjUwNyAxODAuMTQ5LjkwLjY2IiwiYWRkIjoiMTgwLjE0OS45MC42NiIsInBvcnQiOjQ0MywiaWQiOiJmNWMxMzdkMS1jYTg5LTQyYzAtYjYwNC1kYjM5YWVmNjBhNzMiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJhdXRvIiwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMifQ
-trojan://86gh665y-lg1e-ll0j-8vm6-4tbwknqjtlo6@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://iuk1ysoy-suy6-9h6y-krqg-jil4h2fua78w@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://1p6i1f6m-f9n9-sc36-2e2b-tt3exno2px5i@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://a1vkcsrr-e3ci-ae3v-dih0-hp2p4ev3k6oo@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,19 +1,19 @@
-trojan://honm6z6c-akk5-exn0-00c1-x148n99mqh70@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://11ip5ubw-be47-uq3h-98lm-8jau55et7jx7@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://vdhocbj3-x0ib-75ua-r7sd-w8ydvgup8bom@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://txgud45e-e6oj-ai5g-t5ci-ct3xo7cedx7e@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://s1b85qz7-wfih-5etn-9kbt-dtwjp3ug3guq@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://4u9q256b-cjjx-gvb5-ra8i-71uqjrec6t1m@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCSHhEbjhaNjd6dWFvUXNqSHFTQU1RUXM4RHoxQ0dxSg@77.216.2.178:30#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Tele2 SWIPnet ┇ 77.216.2.178
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnWE9YazJGSndzejlQNm5YSUlDdUROT3FGOWdXWDFkbg@185.156.110.92:443#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 185.156.110.92
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@46.183.184.61:989#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Akton d.o.o. ┇ 46.183.184.61
 vless://bc93a03d-13b5-0006-8ee7-d50c11459dab@89.18.60.230:443?type=tcp&security=reality&sni=diffoscope.com&fp=chrome&flow=xtls-rprx-vision&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9#HR 🇭🇷 ┇ VLESS-TCP-RLT - Felix Gassan ┇ 89.18.60.230
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@46.183.184.62:989#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Akton d.o.o. ┇ 46.183.184.62
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@46.183.184.60:989#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Akton d.o.o. ┇ 46.183.184.60
+vless://e06ecfcf6c73431c8d2a1fa03b210c7f@5.181.2.78:8443?type=xhttp&security=reality&path=/x&sni=net.hr&fp=random&pbk=b3zd86dnGJwVtoby8xGAeUCQOy5NzjWXEDlxTLCqRCs&sid=aabbccdd#HR 🇭🇷 ┇ VLESS-XHTTP-RLT - Global Connectivity Solutions Llp ┇ 5.181.2.78
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@46.183.184.64:989#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Akton d.o.o. ┇ 46.183.184.64
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@46.183.184.60:989#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Akton d.o.o. ┇ 46.183.184.60
 trojan://slch2024@213.182.199.87:2096?sni=ocost-dy.wmlefl.cc&peer=ocost-dy.wmlefl.cc&security=tls#HR 🇭🇷 ┇ TROJAN-TCP-TLS - Cloudflare London, LLC ┇ 213.182.199.87
 trojan://humanity@213.182.199.137:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#HR 🇭🇷 ┇ TROJAN-TCP-TLS - Cloudflare London, LLC ┇ 213.182.199.137
-vless://9d981e91-ed04-41f9-b8f1-b993c1585d4d@5.181.2.168:443?type=tcp&security=reality&sni=hr1-4v.zvcorp24.com&fp=firefox&flow=xtls-rprx-vision&pbk=FSoosmyb1Odcc6yucO4B-0YC0fKytdBbvuwJKn7Wbkg&sid=86afa150bc3a48f6#HR 🇭🇷 ┇ VLESS-TCP-RLT - Global Connectivity Solutions Llp ┇ 5.181.2.168
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnWE9YazJGSndzejlQNm5YSUlDdUROT3FGOWdXWDFkbg@185.156.110.92:443#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Pq Hosting Plus S.r.l. ┇ 185.156.110.92
-vless://bc80d34e7b0c41f18d72e3330cf8f93e@5.181.2.73:8443?type=xhttp&security=reality&path=/x&sni=apple.com&fp=random&pbk=1h3Y6Br4QI_0pKj0v1Y97Z1AOFEO8cW8Gkde75A5SDc&sid=aabbccdd#HR 🇭🇷 ┇ VLESS-XHTTP-RLT - Global Connectivity Solutions Llp ┇ 5.181.2.73
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@46.183.184.62:989#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Akton d.o.o. ┇ 46.183.184.62
 trojan://slch2024@213.182.199.195:2096?sni=ocost-dy.wmlefl.cc&peer=ocost-dy.wmlefl.cc&security=tls#HR 🇭🇷 ┇ TROJAN-TCP-TLS - Cloudflare London, LLC ┇ 213.182.199.195
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@46.183.184.61:989#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Akton d.o.o. ┇ 46.183.184.61
-vless://e06ecfcf6c73431c8d2a1fa03b210c7f@5.181.2.78:8443?type=xhttp&security=reality&path=/x&sni=net.hr&fp=random&pbk=b3zd86dnGJwVtoby8xGAeUCQOy5NzjWXEDlxTLCqRCs&sid=aabbccdd#HR 🇭🇷 ┇ VLESS-XHTTP-RLT - Global Connectivity Solutions Llp ┇ 5.181.2.78
+vless://bc80d34e7b0c41f18d72e3330cf8f93e@5.181.2.73:8443?type=xhttp&security=reality&path=/x&sni=apple.com&fp=random&pbk=1h3Y6Br4QI_0pKj0v1Y97Z1AOFEO8cW8Gkde75A5SDc&sid=aabbccdd#HR 🇭🇷 ┇ VLESS-XHTTP-RLT - Global Connectivity Solutions Llp ┇ 5.181.2.73
+vless://9d981e91-ed04-41f9-b8f1-b993c1585d4d@5.181.2.168:443?type=tcp&security=reality&sni=hr1-4v.zvcorp24.com&fp=firefox&flow=xtls-rprx-vision&pbk=FSoosmyb1Odcc6yucO4B-0YC0fKytdBbvuwJKn7Wbkg&sid=86afa150bc3a48f6#HR 🇭🇷 ┇ VLESS-TCP-RLT - Global Connectivity Solutions Llp ┇ 5.181.2.168
 vless://8179d7cc-82bc-4eae-a97f-5d30c6c2a812@2.56.175.179:9443?type=grpc&security=reality&sni=itunes.apple.com&fp=chrome&pbk=8bhS-nnIN67a292RpJsCPzXQy4CzpzOVLTPn5CiAFyg&sid=6ba7b810#HR 🇭🇷 ┇ VLESS-GRPC-RLT - Pq Hosting Plus S.r.l. ┇ 2.56.175.179
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCSHhEbjhaNjd6dWFvUXNqSHFTQU1RUXM4RHoxQ0dxSg@77.216.2.178:30#HR 🇭🇷 ┇ SHADOWSOCKS-TCP-NTLS - Tele2 SWIPnet ┇ 77.216.2.178
-trojan://1iilbv6q-p020-abtm-efxc-8g1avudi64hg@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://s66vs2tl-v6wo-3jot-qwou-bbflzj8h20k6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://5nu0qndj-gq8m-8zrs-53ck-86dk33pp3jk2@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://6jiqruej-j844-yd18-mzbq-w0gkqcipxt6z@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

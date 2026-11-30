@@ -1,7 +1,7 @@
-trojan://1tncuihq-lq3d-54k7-wl1u-xe5vzqad3g5l@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://x8btvxzp-k24v-9ij4-0jor-jn0pmblcuwgc@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://acmk3heu-owqp-i0nq-h423-ufopysfjef7r@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://9d464bfa-c8b2-4a4f-9bf7-9ec31b339b67@varzesh.com.tiket.paxaro.ir:4433?type=tcp&security=none&path=/#NL 🇳🇱 ┇ VLESS-TCP-NTLS - EXTRAVM-LLC ┇ 45.59.170.187
+trojan://ve9kdr73-hxen-xubq-etj8-rnvp61x1op0b@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://ksor9300-ljbr-s8vo-hcoq-pceypwnie71u@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://sc8ytnog-kwp7-sec5-9v09-w9oa96uvwwhq@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://6202b230-417c-4d8e-b624-0f71afa9c75d@199.119.137.95:2053?type=ws&security=tls&path=/?ed=2560&Telegram🇨🇳@WangCai2&sni=sni.111000.indevs.in#US 🇺🇸 ┇ VLESS-WS-TLS - EXTRAVM-LLC ┇ 199.119.137.95
-trojan://iu7pf7tj-i0r8-40m6-pgen-0eda6iq69ywt@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://bk4rdv5w-3nn7-c27m-vzi4-co79d0jab4rh@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://9d464bfa-c8b2-4a4f-9bf7-9ec31b339b67@varzesh.com.tiket.paxaro.ir:4433?type=tcp&security=none&path=/#NL 🇳🇱 ┇ VLESS-TCP-NTLS - EXTRAVM-LLC ┇ 45.59.170.187
+trojan://h8qu3bjf-z0t7-3hef-282p-131fj28j8141@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://i55n097d-5g4d-ka4q-ols3-80v2uk8pxtsa@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,10 +1,11 @@
-trojan://ocqnitum-6tcm-5to4-lk28-jrr7te6l8n7i@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://4z7m34id-rvec-0rzx-oiqc-bbog882jqju7@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://qvthlygs-5rt2-wgyp-3n55-zpj7jokcqk0f@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://385vabo7-1quw-r10v-6r1i-7yd4pmuw97za@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://6hlhny7s-3zbp-8s5w-07ya-d45hhv7r7bqc@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://vapet5e8-geqd-4y9r-m70t-gxxp62ugz0ya@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://8007dda2-aed2-4514-8299-6e3edbdb015b@103.167.234.179:443?type=tcp&security=reality&sni=al3.magazinnarubeva.ru&flow=xtls-rprx-vision&pbk=trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI&sid=8718c58d3d51db59#AL 🇦🇱 ┇ VLESS-TCP-RLT - Albanian Hosting SH.P.K. ┇ 103.167.234.179
+vless://2a30e90e-02be-4602-8c57-308eb4feff5b@185.187.154.176:443?type=tcp&security=reality&sni=spirako.com&fp=ios&flow=xtls-rprx-vision&pbk=0hH6R90pSxwm7nZPGtJJcJFhwCXU3Rvf-wcEHE7hczo#AL 🇦🇱 ┇ VLESS-TCP-RLT - Albanian Hosting SH.P.K. ┇ 185.187.154.176
+vless://7b102311-43fd-4e8f-877e-8090623c101d@103.167.234.26:443?type=ws&security=tls&path=/Telegram🇨🇳 @VPNine1&sni=vp58.cc.cd&fp=chrome#AL 🇦🇱 ┇ VLESS-WS-TLS - Albanian Hosting SH.P.K. ┇ 103.167.234.26
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3VUVDbXo4T29jNUhseGhkdTNoNWJ3@103.167.234.75:8443#AL 🇦🇱 ┇ SHADOWSOCKS-TCP-NTLS - Albanian Hosting SH.P.K. ┇ 103.167.234.75
 vless://2a30e90e-02be-4602-8c57-308eb4feff5b@al.spirako.com:443?type=tcp&security=reality&sni=spirako.com&fp=ios&flow=xtls-rprx-vision&pbk=0hH6R90pSxwm7nZPGtJJcJFhwCXU3Rvf-wcEHE7hczo#AL 🇦🇱 ┇ VLESS-TCP-RLT - Albanian Hosting SH.P.K. ┇ 185.187.154.107
-vless://7b102311-43fd-4e8f-877e-8090623c101d@103.167.234.26:443?type=ws&security=tls&path=/Telegram🇨🇳 @VPNine1&sni=vp58.cc.cd&fp=chrome#AL 🇦🇱 ┇ VLESS-WS-TLS - Albanian Hosting SH.P.K. ┇ 103.167.234.26
-vless://2a30e90e-02be-4602-8c57-308eb4feff5b@185.187.154.176:443?type=tcp&security=reality&sni=spirako.com&fp=ios&flow=xtls-rprx-vision&pbk=0hH6R90pSxwm7nZPGtJJcJFhwCXU3Rvf-wcEHE7hczo#AL 🇦🇱 ┇ VLESS-TCP-RLT - Albanian Hosting SH.P.K. ┇ 185.187.154.176
-trojan://dr8x29n3-y4xk-l4jl-p6z1-nt6h6qz5i32t@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://lk3j2xy8-2ley-5t5n-7ayd-jgbayse02zi5@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKR3Y2MTZoTVdkamZ1WjAwallmcTdYa0JISlpyT0JyZw@87.121.162.249:443#BG 🇧🇬 ┇ SHADOWSOCKS-TCP-NTLS - Albanian Hosting SH.P.K. ┇ 87.121.162.249
+trojan://9l56bbbt-r0c4-pzf9-efgu-xcnire8pogwr@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://makdm0xe-urc2-ahbb-jn1s-vabjkms9bmks@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

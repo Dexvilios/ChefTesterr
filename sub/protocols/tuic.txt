@@ -1,8 +1,7 @@
-trojan://xx3r7t5b-3xck-v3hl-o8gq-s9f2g5uys63e@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
-trojan://b5eer8tu-5snm-vrsg-ntog-24wid4hnhl5d@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://x4hr28ul-gixf-lfyn-27pv-r17ee0v3mcmi@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://bf18qifd-wb3x-l408-0863-axe59v5rdm1x@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
+trojan://vvtjw3l4-xs19-2vmk-ee3i-u14xafuxhhde@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://1edkcf28-x65g-c4gq-ahrp-8yd1rvkiae8s@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 tuic://cd1b0ae0-4010-11ee-953a-f23c9164ca5d:cd1b0ae0-4010-11ee-953a-f23c9164ca5d@104.105.139.38:443?sni=de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com&congestion_control=bbr&udp_relay_mode=native&alpn=h3#US 🇺🇸 ┇ TUIC-TCP-NTLS - Akamai International B.V. ┇ 104.105.139.38
 tuic://73bfcc1c-5814-5f2a-b43a-3ef6af011db8:73bfcc1c-5814-5f2a-b43a-3ef6af011db8@54fb07dd-tk7400-toh6wi-jx5r.pccw3.hyhuawei.com:443?sni=54fb07dd-tk7400-toh6wi-jx5r.pccw3.hyhuawei.com&congestion_control=bbr&udp_relay_mode=native&alpn=h3#HK 🇭🇰 ┇ TUIC-TCP-NTLS - HKT Limited ┇ 58.152.81.104
-tuic://80747420-96c4-4a2f-83e6-eea4e46beb09:80747420-96c4-4a2f-83e6-eea4e46beb09@drhystuichdfy.samanidempire.org:41053?sni=drhystuichdfy.samanidempire.org&congestion_control=cubic&udp_relay_mode=native&alpn=h3#XX 🏳️ ┇ TUIC-TCP-NTLS ┇ None
-trojan://0g5gjfjb-8nep-vaqr-pmzv-os5uxh9aoasn@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://6sxlglkk-gytx-8pjx-y75r-e1fbq3ao85qm@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://6qj35ifi-8j2a-bjg0-wsxd-qrge88w9wmma@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://z5t4mq6q-dclw-f0e2-vb5r-lfgcu0paq1e6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
