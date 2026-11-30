@@ -1,7 +1,7 @@
-trojan://3yerucr2-bt7i-kudi-vb1t-fbsch06eegy8@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://x2ll3iyo-ipl7-k65v-50n9-81nunvh9guqn@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://w6fu3yhs-0f21-vd6q-u3tx-oxohfa701t8u@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://mnb5cas2-hotq-wx8t-nkid-x44whqaks1uc@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://wekakd1u-yvwp-5rf9-46u2-f1nyaonroiqf@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://spinysne-4esm-tlkb-eb9r-dv4afkfy534w@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@212.90.123.130:28443?security=tls#ZA 🇿🇦 ┇ TROJAN-TCP-TLS - PacketHub S.A. ┇ 212.90.123.130
 trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@212.90.123.133:28443?security=tls#ZA 🇿🇦 ┇ TROJAN-TCP-TLS - PacketHub S.A. ┇ 212.90.123.133
-trojan://9r7aq5i4-28lu-z060-48j8-kof45ypbgg84@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://v261fxno-r4sg-azka-wiyb-5vsh2kg880ke@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://3oue8akg-m6k5-oz8a-qqwt-dvnc2yx759xe@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://weutylb4-0ptu-ba9b-imyq-s8dsqeolzdsu@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

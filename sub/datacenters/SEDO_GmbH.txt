@@ -1,9 +1,9 @@
-trojan://2ojq509s-rgwe-ffvk-ybwe-8afocal9kbw4@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://els9m6fm-gnc9-m4ek-vjfs-dbqc3ehgwni7@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://vqyvbchf-b4cs-kmnt-70v6-9h6376r3q146@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1ODQ4ODExNC00NWFlLTQ1NzctODc2NC03ODI2YWI2MjFlZTE@de01.ssyhi.xyz:53900#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - SEDO GmbH ┇ 64.190.63.111
-vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1XUy1UTFMgLSBTRURPIEdtYkggXHUyNTA3IDkxLjE5NS4yNDAuMTIiLCJhZGQiOiJzZ3Aua2Fwb2suYnV6eiIsInBvcnQiOjQ0MywiaWQiOiJjMWJhYzZiOC05MzRhLTQ0ZTItOWNmMi1lZTBkYjFmYzFjODUiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJhdXRvIiwicGF0aCI6Ii80YmVmZGQ4YTYvIiwidGxzIjoidGxzIn0
+trojan://sbo0n5cy-b4ir-x09l-xpxh-rnqop6zinwvx@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://a0svoky4-4qop-yb6t-ea7q-58eo8o9tpylp@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://la4l9d7e-whkz-4i33-v2ps-7mrbqn9vnzsa@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gU0VETyBHbWJIIFx1MjUwNyA5MS4xOTUuMjQxLjIzMiIsImFkZCI6ImFwaS5jbG91ZGJhemFhci5kZSIsInBvcnQiOjgwLCJpZCI6ImI4MzEzODFkLTYzMjQtNGQ1My1hZDRmLThjZGE0OGIzMDgxMSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii90cmFkZXMifQ
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOMlk1WQ@fr01.proxysocks.xyz:8388#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - SEDO GmbH ┇ 64.190.63.222
-trojan://7p9nbu9z-9q4r-ru7y-kkhk-i3npnnrdwvmm@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://swpegpcu-sh1t-hdvi-byke-plvnzpj0bsol@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1ODQ4ODExNC00NWFlLTQ1NzctODc2NC03ODI2YWI2MjFlZTE@sg02.ssyhi.xyz:50219#DE 🇩🇪 ┇ SHADOWSOCKS-TCP-NTLS - SEDO GmbH ┇ 64.190.63.111
+vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1XUy1UTFMgLSBTRURPIEdtYkggXHUyNTA3IDkxLjE5NS4yNDAuMTIiLCJhZGQiOiJzZ3Aua2Fwb2suYnV6eiIsInBvcnQiOjQ0MywiaWQiOiJjMWJhYzZiOC05MzRhLTQ0ZTItOWNmMi1lZTBkYjFmYzFjODUiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJhdXRvIiwicGF0aCI6Ii80YmVmZGQ4YTYvIiwidGxzIjoidGxzIn0
+trojan://kf8l65u1-1any-h5ky-bzsv-c5tcyt04nui8@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://dvxj29lx-t23v-5n0w-2dsb-0i8dy53lxefr@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

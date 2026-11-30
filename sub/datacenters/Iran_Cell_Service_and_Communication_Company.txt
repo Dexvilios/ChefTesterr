@@ -1,16 +1,16 @@
-trojan://9p7fk1jv-fgq1-byok-zngq-w3ypx0ns24br@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://qi98rc3e-jh05-ff1v-wd6h-w9cpiimvz3g4@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://j7rac83u-niup-sx7h-lo92-1buy4s1um0y4@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://k9axrhub-exo7-4h1l-udgx-c5nas31ylqaz@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://39lrnkr2-vne1-lhgs-3ahp-hbrx69ynjmx6@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://bkui5180-hlie-jqb5-mg7u-is9vat8mwghu@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://humanity@2.144.21.112:40443?sni=www.ignitelimit.com&peer=www.ignitelimit.com&security=tls#IR 🇮🇷 ┇ TROJAN-TCP-TLS - Iran Cell Service and Communication Company ┇ 2.144.21.112
+vless://647f3600-112a-406c-9d19-6d1da58ff041@2.144.28.150:2087?type=xhttp&security=tls&path=/index.php&sni=kaveh4.gofuc7f.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Iran Cell Service and Communication Company ┇ 2.144.28.150
+vless://77430387-04fb-4544-961c-2ebf3503c961@fd6.test-ps2.ir:443?type=ws&security=tls&path=/&sni=RGHqpXzgHaJkDIHx0As9BAXw8iIAYOXwfOZM59bbMDrHFGO88rI28m60P7NvcR.test-PS30.ir&fp=ios#IR 🇮🇷 ┇ VLESS-WS-TLS - Iran Cell Service and Communication Company ┇ 2.144.6.247
+vless://6562c4bb-4feb-4b23-ae63-53ee4aa473aa@2.144.4.229:9090?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Iran Cell Service and Communication Company ┇ 2.144.4.229
+vless://5e9d217c-0f9f-4c8c-aa79-a600baa8765b@2.144.22.87:443?type=tcp&security=tls&sni=api.bgp6.ir&fp=chrome&flow=xtls-rprx-vision#IR 🇮🇷 ┇ VLESS-TCP-TLS - Iran Cell Service and Communication Company ┇ 2.144.22.87
+vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIElyYW4gQ2VsbCBTZXJ2aWNlIGFuZCBDb21tdW5pY2F0aW9uIENvbXBhbnkgXHUyNTA3IDIuMTQ0LjEzLjIzMCIsImFkZCI6InN0YXIuc3Rhcm5pY2syMDQwLmlyIiwicG9ydCI6MTExMDAsImlkIjoiMGMyNjVkYzQtMmE2Ni00NTJhLWEwZDctZDU3ZWMxNjVmMDA2IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw@ger2.soft98ver2.com:305#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Iran Cell Service and Communication Company ┇ 2.144.31.46
+vless://bc6c9172-07cc-47ff-91c7-e9e277539e77@2.144.28.28:443?type=ws&security=tls&path=/nova-6757d8&sni=vip2.polnejat.ir#IR 🇮🇷 ┇ VLESS-WS-TLS - Iran Cell Service and Communication Company ┇ 2.144.28.28
+vless://647f3600-112a-406c-9d19-6d1da58ff041@2.144.30.70:2083?type=xhttp&security=tls&path=/index.php&sni=iron4.gofuc7f.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Iran Cell Service and Communication Company ┇ 2.144.30.70
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIElyYW4gQ2VsbCBTZXJ2aWNlIGFuZCBDb21tdW5pY2F0aW9uIENvbXBhbnkgXHUyNTA3IDIuMTQ0LjEzLjIxMCIsImFkZCI6ImdyNDctbXVsdGkuYWRlbHBpbmcuY29tIiwicG9ydCI6ODAsImlkIjoiOTE5MTdlNjMtNzVjMy00YjlmLTk3MjEtZWEwOTE2OTE5YjQ5IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
 vless://2e6a267d-d614-4277-ac55-293cd3c388f2@c80f.iddns.ir:80?type=httpupgrade&security=tls&path=/&sni=ultra7.link&fp=chrome#IR 🇮🇷 ┇ VLESS-HTTPUPGRADE-TLS - Iran Cell Service and Communication Company ┇ 2.144.25.60
-vless://6562c4bb-4feb-4b23-ae63-53ee4aa473aa@2.144.4.229:9090?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Iran Cell Service and Communication Company ┇ 2.144.4.229
-vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIElyYW4gQ2VsbCBTZXJ2aWNlIGFuZCBDb21tdW5pY2F0aW9uIENvbXBhbnkgXHUyNTA3IDIuMTQ0LjEzLjIzMCIsImFkZCI6InN0YXIuc3Rhcm5pY2syMDQwLmlyIiwicG9ydCI6MTExMDAsImlkIjoiMGMyNjVkYzQtMmE2Ni00NTJhLWEwZDctZDU3ZWMxNjVmMDA2IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUifQ
-vless://5e9d217c-0f9f-4c8c-aa79-a600baa8765b@2.144.22.87:443?type=tcp&security=tls&sni=api.bgp6.ir&fp=chrome&flow=xtls-rprx-vision#IR 🇮🇷 ┇ VLESS-TCP-TLS - Iran Cell Service and Communication Company ┇ 2.144.22.87
-vless://647f3600-112a-406c-9d19-6d1da58ff041@2.144.30.70:2083?type=xhttp&security=tls&path=/index.php&sni=iron4.gofuc7f.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Iran Cell Service and Communication Company ┇ 2.144.30.70
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNFc2VDdUaC14MGl2bDA2WWt4WVZCcjZiVExzSXRWQw@ger2.soft98ver2.com:305#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Iran Cell Service and Communication Company ┇ 2.144.31.46
-vless://77430387-04fb-4544-961c-2ebf3503c961@fd6.test-ps2.ir:443?type=ws&security=tls&path=/&sni=RGHqpXzgHaJkDIHx0As9BAXw8iIAYOXwfOZM59bbMDrHFGO88rI28m60P7NvcR.test-PS30.ir&fp=ios#IR 🇮🇷 ┇ VLESS-WS-TLS - Iran Cell Service and Communication Company ┇ 2.144.6.247
-vless://647f3600-112a-406c-9d19-6d1da58ff041@2.144.28.150:2087?type=xhttp&security=tls&path=/index.php&sni=kaveh4.gofuc7f.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Iran Cell Service and Communication Company ┇ 2.144.28.150
-trojan://humanity@2.144.21.112:40443?sni=www.ignitelimit.com&peer=www.ignitelimit.com&security=tls#IR 🇮🇷 ┇ TROJAN-TCP-TLS - Iran Cell Service and Communication Company ┇ 2.144.21.112
-vless://bc6c9172-07cc-47ff-91c7-e9e277539e77@2.144.28.28:443?type=ws&security=tls&path=/nova-6757d8&sni=vip2.polnejat.ir#IR 🇮🇷 ┇ VLESS-WS-TLS - Iran Cell Service and Communication Company ┇ 2.144.28.28
-trojan://ufql97cr-le1a-vhqe-0qpu-nv0ef64xlfcp@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://wleit0na-gkoa-7zlw-676r-p4oxltxl99l5@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://p8b1w2t7-j2ks-rej6-am8b-urcvafxrskvu@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://fkrlfp07-ow1x-mzpw-6gfq-78hkwent8aj7@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

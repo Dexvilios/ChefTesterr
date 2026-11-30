@@ -1,7 +1,7 @@
-trojan://zhmg5hnh-urpk-r3wk-xrum-hh3htbui4z1d@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://jfcacxzs-g5w8-lsth-pmgr-kjlhzzrlq7sb@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://tzowiqgw-d6ag-0zuq-avft-uf1yafkq687x@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-trojan://idc117okt@103.226.139.201:443?security=tls#ID 🇮🇩 ┇ TROJAN-TCP-TLS - PT Cloud Hosting Indonesia ┇ 103.226.139.201
+trojan://dsxi6ac7-8t5s-e68a-fx9v-tjszz9s4kxsb@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://m2pwvb42-akbo-raz3-rtgy-42dlau6sw2a1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://77wlx8d3-pv1m-lpxk-pffo-trdcrrqjxdti@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://idc117okt@103.176.78.153:443?security=tls#ID 🇮🇩 ┇ TROJAN-TCP-TLS - PT Cloud Hosting Indonesia ┇ 103.176.78.153
-trojan://rzeitqv6-c7t7-u9f1-1ok5-gwgbl5qxjlke@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://7u7yai5v-7bmm-xq3o-khfz-p2yj3r2g6f22@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://idc117okt@103.226.139.201:443?security=tls#ID 🇮🇩 ┇ TROJAN-TCP-TLS - PT Cloud Hosting Indonesia ┇ 103.226.139.201
+trojan://6mrqtu1t-znss-epgs-7f4f-59xwi390rxvc@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://i8bclxws-qdw9-lmvq-l130-lil3rbrx33ab@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

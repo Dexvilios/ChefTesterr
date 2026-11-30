@@ -1,19 +1,19 @@
-trojan://zdqaic48-x8o6-zbxq-z5n2-do20gpa9nlci@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://6nq8t1er-x749-7fhr-raz3-dnumyd85tai1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://3aaudjll-irjk-b0fk-eg1l-sjng405enn6w@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kherson.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.29
+trojan://2w420gsa-z561-qkkr-nl7v-q6eovwrx8xib@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://1myt68ti-anbr-638x-fzek-9lluxe3y1k3t@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://742sdbk3-lfoc-cgir-478c-x0tn74572yz2@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.ivano-frankivsk.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.171
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@64.176.7.205:443?sni=advanceyouremploymentskillsandcareerdevelopmenthub.com&peer=advanceyouremploymentskillsandcareerdevelopmenthub.com&security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - AS-VULTR ┇ 64.176.7.205
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.chernigov.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.59
-vless://6938efdb-b699-464d-8098-ae35b886b5c7@45.82.249.42:8443?type=ws&security=tls&path=/vless/&sni=pq.chile1.09vpn.com&fp=chrome#CL 🇨🇱 ┇ VLESS-WS-TLS - Pq Hosting Plus S.r.l. ┇ 45.82.249.42
-vless://4fe7ceb2-160c-4564-89e6-8f5fd0b05cd5@34.176.98.128:443?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=3ekBKAuIIAOjtkKJ0T-qpC7uJsqsY2fVLRB6C70A5hw&sid=d7676b6a468a03b3#CL 🇨🇱 ┇ VLESS-TCP-RLT - GOOGLE-CLOUD-PLATFORM ┇ 34.176.98.128
 vmess://eyJ2IjoiMiIsInBzIjoiQ0wgXHVkODNjXHVkZGU4XHVkODNjXHVkZGYxIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gWkFNIExUREEuIFx1MjUwNyAxNzAuMjM5Ljg2LjE3NiIsImFkZCI6IjE3MC4yMzkuODYuMTc2IiwicG9ydCI6NDA3MDgsImlkIjoiNTMwMDVhYzgtZWVkMS00ZTMyLTgxODMtNzE1MmUwOTk4NzdhIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsInBhdGgiOiIvYXJraT9lZD0yMDQ4In0
-vless://ad5325f8-f0b3-41c4-a561-113529b60e70@34.176.137.90:443?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=HnHVuSObMrldWGzq1-Eb93fwgu6QQRp6H0_8LX3ikDc&sid=2c2d919f5183d0b7#CL 🇨🇱 ┇ VLESS-TCP-RLT - GOOGLE-CLOUD-PLATFORM ┇ 34.176.137.90
+vless://6938efdb-b699-464d-8098-ae35b886b5c7@45.82.249.42:8443?type=ws&security=tls&path=/vless/&sni=pq.chile1.09vpn.com&fp=chrome#CL 🇨🇱 ┇ VLESS-WS-TLS - Pq Hosting Plus S.r.l. ┇ 45.82.249.42
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kiev.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.67
-vless://04c808e2-0b59-47b0-a54b-32fc7ef1c902@64.176.15.110:2053?type=ws&security=tls&path=pyip=bpb.yousef.isegaro.com&sni=free.cndyw.ggff.net&fp=random#CL 🇨🇱 ┇ VLESS-WS-TLS - AS-VULTR ┇ 64.176.15.110
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.odesa.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.197
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kharkov.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.179
+vless://ad5325f8-f0b3-41c4-a561-113529b60e70@34.176.137.90:443?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=HnHVuSObMrldWGzq1-Eb93fwgu6QQRp6H0_8LX3ikDc&sid=2c2d919f5183d0b7#CL 🇨🇱 ┇ VLESS-TCP-RLT - GOOGLE-CLOUD-PLATFORM ┇ 34.176.137.90
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kherson.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.29
+vless://4fe7ceb2-160c-4564-89e6-8f5fd0b05cd5@34.176.98.128:443?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=3ekBKAuIIAOjtkKJ0T-qpC7uJsqsY2fVLRB6C70A5hw&sid=d7676b6a468a03b3#CL 🇨🇱 ┇ VLESS-TCP-RLT - GOOGLE-CLOUD-PLATFORM ┇ 34.176.98.128
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.235.52.112:989#CL 🇨🇱 ┇ SHADOWSOCKS-TCP-NTLS - iHosting Servicios Internet Ltda. ┇ 37.235.52.112
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kyiv.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.196
-trojan://2gw44cbp-6j32-chc6-0x6v-1yn9si726xt1@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://k5nt9vue-x1og-o6uo-a409-dewqfnmkh114@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kharkov.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.179
+vless://04c808e2-0b59-47b0-a54b-32fc7ef1c902@64.176.15.110:2053?type=ws&security=tls&path=pyip=bpb.yousef.isegaro.com&sni=free.cndyw.ggff.net&fp=random#CL 🇨🇱 ┇ VLESS-WS-TLS - AS-VULTR ┇ 64.176.15.110
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.chernigov.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.59
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@64.176.7.205:443?sni=advanceyouremploymentskillsandcareerdevelopmenthub.com&peer=advanceyouremploymentskillsandcareerdevelopmenthub.com&security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - AS-VULTR ┇ 64.176.7.205
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.odesa.ua:2053?security=tls#CL 🇨🇱 ┇ TROJAN-TCP-TLS - TELEFONICA CHILE S.A. ┇ 152.175.38.197
+trojan://f8qijo54-88yo-4cc6-7ye9-exq4q6qtvddc@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://glmggv9s-y6a0-g5q0-14o2-g9ptqnvj6prm@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

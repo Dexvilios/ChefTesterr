@@ -1,11 +1,11 @@
-trojan://njjl1hid-xe8h-hpkz-fgwh-vpav1ruvpzqv@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://8moqj82o-h492-dr0d-x6br-3kaoiwwh3txu@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://vhel18ff-6hl8-qzqg-7sjl-a5168vhzgaao@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://cd842ef8-9577-47f3-83ca-627147ed291b@38.54.59.209:2087?type=ws&security=none&path=/d1000b16fe76#EG 🇪🇬 ┇ VLESS-WS-NTLS - Kaopu Cloud HK Limited ┇ 38.54.59.209
-vless://894cf78c-0dad-43b5-a09d-3f64b0c478e4@213.182.201.18:3090?type=grpc&security=none#EG 🇪🇬 ┇ VLESS-GRPC-NTLS - AjyalFi Company for Information and Communication Technology LLC ┇ 213.182.201.18
-trojan://u.0c3S2V328E6hb8DVhZTNaIzFZX1+aY1J@38.60.226.48:443?security=tls#EG 🇪🇬 ┇ TROJAN-TCP-TLS - COGENT-174 ┇ 38.60.226.48
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZmYxNDIzZjYxZmZlNjcz@38.54.59.16:11201#EG 🇪🇬 ┇ SHADOWSOCKS-TCP-NTLS - Kaopu Cloud HK Limited ┇ 38.54.59.16
-vless://0773c95e-21b5-4c6f-a471-3a48ed43521f@213.182.201.11:3090?type=grpc&security=none#EG 🇪🇬 ┇ VLESS-GRPC-NTLS - AjyalFi Company for Information and Communication Technology LLC ┇ 213.182.201.11
+trojan://ms7a2gaw-q2fg-04jd-a1w2-r6vk4yir6ou3@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://sipbt12l-zgbr-ckne-4xe8-sr1usg4gihnm@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ylnzvadi-5cyp-dn2o-0r7h-b4x0uwp30v5g@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://83182e55-2298-405d-b4f8-797e47b50174@213.182.201.57:3090?type=grpc&security=none#EG 🇪🇬 ┇ VLESS-GRPC-NTLS - AjyalFi Company for Information and Communication Technology LLC ┇ 213.182.201.57
-trojan://qnch1ywv-hocm-3uan-l1o2-ierdx5mhzfpe@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://g5fb76y0-gvtx-yahi-prx3-or3yrgp5ifo3@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZmYxNDIzZjYxZmZlNjcz@38.54.59.16:11201#EG 🇪🇬 ┇ SHADOWSOCKS-TCP-NTLS - Kaopu Cloud HK Limited ┇ 38.54.59.16
+vless://894cf78c-0dad-43b5-a09d-3f64b0c478e4@213.182.201.18:3090?type=grpc&security=none#EG 🇪🇬 ┇ VLESS-GRPC-NTLS - AjyalFi Company for Information and Communication Technology LLC ┇ 213.182.201.18
+vless://cd842ef8-9577-47f3-83ca-627147ed291b@38.54.59.209:2087?type=ws&security=none&path=/d1000b16fe76#EG 🇪🇬 ┇ VLESS-WS-NTLS - Kaopu Cloud HK Limited ┇ 38.54.59.209
+vless://0773c95e-21b5-4c6f-a471-3a48ed43521f@213.182.201.11:3090?type=grpc&security=none#EG 🇪🇬 ┇ VLESS-GRPC-NTLS - AjyalFi Company for Information and Communication Technology LLC ┇ 213.182.201.11
+trojan://u.0c3S2V328E6hb8DVhZTNaIzFZX1+aY1J@38.60.226.48:443?security=tls#EG 🇪🇬 ┇ TROJAN-TCP-TLS - COGENT-174 ┇ 38.60.226.48
+trojan://hvw7e3ya-b8u0-kd5y-ceeu-6sbccjleau3f@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://zm8zpmrd-67li-bxct-i9h6-pwkj4ollvyt2@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,6 +1,7 @@
-trojan://aykv27zg-lsu6-5u9t-blmh-5e0l7t3gne3z@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://90p5lwwo-tqxq-0sl8-keqz-qyvajkefgz4y@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://jryv4poq-cerr-eoy1-g37j-baca77d4r0za@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://0rzd1j7l-81ko-w2ma-v2xl-subjr7wqijki@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://6mhf7l5b-ljwj-b1q9-b528-dukzfhqp5oe0@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ijz86fcb-ro8s-a20y-2k5j-rkc81tphsbvg@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://392afad2-43e3-4414-a5c3-b529a44df4e3@avalpardakht.com:80?type=ws&security=none&path=/@v2rayNG_VPNN#IR 🇮🇷 ┇ VLESS-WS-NTLS - Hezardastan Unit Cloud Computing PJSC ┇ 185.166.104.7
 vless://50414e45-4c5f-5a45-5553-acb244465ac1@sentry01.theforge.ir:443?type=ws&security=tls&path=/stream/PANEL_ZEUS/acb244465ac1/loc-0&sni=1vz2hle8uh1s.y09920213769.workers.dev&fp=unsafe#IR 🇮🇷 ┇ VLESS-WS-TLS - Hezardastan Unit Cloud Computing PJSC ┇ 185.166.104.6
-trojan://zne9qb4p-n17s-n99w-w4fi-gibqo9whkp30@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://okqy6vsj-lrha-pwuu-bo2o-26jlei1ryi76@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://6xc6t6j1-6th3-u1uq-k6jd-rwqrm6xb9h44@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://ugfxqym6-6hzq-ze6y-iuak-lg6keg9kywy0@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

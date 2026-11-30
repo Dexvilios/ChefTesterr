@@ -1,8 +1,7 @@
-trojan://i49bjsvj-hmoy-0sdw-halj-wwaj8ht09vqp@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://1sqxgtg1-qrs9-qph3-njae-u32t0dgok1au@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://6oqaozf5-rqjp-ckc6-6tz7-6gf6enz354l1@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://iD--V2RAXX@www.parspack.com:8080?type=ws&security=none&path=/V2raxx?ed#IR 🇮🇷 ┇ VLESS-WS-NTLS - Pars Parva System LLC ┇ 45.139.11.243
+trojan://cvo4aahe-c6og-0up9-ubj6-836rv86263ig@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://w61bks9l-gj66-k5as-ph8q-do299tf4r211@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://bxk3fjzu-wiji-bbm4-6gxd-bk62nl9ew1j1@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://0949f413-fbc5-4c14-a3cf-472b5558fbcb@mojif.fusetea.ir:1080?type=xhttp&security=reality&path=/&sni=www.aparat.com&fp=chrome&pbk=u3EnhSlPtnsjoA4OQwRa8Pk5mQCnBXHYWSP1bfdjYm8&sid=a17c76d6a2f35aaf#DE 🇩🇪 ┇ VLESS-XHTTP-RLT - Pars Parva System LLC ┇ 194.5.195.55
 vless://445a4c86-9cab-46d3-9d9e-ec7107be688b@185.208.174.236:80?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Pars Parva System LLC ┇ 185.208.174.236
-trojan://0k9sor1l-q3g6-29ep-3ijr-4bkylm9bd9qp@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://jc6zi2cg-y12b-9nxt-9ky2-qkfs5w9iu6pv@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://qxrvbfqo-y233-uuxx-jqyn-p0pr4eua1gkm@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://eh5fl1me-1zhi-8pr1-wqqo-vnn8xdh32jtc@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

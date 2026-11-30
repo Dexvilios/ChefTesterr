@@ -1,7 +1,6 @@
-trojan://6stn84gg-tatf-s9vk-su8w-yrz3zwooo8x7@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://7avc4l2b-9kis-g7ru-c8vp-wtt5kbfe48du@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://gbrksuuk-gaei-m4er-0tkj-ebc96m6t1en8@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://8cbb5a88-74d6-43d3-953b-01e0eeb0c9cf@fl-2.wwwiranstar.fun:5000?type=tcp&security=reality&sni=play.google.com&fp=chrome&pbk=FhMWFvLreYsLAVipnrvcbHBoYpNC0E9-Jt-ThM6f0Hk&sid=ee559b4a6b899670#IR 🇮🇷 ┇ VLESS-TCP-RLT - Moon Dc ┇ 45.89.223.147
+trojan://6t5txvfv-wvnu-0a68-pees-y7qim4zppajb@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://6ogkfcjh-654z-b2ki-ng42-5xebl3tw9mvv@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://cqh09e52-4mxt-1v61-tvvh-8gchln7nkiaz@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://26f80b9a-3133-4b6f-d685-425800026430@host1.nikasons.ir:443?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Moon Dc ┇ 45.89.223.195
-trojan://7js1ybw2-ul56-k23r-fn1x-rwdun9ng6lqq@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://or30g0tn-ri5d-lf6i-22q6-ybbl632s1z0p@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://yr8yo0r3-w0mh-zq1i-g9j7-1702q0swc7t9@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://dg24oedr-q35d-nyxp-6bll-3g9snrv2likl@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,12 +1,12 @@
-trojan://oiz9ysib-anco-i61z-ny5y-5gc4wzg64lcu@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://f171na4y-7hjb-mj02-lygs-qz1y6p7hb107@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://qqgnl2ot-bxxp-epg9-wp0x-cbmt8ki5rts5@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://93867bc3-273b-4fd0-bbb1-2bed051ad215@89.187.187.19:443?type=splithttp&security=tls&sni=www.spcdn.org&fp=chrome#US 🇺🇸 ┇ VLESS-SPLITHTTP-TLS - Datacamp Limited ┇ 89.187.187.19
+trojan://mjbm2kba-c7v7-qd6x-fcat-veyai55ng6kr@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://oqf0g10u-n4s3-qawd-lw65-4n2wu4bbpcbf@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://qo6jxtaq-df8m-aach-jyyc-xtskpobovnsu@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://5fdd5a95-61e1-4c6f-b48a-efccc1156350@172.66.44.207:443?type=splithttp&security=tls&sni=nxginix.pages.dev&fp=random#XX 🏳️ ┇ VLESS-SPLITHTTP-TLS - CLOUDFLARENET ┇ 172.66.44.207
-vless://94e31e3d-3b84-4a05-9caa-b71926043084@104.16.5.189:2087?type=splithttp&security=tls&sni=tyop.nim-kafe.xyz&fp=chrome#XX 🏳️ ┇ VLESS-SPLITHTTP-TLS - CLOUDFLARENET ┇ 104.16.5.189
 vless://028caef1-1852-4074-884b-993e8baf4fd7@89.187.187.10:80?type=splithttp&security=none#US 🇺🇸 ┇ VLESS-SPLITHTTP-NTLS - Datacamp Limited ┇ 89.187.187.10
-vless://6b91d025-da4e-45c1-a9a0-1124454b0765@172.67.198.217:2053?type=splithttp&security=tls&sni=9-9.9-9.lol#XX 🏳️ ┇ VLESS-SPLITHTTP-TLS - CLOUDFLARENET ┇ 172.67.198.217
 vless://c6292384-a5ff-4c54-9ce4-354aaec78a57@70.34.204.82:80?type=splithttp&security=none#SE 🇸🇪 ┇ VLESS-SPLITHTTP-NTLS - AS-VULTR ┇ 70.34.204.82
+vless://94e31e3d-3b84-4a05-9caa-b71926043084@104.16.5.189:2087?type=splithttp&security=tls&sni=tyop.nim-kafe.xyz&fp=chrome#XX 🏳️ ┇ VLESS-SPLITHTTP-TLS - CLOUDFLARENET ┇ 104.16.5.189
 vless://028caef1-1852-4074-884b-993e8baf4fd7@109.61.91.230:80?type=splithttp&security=none#US 🇺🇸 ┇ VLESS-SPLITHTTP-NTLS - Datacamp Limited ┇ 109.61.91.230
-trojan://z7p7z7wu-s6hk-7lxo-p70c-0bvysvwnknbo@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://23gxp04i-45f4-85o6-vywd-5l00fqp08nqv@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://6b91d025-da4e-45c1-a9a0-1124454b0765@172.67.198.217:2053?type=splithttp&security=tls&sni=9-9.9-9.lol#XX 🏳️ ┇ VLESS-SPLITHTTP-TLS - CLOUDFLARENET ┇ 172.67.198.217
+vless://93867bc3-273b-4fd0-bbb1-2bed051ad215@89.187.187.19:443?type=splithttp&security=tls&sni=www.spcdn.org&fp=chrome#US 🇺🇸 ┇ VLESS-SPLITHTTP-TLS - Datacamp Limited ┇ 89.187.187.19
+trojan://2b38pl91-sspm-9sv8-dlw9-youdk7vv1yoc@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://p8a0kcw2-lx4a-42fd-1x2f-0al9yailhqwn@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

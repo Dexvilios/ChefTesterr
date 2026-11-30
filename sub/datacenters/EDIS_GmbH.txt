@@ -1,10 +1,10 @@
-trojan://k22em37h-u9qo-nxwp-t698-gzcanqrbs4i6@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://yvstpjgk-e4n8-6nu9-g4m7-a6e6wensl13d@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://s7bcu8f5-4w2i-8axp-imxo-r4yqrvt9qf4x@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@194.68.225.104:989#SE 🇸🇪 ┇ SHADOWSOCKS-TCP-NTLS - EDIS GmbH ┇ 194.68.225.104
+trojan://560b8nbs-vsz3-gxbe-vm6t-0ayjd3zj6kc4@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://ac0g11we-6i6p-kibc-xch9-jfqebfq43n0x@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://r2jv5to6-itue-jhnk-o0iw-ao354r6x75gu@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@134.255.210.49:990#CY 🇨🇾 ┇ SHADOWSOCKS-TCP-NTLS - EDIS GmbH ┇ 134.255.210.49
 vless://1576a05a-d632-47fd-a00c-ea14ff382162@192.36.41.61:443?type=tcp&security=reality&sni=www.amd.com&fp=safari&flow=xtls-rprx-vision&pbk=xKVH7HF-c-ow2IfgT0UyBgb4N8BSTtwhZJhQFk8Y7mw&sid=1d11beb0b0d4ff10#LV 🇱🇻 ┇ VLESS-TCP-RLT - EDIS GmbH ┇ 192.36.41.61
 trojan://600421cf-11d7-429f-a65b-c30397f1bc03@86.106.119.23:443?sni=gr.freeguard.org&peer=gr.freeguard.org&security=tls#AT 🇦🇹 ┇ TROJAN-TCP-TLS - EDIS GmbH ┇ 86.106.119.23
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@151.236.30.184:989#AT 🇦🇹 ┇ SHADOWSOCKS-TCP-NTLS - EDIS GmbH ┇ 151.236.30.184
-trojan://9lzgi883-tkjj-y8vg-2ptp-0iwrm9m06dfb@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://xcl9paak-h8rr-s5ld-k5hr-69i6mzb3i993@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@194.68.225.104:989#SE 🇸🇪 ┇ SHADOWSOCKS-TCP-NTLS - EDIS GmbH ┇ 194.68.225.104
+trojan://k5joitbc-1w37-pi9k-ad3e-ou02zjqketg5@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://jhjnn5r7-289c-q1by-uis1-es4t7psswwww@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

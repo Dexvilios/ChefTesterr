@@ -1,7 +1,8 @@
-trojan://602cxvh4-pn30-ohia-qutv-7rixbsr6dmil@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://xa5lg7t3-vod2-uckg-llbu-o2l7qs6pi8pa@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://lxnx8kgx-hrma-iuo4-n7r7-p9rn02a564ri@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://6ng0m9bi-d5s5-z13z-n82t-pyqig609od52@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://vd9f3kkr-vx6e-fadc-09p6-sy22af362gez@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://9jvd2i97-y33a-m4x8-a1i2-phgx1nrzbygv@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://10187a9d-2e8a-462e-8867-1464f04faded@tuk0.okamii5.ir:2095?type=tcp&security=reality&sni=play.google.com&fp=chrome&pbk=eGg_7SC2NC0GR37wg9fpuZWCrQ127c3T2RkrpuBgbwc&sid=2211466c12000ee4#IR 🇮🇷 ┇ VLESS-TCP-RLT - Peyman Ertebatat Pouya Company (Ltd) ┇ 185.29.223.248
 vless://7e657957-ac45-ddab-5be8-cf6793ecaa95@46.38.146.244:49194?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Peyman Ertebatat Pouya Company (Ltd) ┇ 46.38.146.244
 vless://29a6f284-dd9f-48be-9c26-7fea94064322@poland.a1mshop2.xyz:49894?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Peyman Ertebatat Pouya Company (Ltd) ┇ 46.38.148.177
-trojan://upiv1wx3-b1gr-stul-v2cn-st2ymxt56sa6@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://h4lkbwrx-mcjm-ejg8-7ge3-mbyege67r2or@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://1prog1t4-8zp3-v40e-jtue-67gefqsa7x6m@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://43k8mhok-vxi7-ozxh-cp2o-1u2gcz29oyub@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,12 +1,12 @@
-trojan://ur2inavj-juar-psnp-8oup-54biervteps0@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-29 | 22:51 ]
-trojan://fwp2ns0j-ui4w-ltx8-j2cs-rmkof4nh2sld@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://2ox3iebm-nyne-yptb-nafc-mrbphhrmhc8b@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.252.5.234:989#EE 🇪🇪 ┇ SHADOWSOCKS-TCP-NTLS - Aktsiaselts WaveCom ┇ 37.252.5.234
+trojan://vltxe9fh-fgwg-7ou1-ekiv-9m5g0g6bgfa8@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 05:32 ]
+trojan://bnor5vpc-sz06-rvwd-1w72-ff1u96jasu5e@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://lwkar4mh-ranc-ju43-saqe-i5lsn0smlbvf@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://31e407b3-6e1e-425f-98ea-fcf8f494c6a0@80.79.121.155:443?type=tcp&security=reality&sni=archive-eu-west.livemusic.ac&fp=firefox&flow=xtls-rprx-vision&pbk=x9HClr5eRPhMPuBIndkjqFU_0D0M-p4sJVAxuTP68kM&sid=dcfad1cc10d0d15b#EE 🇪🇪 ┇ VLESS-TCP-RLT - Aktsiaselts WaveCom ┇ 80.79.121.155
-trojan://3208e968-b862-4e2e-ad90-2b49e7ce7afb@37.252.5.75:443?sni=joss.gpj1.web.id&peer=joss.gpj1.web.id&security=tls#EE 🇪🇪 ┇ TROJAN-TCP-TLS - Aktsiaselts WaveCom ┇ 37.252.5.75
-vless://6ab79fec-ca02-447b-b7be-5945f6e6ea8f@80.79.121.156:443?type=tcp&security=reality&sni=archive-eu-west.livemusic.ac&fp=safari&flow=xtls-rprx-vision&pbk=x9HClr5eRPhMPuBIndkjqFU_0D0M-p4sJVAxuTP68kM&sid=dcfad1cc10d0d15b#EE 🇪🇪 ┇ VLESS-TCP-RLT - Aktsiaselts WaveCom ┇ 80.79.121.156
 vless://4612258c-15e8-4459-a3b6-8b6571699c5f@46.22.216.31:443?type=tcp&security=reality&sni=mail.protech-plus.ee&fp=chrome&flow=xtls-rprx-vision&pbk=NiCJO84l7l--GJ10ggvb6HcOS8qLR30pWTphwvWozhg#EE 🇪🇪 ┇ VLESS-TCP-RLT - Aktsiaselts WaveCom ┇ 46.22.216.31
-vless://c4edb87e-8544-4fa4-bd1c-b0cda9a34b46@38.180.163.250:443?type=ws&security=tls&path=/ws#/?TELEGRAM--MARAMBASHI--MARAMBASHI?ed=512&sni=a.cwvps.eu.org&fp=unsafe#EE 🇪🇪 ┇ VLESS-WS-TLS - Aktsiaselts WaveCom ┇ 38.180.163.250
 ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@38.180.216.114:7307#EE 🇪🇪 ┇ SHADOWSOCKS-TCP-NTLS - Aktsiaselts WaveCom ┇ 38.180.216.114
-trojan://n9ftsceq-3c4e-kfwk-5jbd-mvgxaevyry92@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://8j3930i8-pzuh-w2x1-omwj-95utkp89k0pg@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://c4edb87e-8544-4fa4-bd1c-b0cda9a34b46@38.180.163.250:443?type=ws&security=tls&path=/ws#/?TELEGRAM--MARAMBASHI--MARAMBASHI?ed=512&sni=a.cwvps.eu.org&fp=unsafe#EE 🇪🇪 ┇ VLESS-WS-TLS - Aktsiaselts WaveCom ┇ 38.180.163.250
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.252.5.234:989#EE 🇪🇪 ┇ SHADOWSOCKS-TCP-NTLS - Aktsiaselts WaveCom ┇ 37.252.5.234
+vless://6ab79fec-ca02-447b-b7be-5945f6e6ea8f@80.79.121.156:443?type=tcp&security=reality&sni=archive-eu-west.livemusic.ac&fp=safari&flow=xtls-rprx-vision&pbk=x9HClr5eRPhMPuBIndkjqFU_0D0M-p4sJVAxuTP68kM&sid=dcfad1cc10d0d15b#EE 🇪🇪 ┇ VLESS-TCP-RLT - Aktsiaselts WaveCom ┇ 80.79.121.156
+trojan://3208e968-b862-4e2e-ad90-2b49e7ce7afb@37.252.5.75:443?sni=joss.gpj1.web.id&peer=joss.gpj1.web.id&security=tls#EE 🇪🇪 ┇ TROJAN-TCP-TLS - Aktsiaselts WaveCom ┇ 37.252.5.75
+trojan://5wwrkhst-38fq-0ntf-t1d5-ycxvusp482tt@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://q7sopeba-afbi-1th8-u4ql-8mkiohbmbbx6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
