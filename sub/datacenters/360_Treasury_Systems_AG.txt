@@ -1,6 +1,8 @@
-trojan://7i7b64so-ucub-gf4c-gjek-a7cixpfp4d63@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://bht52qyh-tixz-ztbv-veyl-220m4itve6ou@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://nqff5a9d-ncw1-36fk-nndh-98zo5qcmv45d@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://nhtyd3xv-d8jl-lhzo-osih-7va0ujthto3z@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://r8xchgak-i781-cpfb-v59u-pdnfs6u280fn@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://cwcj0zzf-ikks-tsv9-xxjj-7dhm8nrljqw2@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://a3174fd7-cc06-4134-80ee-ebd585ca4739@elsa.netvia.ir:2053?type=xhttp&security=tls&path=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//&sni=neo.netvia.ir&fp=chrome#DE 🇩🇪 ┇ VLESS-XHTTP-TLS - 360 Treasury Systems AG ┇ 195.137.226.41
 vless://54d67aa6-fe54-4b8e-b3b6-62b7e043eb35@195.137.226.11:443?type=xhttp&security=tls&path=/&sni=mobile.zandix.ir&fp=chrome#DE 🇩🇪 ┇ VLESS-XHTTP-TLS - 360 Treasury Systems AG ┇ 195.137.226.11
-trojan://x083nh8l-pzo3-a5jk-bg9i-xj2ly5u5q2ar@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://4nkr2hq5-5de3-z2qw-bi4w-o758kpf9hup2@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@gta.xelviro.ir:2087?sni=gtavi.xelviro.ir&peer=gtavi.xelviro.ir&security=tls#DE 🇩🇪 ┇ TROJAN-TCP-TLS - 360 Treasury Systems AG ┇ 195.137.226.81
+trojan://cpaks7uc-8lml-calg-urkv-hvq5hj9zgns4@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://i6az7wk3-ffkx-3xwp-0u71-w2grhhiiuqm1@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,8 +1,9 @@
-trojan://3yx71c5o-he9z-rw8z-sld9-zlqnrmxwcsn9@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://ovzhf3qb-c7h4-fhng-egc7-l77idlmfqh75@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://jss0lx3p-pa6z-lj3t-nwd3-wdet4ir97amv@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://392fcc7e-b995-11f1-a6b7-1b2272a86bd5@89.218.15.90:10002?type=ws&security=tls&path=/vpnjantit&sni=kz1.vpnjantit.com#KZ 🇰🇿 ┇ VLESS-WS-TLS - JSC Kazakhtelecom ┇ 89.218.15.90
+trojan://tp5awjho-k8ma-8wqv-kfv1-68j837weupxs@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://5yhdyqwd-6kf0-hdrr-gz4s-522bq7oouw7m@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://z8g83jk9-goeh-e0w5-1sq3-qusg2aafs82w@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://81f705b5-9039-4adf-8671-783095bba0e8@95.57.50.158:443?type=tcp&security=reality&sni=kz2.sky-vault.top&fp=chrome&flow=xtls-rprx-vision&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 95.57.50.158
+vless://392fcc7e-b995-11f1-a6b7-1b2272a86bd5@89.218.15.90:10002?type=ws&security=tls&path=/vpnjantit&sni=kz1.vpnjantit.com#KZ 🇰🇿 ┇ VLESS-WS-TLS - JSC Kazakhtelecom ┇ 89.218.15.90
+vless://63d90679-8c8d-4e13-9687-c544127b7db3@95.57.50.157:443?type=tcp&security=reality&sni=kz1.sky-vault.top&fp=firefox&flow=xtls-rprx-vision&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a#KZ 🇰🇿 ┇ VLESS-TCP-RLT - JSC Kazakhtelecom ┇ 95.57.50.157
 vmess://eyJ2IjoiMiIsInBzIjoiS1ogXHVkODNjXHVkZGYwXHVkODNjXHVkZGZmIFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gSlNDIEthemFraHRlbGVjb20gXHUyNTA3IDkyLjQ2LjEwOC4xMDYiLCJhZGQiOiI5Mi40Ni4xMDguMTA2IiwicG9ydCI6ODAsImlkIjoiZWNiYTViMzMtZjc2OC00ZDhhLWIwMDQtYjI5ZThlNWM2NzZmIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiYXV0byIsInBhdGgiOiIvIn0
-trojan://6ck5l9uh-j7j1-eoft-raux-p3xvs0kr3bdc@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://fphub3yi-oiy7-mitb-kvb4-glr3knvyu8xq@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://abgl00ug-fjoz-bbq9-zynm-chjgljx175p3@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://etm2vh1r-68hd-yykm-1z92-loovh5rynxcn@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

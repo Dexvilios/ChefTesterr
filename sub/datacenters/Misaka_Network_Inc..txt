@@ -1,6 +1,6 @@
-trojan://nubxsslk-i9b0-xuf9-hno6-w59laussbjl1@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://pko6qydv-j8e1-ph2n-jl0j-pzqt8ro1ogjj@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://sdsrm3b8-ngh0-e94j-1615-zse5l1ld5087@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://phzbb0qp-i04q-fina-ohsw-yo9efm4m3ukp@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://hh0i4r8r-qgpg-qlqc-0oys-hudhnq5mvc9a@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://wf9n9lc5-0mf6-hszp-f6do-8pnokg8z3d20@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://d4e41ff772c7fd45@45.11.104.94:3389?sni=sbank.ir&peer=sbank.ir&security=tls#HK 🇭🇰 ┇ TROJAN-TCP-TLS - Misaka Network, Inc. ┇ 45.11.104.94
-trojan://moxoud1z-trjm-g2kk-fl6m-r54opebg5jj0@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://zcocpgp1-hxtl-cnm2-zpcn-km5f4b189tfn@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://zco1jyr5-k749-mguo-ulho-ewydjeeuqiad@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://swn5b6pi-01xp-ochf-630l-h5ubwcr5n5ix@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

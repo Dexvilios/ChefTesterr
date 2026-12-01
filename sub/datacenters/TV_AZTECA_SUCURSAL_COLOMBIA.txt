@@ -1,8 +1,8 @@
-trojan://hnh9qx3u-idhp-46hl-uj66-06qq84xka8hn@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://i40p2uq7-4rlt-ih0s-f0pn-6yqqgcv0f013@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://h175pbum-o4s2-u11g-0qjw-fr3u8y2d4gp3@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://b0th84ue-etvt-vgye-muen-nzmgv4kxn55i@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://j1or95v9-azr5-mimg-iuxg-6wh59nzj8znx@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://zh3mxt1y-86dc-bb7z-t5bw-pz8snb99fc6m@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://f259a2e5-fd8d-4db9-a3ac-6b26322cffa9@pl-ade19411d2.shamanapp.online:33740?type=xhttp&security=reality&path=/ShamanXHTTP2026&sni=www.google.com&fp=chrome&pbk=pQarlc3Ni939NSDqzoKR1-3Ya6RJGzB-xPUfzEAYU3Q&sid=f015d4a0#CO 🇨🇴 ┇ VLESS-XHTTP-RLT - TV AZTECA SUCURSAL COLOMBIA ┇ 45.192.12.126
-vless://f8d52ece-fad4-478d-875d-df6eed3befa7@45.192.12.106:443?type=tcp&security=reality&sni=pl.golangwikito.cfd&fp=firefox&flow=xtls-rprx-vision&pbk=DsTVLCehsKvfFGtNZU5leKOLTlEp28qeifHYtRKOFwg&sid=acccaaaa9f72147d#CO 🇨🇴 ┇ VLESS-TCP-RLT - TV AZTECA SUCURSAL COLOMBIA ┇ 45.192.12.106
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.192.12.92:443?type=tcp&security=reality&sni=nltimes.nl&fp=firefox&flow=xtls-rprx-vision&pbk=aUOP5gJGQ1QFhdZuREZ8yosfPavFiJ6f_EySIBZ2WCE#CO 🇨🇴 ┇ VLESS-TCP-RLT - TV AZTECA SUCURSAL COLOMBIA ┇ 45.192.12.92
-trojan://fdq3mnwy-lntu-n8qq-cei7-9tsd8b5t52a2@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://3wpx7yqn-cwlc-v29k-kz9s-u9huwt0fkvw8@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://f8d52ece-fad4-478d-875d-df6eed3befa7@45.192.12.106:443?type=tcp&security=reality&sni=pl.golangwikito.cfd&fp=firefox&flow=xtls-rprx-vision&pbk=DsTVLCehsKvfFGtNZU5leKOLTlEp28qeifHYtRKOFwg&sid=acccaaaa9f72147d#CO 🇨🇴 ┇ VLESS-TCP-RLT - TV AZTECA SUCURSAL COLOMBIA ┇ 45.192.12.106
+trojan://isbps8zn-l3fy-q2c5-w8x3-ii8y0a064adi@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://fpehw4te-uie4-gke5-0ldv-swudbjj1bt5y@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

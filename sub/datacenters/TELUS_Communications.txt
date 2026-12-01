@@ -1,8 +1,8 @@
-trojan://dgzdk5a3-80xk-w4wj-is14-e8qruspqms1q@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://6lhttghw-ay8j-vruc-rcgn-7oftkee09w0r@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://698miz9l-jx2a-d8e0-oib9-7h173x8ptri3@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://966f0699-c63c-4509-af6c-3ebbfd28dd01@connectivitycheck.clients3.gstatic-com.android.generate-204.edge-cache.deepcloudview.com:443?type=xhttp&security=reality&path=/generate_204&sni=connectivitycheck.gstatic.com&fp=chrome&pbk=zMeFpcu-ppUKh_am7bNYWtLehvtvhjocEPP8efg1Jg4&sid=c19a7e3b42#CA 🇨🇦 ┇ VLESS-XHTTP-RLT - TELUS Communications ┇ 99.199.83.4
+trojan://cdbf0y0p-wftu-80od-lld4-bwvii9dlyxvw@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://uq5mj3zd-zcty-9bbw-14mx-i2ii9xw8sno5@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://gz1eg1i0-gspt-5ggn-hi6l-b4ig1cnupu5s@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://71f7fdd0-cb8d-4347-8130-13825dd99d02@edgedl.android.updates.redirector-gvt1-com.edge-cache.deepcloudview.com:443?type=tcp&security=reality&sni=redirector.gvt1.com&fp=chrome&flow=xtls-rprx-vision&pbk=zMeFpcu-ppUKh_am7bNYWtLehvtvhjocEPP8efg1Jg4&sid=8c1f3a9e7b#CA 🇨🇦 ┇ VLESS-TCP-RLT - TELUS Communications ┇ 99.199.83.29
+vless://966f0699-c63c-4509-af6c-3ebbfd28dd01@connectivitycheck.clients3.gstatic-com.android.generate-204.edge-cache.deepcloudview.com:443?type=xhttp&security=reality&path=/generate_204&sni=connectivitycheck.gstatic.com&fp=chrome&pbk=zMeFpcu-ppUKh_am7bNYWtLehvtvhjocEPP8efg1Jg4&sid=c19a7e3b42#CA 🇨🇦 ┇ VLESS-XHTTP-RLT - TELUS Communications ┇ 99.199.83.4
 vless://de9e93dc-9ce2-4c8f-839c-f6f3a58a10bb@99.199.73.47:6068?type=tcp&security=none#CA 🇨🇦 ┇ VLESS-TCP-NTLS - TELUS Communications ┇ 99.199.73.47
-trojan://z1ygrogy-zkg6-bk3e-5wrv-8l5atjn9rche@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://pth6x8zw-tfrd-zm9r-ehwg-6x0mnrg2so1w@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://dsc3dbbp-wnoc-9pvw-awhh-14mpmtnjzk2b@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://6x9ryysz-a7zk-zurb-gnip-b5tr356bymrl@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

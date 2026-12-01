@@ -1,6 +1,6 @@
-trojan://w9mmmpsm-536c-x7ij-uaud-79qccm7vlhbn@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://jpd6h26y-358g-cr3l-y8u2-fz8jxazq4sr6@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://e2mo6bvv-hu4n-ky6g-dy3s-i6thj2nvilzk@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://d49e6f64-2a62-4fc6-8dde-9ab1bdf12c02@194.5.65.36:443?type=xhttp&security=reality&path=/&sni=ya.ru&pbk=v_s3GW5_7jvB081tdUeyoDUUTq6fZwqKbVS7CdvLFA0&sid=72cd47c079c0a3df#DE 🇩🇪 ┇ VLESS-XHTTP-RLT - Waleed Alnami ┇ 194.5.65.36
-trojan://ln160lol-4s0h-nlon-xr8i-c6i3ikkliqtu@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://6o60mb4y-gcho-rsuc-9xc7-0ede9yh50kyu@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://i3oyr879-3i5g-fri4-3a38-y1xth9mirs9f@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://ix79w1ff-n9u4-11di-us14-0dk8tp4uydqy@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://bjq8j1zp-bw5s-arpo-me8y-3962s46584rn@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://d49e6f64-2a62-4fc6-8dde-9ab1bdf12c02@194.5.65.36:443?type=xhttp&security=reality&path=/&sni=ya.ru&fp=chrome&pbk=v_s3GW5_7jvB081tdUeyoDUUTq6fZwqKbVS7CdvLFA0&sid=72cd47c079c0a3df#DE 🇩🇪 ┇ VLESS-XHTTP-RLT - Waleed Alnami ┇ 194.5.65.36
+trojan://hl1dkgb0-qc1w-di35-yu0y-1v7mcjsy43ix@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://j34q7r9d-7b0p-eto2-wfdx-27r8iq54yncc@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

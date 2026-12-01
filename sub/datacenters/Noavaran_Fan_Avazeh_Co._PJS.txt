@@ -1,13 +1,13 @@
-trojan://iommpx64-icsa-jneb-ika8-3m4l6h7puohg@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://iuzql11x-96sd-fimf-03p8-u5uil0qzb5rp@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://5bxzpvdz-ggco-760j-k37p-4hkwp3ssb62o@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.104.11:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.104.11
-ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.105.11:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.105.11
-ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.107.10:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.107.10
-ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.106.10:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.106.10
-ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@dkstatics-public.digikala.com:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.107.12
+trojan://1n369t0n-27xz-384v-cnac-r1c7utc5ve8h@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://eqtwbeex-rqii-897j-bn5j-ihzqvtaldaxi@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://2j41m1p4-yd3f-ac6o-fvx2-91p1iuxi16vs@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.104.12:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.104.12
 ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.105.10:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.105.10
 ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.104.10:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.104.10
-ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.104.12:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.104.12
-trojan://ek97k5h1-1gno-cbqr-98jw-0m051p9cxw0s@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://b9jm3k38-uxwa-ns3h-e41j-uzhtcdk4gmsj@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.107.10:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.107.10
+ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.106.10:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.106.10
+ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@dkstatics-public.digikala.com:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.105.12
+ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.104.11:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.104.11
+ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@185.188.105.11:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Noavaran Fan Avazeh Co. PJS ┇ 185.188.105.11
+trojan://3qf00ylc-k0fw-fzwo-mify-vq4dkqbgvlz2@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://8dnit1z4-nzk3-005n-dg74-tqgcha53q7pt@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

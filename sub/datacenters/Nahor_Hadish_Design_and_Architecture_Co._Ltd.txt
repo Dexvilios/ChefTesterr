@@ -1,7 +1,7 @@
-trojan://lq9jo1xo-phd9-0c0m-59bw-tgg2ffokmvfw@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://4lks6kre-bi11-w1gn-1bvd-8chulh169a5h@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://bqn77whf-4nmp-8rjh-4sqr-7yojy98kwhqt@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://n50cid97-lpir-4vu2-keed-f32xt8a503pq@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://tl6r329v-bojf-3nrk-zwlj-jr3h3sts4flj@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://w13kidjj-hn2q-4u12-qgry-bhmn58dypvej@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://7f5cd295-45e4-4909-bd56-c378b7059b93@37.32.43.240:48761?type=tcp&security=reality&sni=www.yahoo.com&fp=chrome&pbk=i8Ugl1s9W6ejUx5APpAZZWcXsHam9fcGujMIfw15Png&sid=90852caa#IR 🇮🇷 ┇ VLESS-TCP-RLT - Nahor Hadish Design and Architecture Co., Ltd ┇ 37.32.43.240
 vless://665b51bb-b60b-4653-dab5-cc7fc3125380@37.32.43.252:15717?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Nahor Hadish Design and Architecture Co., Ltd ┇ 37.32.43.252
-trojan://8n2f4cqw-zgd0-llpg-8zzq-dc8lkofittr4@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://x92xeczf-3pk0-bbc9-w3vp-j4sokh8vtwgv@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://lp1vlnq9-13eq-e0r1-tao7-fjhaykmdjzca@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://9ezocofh-z86c-srcv-u6ny-7rjjxgu6hra7@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

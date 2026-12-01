@@ -1,7 +1,7 @@
-trojan://kio8to3c-kw1x-mxhv-sedw-0wqhw6lg7xqy@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://1dloafzw-95eb-kdos-h2xn-prurmtqlj0jn@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://gndshndr-iz41-dk3e-ukww-b1k2afei67ns@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@amz.gsmfixs.com:16893?type=tcp&security=reality#PL 🇵🇱 ┇ VLESS-TCP-RLT - 1337 Services GmbH ┇ 45.138.16.58
+trojan://kdkui72b-2o5l-t3qt-w5r9-i4d88foxq1zr@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://eh9ft8dv-40uf-4y4n-izvr-3aamuxku85qx@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://wfsfwimi-eyxo-r17b-kp01-8hwq1llkyngm@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://06e4425e-a8cb-4b63-929f-2105604ab0a9@45.154.98.230:5003?type=ws&security=tls&path=/?ed=2560&sni=rc.ylks0033.dpdns.org#NL 🇳🇱 ┇ VLESS-WS-TLS - 1337 Services GmbH ┇ 45.154.98.230
-trojan://hfhfi7v1-f581-s2oc-81tv-r75khwa808ir@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://cgk7t240-esrg-c9tl-hu7q-zr4jck50f0jn@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@amz.gsmfixs.com:16893?type=tcp&security=reality&sni=play.google.com&fp=chrome&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&sid=849711f2b99d1176#PL 🇵🇱 ┇ VLESS-TCP-RLT - 1337 Services GmbH ┇ 45.138.16.58
+trojan://c41y85jm-qgaf-fvab-c0z8-95vuca3ezv3q@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://dff2vw16-j53l-s82t-t7j2-2eneka75nfin@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

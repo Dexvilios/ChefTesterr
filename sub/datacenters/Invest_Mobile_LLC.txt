@@ -1,9 +1,9 @@
-trojan://kf4a0zxm-4x5o-9qsv-t96i-27ma6ok9a39f@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://bigjp6t8-6377-y5r7-0lfx-5h37lee7qv6p@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://eyyg2gam-0tvk-3y82-iyi6-llgico98ndwi@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://v4qmkz55-mr4r-8qwr-zr6s-knar21l9209t@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://8sgsr5ty-18k3-rscw-jwx4-nx1g6rc0phlp@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://t0940mim-71sy-9c24-4owm-f4simfpg7jkb@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://6c21cf57-a9a9-4075-ad9f-631152bd911e@83.217.192.72:443?type=tcp&security=reality&sni=cape.flowzari.info&fp=firefox&flow=xtls-rprx-vision&pbk=5DdSLIpnYjqYTI4-yC-ulr8PGMA8YML_EWdKvOjdinc&sid=693e339ad3613446#RU 🇷🇺 ┇ VLESS-TCP-RLT - Invest Mobile LLC ┇ 83.217.192.72
 vless://186a7d6f-e360-4c5f-bafb-a816f79e231b@83.217.195.128:443?type=tcp&security=reality&sni=nl7.ngenix-cdn-cache.site&fp=firefox&flow=xtls-rprx-vision&pbk=RlmSSm1cMoLgu1Cc5zW_g42oMy-r1HHtxNwnw-kbQSY&sid=a912f2bba75c4ffd#RU 🇷🇺 ┇ VLESS-TCP-RLT - Invest Mobile LLC ┇ 83.217.195.128
 vless://d01d5a74-09fb-4e9e-b0d9-38b5fd77ad70@83.217.201.244:445?type=tcp&security=reality&sni=www.avito.ru&fp=firefox&flow=xtls-rprx-vision&pbk=iWxxH0TWB1Ciz6sEwtfjUVY61OcTDihou5IJfkt0O0Q&sid=5b9d3e7f1a2c8406#RU 🇷🇺 ┇ VLESS-TCP-RLT - Invest Mobile LLC ┇ 83.217.201.244
-vless://ebd1c0d6-7ff4-4b9f-8692-237517a27a64@83.217.201.82:443?type=tcp&security=reality&sni=skvoz-dpi.com&fp=firefox&flow=xtls-rprx-vision&pbk=mza5Hn1aolSz65qu-UwvBP3oesxMe25r11o4nxvikF0&sid=d1579a8745398e34#RU 🇷🇺 ┇ VLESS-TCP-RLT - Invest Mobile LLC ┇ 83.217.201.82
-vless://6c21cf57-a9a9-4075-ad9f-631152bd911e@83.217.192.72:443?type=tcp&security=reality&sni=cape.flowzari.info&fp=firefox&flow=xtls-rprx-vision&pbk=5DdSLIpnYjqYTI4-yC-ulr8PGMA8YML_EWdKvOjdinc&sid=693e339ad3613446#RU 🇷🇺 ┇ VLESS-TCP-RLT - Invest Mobile LLC ┇ 83.217.192.72
-trojan://eq8x9vvu-4q71-t6ie-eubw-ukjskbp7f4jk@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://467rxi6p-3bi4-esfq-5vwl-fkc0mpkdotfj@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://ebd1c0d6-7ff4-4b9f-8692-237517a27a64@83.217.201.82:443?type=tcp&security=reality&sni=skvoz-dpi.com&fp=chrome&flow=xtls-rprx-vision&pbk=mza5Hn1aolSz65qu-UwvBP3oesxMe25r11o4nxvikF0&sid=93ae75024604f796#RU 🇷🇺 ┇ VLESS-TCP-RLT - Invest Mobile LLC ┇ 83.217.201.82
+trojan://oxkrm9h6-3yyn-yys7-pe9m-tjg2skjxqw3c@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://g8yohikg-rzd8-cdiu-pc5g-vtvdxs2dhxdc@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

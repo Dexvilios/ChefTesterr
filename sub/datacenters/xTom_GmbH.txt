@@ -1,16 +1,16 @@
-trojan://idk7jypp-m09x-x3n6-lw01-pgyjun8vjjqy@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://vh6ibj25-5438-tqbg-0stb-5jg8joycrel8@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://wjth21js-did3-7if5-7ma4-wjgnntjve1qe@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://l9vry8u0-ybj3-z89k-6f7a-zh8li1vs0ul9@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://bd64xt6n-3yvt-rpit-5fq2-rnvx5dzfenqu@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://4jj42o0b-qhrk-yur4-f0li-fn5xm1jtqs7g@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://50410ae1-fd32-4553-8dcf-dc83e0aba20e@104.245.103.30:443?type=tcp&security=reality&sni=portal.citygrainla.com&flow=xtls-rprx-vision&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd#NL 🇳🇱 ┇ VLESS-TCP-RLT - xTom GmbH ┇ 104.245.103.30
 trojan://bs6KJkPBW9MP74uHEa@45.80.190.64:443?security=tls#DE 🇩🇪 ┇ TROJAN-TCP-TLS - xTom GmbH ┇ 45.80.190.64
-trojan://shenmegui@185.49.33.47:8461?sni=$jp.swiftfalcon.app&peer=$jp.swiftfalcon.app&security=tls#GB 🇬🇧 ┇ TROJAN-TCP-TLS - xTom GmbH ┇ 185.49.33.47
 trojan://bs6KJkPBW9MP74uHEa@45.80.190.66:443?security=tls#DE 🇩🇪 ┇ TROJAN-TCP-TLS - xTom GmbH ┇ 45.80.190.66
-vless://6202b230-417c-4d8e-b624-0f71afa9c75d@23.165.200.241:443?type=ws&security=tls&path=/?ed=2560&Telegram🇨🇳@WangCai2&sni=sni.111000.indevs.in#DE 🇩🇪 ┇ VLESS-WS-TLS - xTom GmbH ┇ 23.165.200.241
 vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1IVFRQLU5UTFMgLSB4VG9tIEdtYkggXHUyNTA3IDIzLjE2NS4yMDAuMTUwIiwiYWRkIjoiMjMuMTY1LjIwMC4xNTAiLCJwb3J0Ijo1MjA4MCwiaWQiOiI2NzJjZGFkZS1iYjA1LTRjODYtYjU3OC1lNWQwOWI3OTUyNGEiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJodHRwIiwidHlwZSI6Im5vbmUiLCJwYXRoIjoiL1FRcXVuLTczNzgwNTQ0MyJ9
+trojan://shenmegui@185.49.33.47:8461?sni=$jp.swiftfalcon.app&peer=$jp.swiftfalcon.app&security=tls#GB 🇬🇧 ┇ TROJAN-TCP-TLS - xTom GmbH ┇ 185.49.33.47
+vless://6202b230-417c-4d8e-b624-0f71afa9c75d@23.165.200.241:443?type=ws&security=tls&path=/?ed=2560&Telegram🇨🇳@WangCai2&sni=sni.111000.indevs.in#DE 🇩🇪 ┇ VLESS-WS-TLS - xTom GmbH ┇ 23.165.200.241
+trojan://humanity@45.147.48.28:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#DE 🇩🇪 ┇ TROJAN-TCP-TLS - xTom GmbH ┇ 45.147.48.28
+vless://85fe968d-fbb5-40dc-8422-30635eccb149@c20s5.portablesubmarines.com:443?type=tcp&security=none#NL 🇳🇱 ┇ VLESS-TCP-NTLS - xTom GmbH ┇ 104.245.97.75
+vless://85fe968d-fbb5-40dc-8422-30635eccb149@104.245.100.195:443?type=tcp&security=reality&sni=portal.citygrainla.com&fp=chrome&flow=xtls-rprx-vision&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd#NL 🇳🇱 ┇ VLESS-TCP-RLT - xTom GmbH ┇ 104.245.100.195
 vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1UQ1AtVExTIC0geFRvbSBHbWJIIFx1MjUwNyA0NS4xMzEuMTUzLjU2IiwiYWRkIjoiZGUuemhvdS15dWZhbi5jb20iLCJwb3J0Ijo0NDMsImlkIjoiZjM4ZTU5MWQtZDEzYS00YzMwLTk3NjMtNmJlM2FkNjVmM2VjIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJwYXRoIjoiLyIsInRscyI6InRscyJ9
 vmess://eyJ2IjoiMiIsInBzIjoiREUgXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIFx1MjUwNyBWTUVTUy1UQ1AtVExTIC0geFRvbSBHbWJIIFx1MjUwNyA0NS4xMzEuMTUzLjE0OSIsImFkZCI6IjQ1LjEzMS4xNTMuMTQ5IiwicG9ydCI6NDQzLCJpZCI6ImYzOGU1OTFkLWQxM2EtNGMzMC05NzYzLTZiZTNhZDY1ZjNlYyIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMifQ
-vless://85fe968d-fbb5-40dc-8422-30635eccb149@104.245.100.195:443?type=tcp&security=reality&sni=portal.citygrainla.com&fp=chrome&flow=xtls-rprx-vision&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd#NL 🇳🇱 ┇ VLESS-TCP-RLT - xTom GmbH ┇ 104.245.100.195
-vless://85fe968d-fbb5-40dc-8422-30635eccb149@c20s5.portablesubmarines.com:443?type=tcp&security=none#NL 🇳🇱 ┇ VLESS-TCP-NTLS - xTom GmbH ┇ 104.245.97.75
-vless://50410ae1-fd32-4553-8dcf-dc83e0aba20e@104.245.103.30:443?type=tcp&security=reality&sni=portal.citygrainla.com&flow=xtls-rprx-vision&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd#NL 🇳🇱 ┇ VLESS-TCP-RLT - xTom GmbH ┇ 104.245.103.30
-trojan://humanity@45.147.48.28:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#DE 🇩🇪 ┇ TROJAN-TCP-TLS - xTom GmbH ┇ 45.147.48.28
-trojan://1banirxs-1jag-eahn-n4me-z27fagklf0t5@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://umo5hyfy-isu2-l9f4-bghk-0btgm5dwv25k@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://ueavj3w8-dyjy-skhn-reyz-mel6ruhj1o11@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://nmyrk2kk-6bmg-rxmk-4c5y-urpum62me1ug@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

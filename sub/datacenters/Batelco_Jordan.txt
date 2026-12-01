@@ -1,6 +1,6 @@
-trojan://unyw0mat-b85y-2rqf-0u2g-duvkz7st8k8w@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-30 | 15:10 ]
-trojan://ssh73rfm-kvwt-zj7r-xcrm-b5z34hlc13t5@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://3byn9ga4-v4vt-dcfl-1m48-06opjgvsudd0@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYTE3YzFmNzRjZGM1MWQ1@91.106.109.17:48212#JO 🇯🇴 ┇ SHADOWSOCKS-TCP-NTLS - Batelco Jordan ┇ 91.106.109.17
-trojan://5jt5neui-x9gi-71qc-hecz-c2jmpbe1dzva@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://1itvflkf-huzb-ppzj-4hs4-0rh8ilteqwnp@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://a1i9rbgv-1a0h-ejs4-gux2-8yj63vw6msjz@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
+trojan://bzx12rg2-odp2-mxid-7f9l-ych1swttpd0q@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://5qk4hsyi-oq5d-89fi-z7dx-4eud30cu4h8u@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYTE3YzFmNzRjZGM1MWQ1@91.106.109.17:48213#JO 🇯🇴 ┇ SHADOWSOCKS-TCP-NTLS - Batelco Jordan ┇ 91.106.109.17
+trojan://3prjz7sv-4vht-9eb9-kgzx-52tzk6m5kn65@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://r6sflvu4-lv24-2hs6-js0u-931qkktlep92@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
