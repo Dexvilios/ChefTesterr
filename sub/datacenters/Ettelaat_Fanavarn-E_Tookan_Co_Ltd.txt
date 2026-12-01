@@ -1,9 +1,9 @@
-trojan://45jhgpil-w31r-d13x-ds0r-i0rbgbw0nmai@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://kfalj0b1-8yx2-96fi-ea8i-gki565oudwl0@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://xnyksypa-mpwe-4klf-i9po-defc980vy7bo@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVZmF3YnA2eksxVGQwM0lVTDljYXY3X3I2QmJ1MkZvVQ@87.248.154.241:8080#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 87.248.154.241
+trojan://wlz6r1s7-v38f-hbmv-h97l-qe8obxfx1hjv@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://mqm1lofj-t0hl-f0gf-mjd1-z3idxeld816h@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ccranlh5-x0qq-dxvj-pm1e-lhjjdbivj1k5@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZdVJ0NkFYOVA0Tml1dFR3b0RNdkRUcnhJam9fbHNHcg@vip9.myspacex.shop:443#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 213.176.6.145
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpfWTlXczRuUll3Mnk4Q3RHTERNWi1IbUV0alNXLXU0Ng@vip4.myspacex.shop:20900#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 194.59.215.180
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVZmF3YnA2eksxVGQwM0lVTDljYXY3X3I2QmJ1MkZvVQ@87.248.154.241:8080#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 87.248.154.241
 vless://b5ea9b62-642e-434d-8605-b7219d141813@91.216.71.69:405?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 91.216.71.69
-trojan://s8vb4bkc-q5dm-k37z-oh9x-tcq88j59fdxw@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://a7jwf2tj-23da-0a4h-3fp2-m0qmwcvjrsv4@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpfWTlXczRuUll3Mnk4Q3RHTERNWi1IbUV0alNXLXU0Ng@vip4.myspacex.shop:20900#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Ettelaat Fanavarn-E Tookan Co Ltd ┇ 194.59.215.180
+trojan://48agz66l-xe3k-zi1o-jhyf-m940wulft34y@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://3gph5bug-xrxp-hg2h-djjz-u4c8omeuho3j@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

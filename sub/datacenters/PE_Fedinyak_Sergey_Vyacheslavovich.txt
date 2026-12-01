@@ -1,6 +1,6 @@
-trojan://r68n28fe-dec7-d4jc-k5bq-yot8p1kvqbuo@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://8kgjv3od-o1lg-vesn-xqph-v0zhzo1l2d5e@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://0budlxi9-gbmn-deea-me09-vawymieiapuz@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://8xmdprfp-q360-0i0e-mj4b-496pfv49krfg@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://emu4jxm3-ad5r-glfh-8h7t-0pdidfrl1khm@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://pw9f351r-jomg-anah-n7mj-abp2a9iu284i@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447?type=tcp&security=tls&sni=yahoo.com&fp=chrome#KZ 🇰🇿 ┇ VLESS-TCP-TLS - PE Fedinyak Sergey Vyacheslavovich ┇ 109.248.170.119
-trojan://8x12r3eg-mqcj-762s-71h9-onqohrf8wzb3@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://tzgeskti-tijj-rx1k-2xv8-yhjjx8fnki96@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://aouq4xzm-nblm-dozb-kjq5-xipieeqeifwx@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://wfonodol-4wur-h7y7-p6l9-w9za6py5lxnx@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

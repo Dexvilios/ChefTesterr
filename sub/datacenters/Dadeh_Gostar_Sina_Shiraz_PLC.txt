@@ -1,6 +1,6 @@
-trojan://kakrs6vv-lko1-44z1-gon3-y6n8ui4mwkuu@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://86r2hgwb-q52w-usme-g59v-xbny2aq39g63@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://enq9pwjc-bc6c-rhjk-xwzl-uk3s5wm95hjh@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://42cxtr79-ytul-tqaj-66am-wf63vnvqos5g@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://gdw40v7s-b5ok-4194-n3br-m944aiw9xqud@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://c780wt0p-llu2-ebru-fg63-5g81qx58kpwg@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://b856294d-5767-4878-8cf5-c1d5ffbfb284@dl2.mbndadwsdf132131.torkey.ir:2096?type=ws&security=tls&path=/assets/ws&sni=dl2.mbndadwsdf132131.torkey.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-WS-TLS - Dadeh Gostar Sina Shiraz PLC ┇ 188.212.96.177
-trojan://bjaaekuq-twtv-29zs-s37m-6myx1kp4xj5e@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://pm1ac8to-6pev-ob21-9gjv-fbpjfmav0uo6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://8vkqhaye-n9mf-hkwj-oywj-bldxbm347qmy@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://e78aktaq-zak8-n0in-dtq9-i43xxkr8iydk@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

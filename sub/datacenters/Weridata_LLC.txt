@@ -1,6 +1,7 @@
-trojan://phuoqg1o-imap-jby6-te0w-rskdd8wz6qik@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://ow8wt360-7f23-03bj-y015-iov4mj9u2sj2@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://fmnd1i0c-y30d-t603-33e0-diadnkn3yuhx@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://7bc0y32s-105u-wz9e-ytvu-9a8j72cndrhu@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://8nphcz8k-82zm-100o-h0dd-d2a3oydzudhz@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://opvajn0c-84od-w2pc-tl2u-th6scpq0kcg8@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://1ac4358d-76de-477b-9400-1bbef47814ad@tr.ultran.ir:443?type=tcp&security=reality&sni=action.com&fp=chrome&flow=xtls-rprx-vision&pbk=JF-Lpu6qTA2gz2Dsho2n_q9mgU6LzWC4gI4W1V1HNSE&sid=59cab42f52890fd7#AE 🇦🇪 ┇ VLESS-TCP-RLT - Weridata LLC ┇ 31.57.225.5
-trojan://gzdkko4a-5yw5-xszo-05l5-rqilja2hu6lg@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://cbmccgu9-vutc-ivnn-85ta-rgdhc5m8s78j@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://295c769e-d485-444e-90ff-b73dcae1aed9@sable35.fars-remen.ir:18799?type=tcp&security=none&path=/#AE 🇦🇪 ┇ VLESS-TCP-NTLS - Weridata LLC ┇ 31.57.225.107
+trojan://ahik4vxh-zg9q-qg4y-sgx8-im60p4exrm4p@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://q4nek61a-tai2-74ll-t7l9-aruomerbnmrk@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

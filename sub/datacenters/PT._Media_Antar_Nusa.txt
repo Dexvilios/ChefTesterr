@@ -1,7 +1,7 @@
-trojan://i5kvmz21-sig1-l03w-v7gc-9qr4dhl0l3tw@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://ttf3cj0b-7d76-o647-a0v3-dankze53pycy@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://jn5bowuz-yw2m-6ihy-rxb0-y7743pgm7865@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@id1vpn.jagoanip.my.id:443?type=ws&security=tls&path=/vless&sni=id1vpn.jagoanip.my.id#ID 🇮🇩 ┇ VLESS-WS-TLS - PT. Media Antar Nusa ┇ 110.232.84.214
+trojan://i7z07rt3-4r89-aet6-zmo7-jsvzatsradjr@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://1ql9dspj-oqqx-bfvb-tddi-bkes4dvfine3@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://9gej8u1l-8tza-r8be-hcn7-2uelakf8jewx@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://vvip-periantara@38.9.140.66:443?sni=id3tr.jagoan.vip&peer=id3tr.jagoan.vip&security=tls#ID 🇮🇩 ┇ TROJAN-TCP-TLS - PT. Media Antar Nusa ┇ 38.9.140.66
-trojan://b1ad7c1r-5vo1-naf2-1abo-c5ccmzj02guh@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://mprv25xe-dl2j-r42p-h8lj-94fnmg6989ev@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@id1vpn.jagoanip.my.id:443?type=ws&security=tls&path=/vless&sni=id1vpn.jagoanip.my.id#ID 🇮🇩 ┇ VLESS-WS-TLS - PT. Media Antar Nusa ┇ 110.232.84.214
+trojan://r82ostqy-d6hd-zfgf-i46d-qkcbayt5aln5@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://d916s19a-8rz1-l3jk-ecgi-iqceuse4duts@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

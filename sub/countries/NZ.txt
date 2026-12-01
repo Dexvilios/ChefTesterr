@@ -1,17 +1,17 @@
-trojan://j6qtpq3i-abyc-svaf-1dax-u8tx3c5kjgoz@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://d66m9s2p-icv6-kzzg-4c0b-kubkny9w85kf@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://jbqtcrpv-rt2u-9hn3-jupw-gtyvj5vqwzz9@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vmess://eyJ2IjoiMiIsInBzIjoiTlogXHVkODNjXHVkZGYzXHVkODNjXHVkZGZmIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFudGJveCBOZXR3b3JrcyBMaW1pdGVkIFx1MjUwNyAxMDMuNjguMTExLjgwIiwiYWRkIjoibWFoZGlwb2t0c3QuaXJhbmZpbG0uc3BhY2UiLCJwb3J0Ijo4MDgwLCJpZCI6ImQ4OWJlMmI4LWQ1M2UtNDdiZi05YjFkLTgxNmQ5Mzg4MDZkNSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwicGF0aCI6Ii8ifQ
-vless://3b01a777-55e7-49f6-8637-d94ee69607c6@202.37.33.81:443?type=ws&security=tls&path=/id-tksi&sni=m.udemy.com.cyylr.eu.cc&fp=chrome#NZ 🇳🇿 ┇ VLESS-WS-TLS - Ministry of Education ┇ 202.37.33.81
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4OU5RUkZnN1BjeWJrbDlGckR4cWo1@193.17.57.155:443#NZ 🇳🇿 ┇ SHADOWSOCKS-TCP-NTLS ┇ 193.17.57.155
-vmess://eyJ2IjoiMiIsInBzIjoiTlogXHVkODNjXHVkZGYzXHVkODNjXHVkZGZmIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFudGJveCBOZXR3b3JrcyBMaW1pdGVkIFx1MjUwNyAxMDMuNjguMTExLjM1IiwiYWRkIjoiVVNBLlNpeE1heC5pciIsInBvcnQiOjExMCwiaWQiOiJjYWJmMWMwNy0yMWMyLTRmYzctODY1Yy03YzllZTVlMzZiYzgiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
+trojan://h2as7hdy-xqcn-r16f-wiqr-526cany53ici@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://jimzxy7m-dkzq-u1wp-hk04-i1cg449cf32s@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://u02i4rvf-px6y-5hk0-cnf8-58u00nntrhh5@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://MiTiVPN@202.37.33.80:443?sni=ib-bbg--MiTiVPN---MiTiVPN-.Maqror.ir&peer=ib-bbg--MiTiVPN---MiTiVPN-.Maqror.ir&security=tls#NZ 🇳🇿 ┇ TROJAN-TCP-TLS - Ministry of Education ┇ 202.37.33.80
+vmess://eyJ2IjoiMiIsInBzIjoiTlogXHVkODNjXHVkZGYzXHVkODNjXHVkZGZmIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFudGJveCBOZXR3b3JrcyBMaW1pdGVkIFx1MjUwNyAxMDMuNjguMTExLjM1IiwiYWRkIjoiVVNBLlNpeE1heC5pciIsInBvcnQiOjExMCwiaWQiOiJjYWJmMWMwNy0yMWMyLTRmYzctODY1Yy03YzllZTVlMzZiYzgiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
+vless://3ea0a12e-162e-45b8-b03b-c490d6105091@114.129.43.130:443?type=ws&security=tls&path=/&sni=wa1.mhrnet.com&fp=firefox#NZ 🇳🇿 ┇ VLESS-WS-TLS - Cloudflare London, LLC ┇ 114.129.43.130
 trojan://humanity@23.230.179.152:443?sni=www.creationlong.org&peer=www.creationlong.org&security=tls#NZ 🇳🇿 ┇ TROJAN-TCP-TLS - EGIHOSTING ┇ 23.230.179.152
 vless://0132166f-e702-48ed-a9e7-b07af768faf8@114.129.43.251:8880?type=ws&security=none&path=/Telegram🇨🇳 @WangCai2 /?ed=2560#NZ 🇳🇿 ┇ VLESS-WS-NTLS - Cloudflare London, LLC ┇ 114.129.43.251
 vless://817b61c8-9bf0-4365-8a52-e43dfad274a6@114.23.136.104:443?type=ws&security=tls&path=/&sni=shin-ra.ccwu.cc&fp=unsafe#NZ 🇳🇿 ┇ VLESS-WS-TLS - Voyager Internet Ltd. ┇ 114.23.136.104
 vless://fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf@114.129.43.168:8880?type=ws&security=none&path=Telegram@WangCai2/?ed=2560#NZ 🇳🇿 ┇ VLESS-WS-NTLS - Cloudflare London, LLC ┇ 114.129.43.168
-vless://3ea0a12e-162e-45b8-b03b-c490d6105091@114.129.43.130:443?type=ws&security=tls&path=/&sni=wa1.mhrnet.com&fp=firefox#NZ 🇳🇿 ┇ VLESS-WS-TLS - Cloudflare London, LLC ┇ 114.129.43.130
-vless://9bbf927b-f950-4c67-ac8a-c6ff779ce8a2@185.236.8.129:443?type=tcp&security=reality&sni=gallery.paner-145.online&fp=edge&flow=xtls-rprx-vision&pbk=SB1uC0OEveYjSiS_Nuw9Ld-uVVXWqi794OGnldthY3I#NZ 🇳🇿 ┇ VLESS-TCP-RLT ┇ 185.236.8.129
+vless://3b01a777-55e7-49f6-8637-d94ee69607c6@202.37.33.81:443?type=ws&security=tls&path=/id-tksi&sni=m.udemy.com.cyylr.eu.cc&fp=chrome#NZ 🇳🇿 ┇ VLESS-WS-TLS - Ministry of Education ┇ 202.37.33.81
 vless://7e296434-2d17-48d3-928d-19eaa34aecb1@45.15.140.38:28495?type=tcp&security=reality&sni=dl.google.com&fp=chrome&pbk=KXMH8QzaRa66F6GxOR1CanBunO2uHdJvri2zCbar2RQ&sid=0ecc2c1392#NZ 🇳🇿 ┇ VLESS-TCP-RLT - Pq Hosting Plus S.r.l. ┇ 45.15.140.38
-trojan://cyhbjab9-jvws-wt8j-kdez-g767ju8yajmg@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://f1a4wcuq-c526-e7yq-uay5-d08a0cyj40z1@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4OU5RUkZnN1BjeWJrbDlGckR4cWo1@193.17.57.155:443#NZ 🇳🇿 ┇ SHADOWSOCKS-TCP-NTLS ┇ 193.17.57.155
+vmess://eyJ2IjoiMiIsInBzIjoiTlogXHVkODNjXHVkZGYzXHVkODNjXHVkZGZmIFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFudGJveCBOZXR3b3JrcyBMaW1pdGVkIFx1MjUwNyAxMDMuNjguMTExLjgwIiwiYWRkIjoibWFoZGlwb2t0c3QuaXJhbmZpbG0uc3BhY2UiLCJwb3J0Ijo4MDgwLCJpZCI6ImQ4OWJlMmI4LWQ1M2UtNDdiZi05YjFkLTgxNmQ5Mzg4MDZkNSIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwicGF0aCI6Ii8ifQ
+vless://9bbf927b-f950-4c67-ac8a-c6ff779ce8a2@185.236.8.129:443?type=tcp&security=reality&sni=gallery.paner-145.online&fp=edge&flow=xtls-rprx-vision&pbk=SB1uC0OEveYjSiS_Nuw9Ld-uVVXWqi794OGnldthY3I#NZ 🇳🇿 ┇ VLESS-TCP-RLT ┇ 185.236.8.129
+trojan://bup2978v-kk9y-yp7a-chhl-og98fw8s3vwp@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://6fppf1pl-qugi-r47b-d3ze-bf7vg3sg6veg@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,10 +1,10 @@
-trojan://avqwljxq-62v6-q6gh-xfsd-gyulxdunhnwk@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://t0j4lzd1-2x14-rspc-0y0v-jd8b4q12j1nc@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://fhywuj36-jsw1-ie1c-gano-6o2kjzaw6d0l@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://1ng92x97-8xv8-grr8-t65b-c9rtook7dqx4@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://r862s1sw-v5ts-szrh-uy9j-l5hqk60ebv81@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://pwqxxm3y-hd92-cqup-4tva-2p8ig7bkruwb@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://YWVzLTI1Ni1nY206c3hhakNUd3JsSzB6bCt6bUhwWDBwMGpYSWZhdG56bEx6V2xTUTk1MEwxYz0@103.107.52.106:52351#TH 🇹🇭 ┇ SHADOWSOCKS-TCP-NTLS - Siamdata Communication Co.,Ltd. ┇ 103.107.52.106
 vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@43.229.148.249:443?type=ws&security=tls&path=/&sni=snip.edgeoneai.cc.cd&fp=chrome#TH 🇹🇭 ┇ VLESS-WS-TLS - Siamdata Communication Co.,Ltd. ┇ 43.229.148.249
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3eTVwMzl3M3E4N25kbWo4@th-xi.giize.com:1081#TH 🇹🇭 ┇ SHADOWSOCKS-TCP-NTLS - Siamdata Communication Co.,Ltd. ┇ 45.144.164.241
 vless://4c642cae-1a6d-4e51-a1c3-fa5892437aa3@212.80.213.140:31557?type=ws&security=tls&path=/&sni=5465765525.ccfly.tech&fp=chrome#TH 🇹🇭 ┇ VLESS-WS-TLS - Siamdata Communication Co.,Ltd. ┇ 212.80.213.140
 vless://0e46345c-f33b-4f9b-b8ec-90e7c986af7e@103.40.119.56:11000?type=tcp&security=reality&sni=s0.awsstatic.com&fp=random&flow=xtls-rprx-vision&pbk=sFRyah8EOSGcab8TfIdkq53c5HBSwAVfYQCyvZ0_BG4#TH 🇹🇭 ┇ VLESS-TCP-RLT - Siamdata Communication Co.,Ltd. ┇ 103.40.119.56
-trojan://hrx02riq-c13l-5py2-j9pv-yr93e0qr85r0@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://bgaotchu-qnji-yjyl-z8f2-v99pouuk69hl@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppbG82bzR4cnpiY3BoYWtn@45.144.164.241:1081#TH 🇹🇭 ┇ SHADOWSOCKS-TCP-NTLS - Siamdata Communication Co.,Ltd. ┇ 45.144.164.241
+trojan://j1dy607q-mm1c-bd83-athr-han4ccbuoujk@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://aa604x2k-d282-k03n-cr4o-wyghvz4lqw10@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

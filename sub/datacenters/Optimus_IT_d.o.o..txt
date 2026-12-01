@@ -1,8 +1,7 @@
-trojan://y22j5kj6-phkn-6bqc-6ray-lddbdwfbsgr8@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://nnkr5e6y-ywrj-djim-ba4b-o1gxmukqz6rn@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://1hwpylw9-7tel-g5pd-9j0c-e21u6do6zvqm@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@91.132.94.200:989#SI 🇸🇮 ┇ SHADOWSOCKS-TCP-NTLS - Optimus IT d.o.o. ┇ 91.132.94.200
+trojan://3e2zfw9t-ba3h-7jc2-dta6-uneyogcyp150@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://6kfus81f-1a30-yiwj-hmrp-f8kfl364ux4a@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://shs025rt-fcmm-3ouv-ts9h-yanr5ir7bsmk@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@192.71.244.150:989#SI 🇸🇮 ┇ SHADOWSOCKS-TCP-NTLS - Optimus IT d.o.o. ┇ 192.71.244.150
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@192.71.244.49:989#SI 🇸🇮 ┇ SHADOWSOCKS-TCP-NTLS - Optimus IT d.o.o. ┇ 192.71.244.49
-trojan://be9f596w-krfr-t7c9-t1ou-h3wx5kgqqvgv@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://fljzmht5-udtw-s91n-20o4-u34rb8gc3a3k@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://mm230thr-tuzn-n64k-p0ve-hoyl6gbgb382@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://vsei2opp-dd2x-eb4i-nzw9-uwv5le1d7fk6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

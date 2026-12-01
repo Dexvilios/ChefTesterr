@@ -1,7 +1,7 @@
-trojan://kqbogrq4-fmhx-joal-g4qn-81lwp62wr7ib@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://cb4wfdy5-5qhf-14jy-0ex4-0zkayp4sy3gl@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://o3bphv5h-gfpn-wti7-7g8a-yrj4fsvx3h3e@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://sffxn7oc-kmcr-c4jt-8u80-1ra504xmrq8f@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://ky62c657-aua0-azpc-iv3j-eyius1g9qde5@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://n27ggmrb-mq8p-llw7-4zd5-a03fobi80oy6@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://a72b971f-2163-48d4-b3a3-6173cee58586@du4.detect1ff.site:443?type=xhttp&security=tls&path=/api/v1/assets&sni=du4.detect1ff.site&fp=firefox#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - PJSC MegaFon ┇ 178.176.128.203
 vless://50b95deb-6394-46c5-b88a-583e5b3ca7ee@178.176.128.128:443?type=xhttp&security=tls&path=/clips/hls/v4/&sni=tgg.fastcon.cc&fp=firefox#RU 🇷🇺 ┇ VLESS-XHTTP-TLS - PJSC MegaFon ┇ 178.176.128.128
-trojan://0p074oqz-w1p5-lvg9-jpu6-38uifwsknsvw@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://qr676858-sf6c-rhsk-a9cn-qd7ik8xyu2kd@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://q72co312-azy9-o9pc-fb2t-yxz7ww1kjdw2@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://cbj2q5x5-jv0w-ejfr-4fk4-vqv4uappqd5f@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

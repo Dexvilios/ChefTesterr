@@ -1,7 +1,7 @@
-trojan://amvq1vh1-stzw-3s22-317g-qk0ro9ue9cjr@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://0su58k9y-5la7-j13m-wf49-dzi6h38t3nm2@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://n7wvgkzw-kmqp-aant-ry38-gez40d515o1e@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY@103.36.91.32:8388#SG 🇸🇬 ┇ SHADOWSOCKS-TCP-NTLS - GREYWOLF NETWORKS PTE. LTD. ┇ 103.36.91.32
+trojan://czs43rl0-q4zs-98h6-wf9s-k9kazerybkjc@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://kwpsiy75-nhai-lbau-bf73-4py9zy9touha@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://0bwgj37e-m17w-cqbz-ure6-lcgggxsgpcwg@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY@103.36.91.23:8388#SG 🇸🇬 ┇ SHADOWSOCKS-TCP-NTLS - GREYWOLF NETWORKS PTE. LTD. ┇ 103.36.91.23
-trojan://rsol9dqn-i69n-doak-jyas-w9u76gw4644j@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://48l2gtud-9bi6-90wu-yw9h-7rvrv0xlcmsx@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY@103.36.91.32:8388#SG 🇸🇬 ┇ SHADOWSOCKS-TCP-NTLS - GREYWOLF NETWORKS PTE. LTD. ┇ 103.36.91.32
+trojan://mzmswd5f-105n-p85x-8ba3-2eojspgaa6mh@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://k90282qe-wfce-huxc-oqr0-iodmxuk7qk6m@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

@@ -1,9 +1,8 @@
-trojan://83pe91if-gofg-ts8b-p5v5-125pz04boboz@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://cwdh5b24-nb4h-zt7s-r0jy-4mxi9zlriozt@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://rsll254b-pasb-0r8l-qvo3-e791wy8hm2a7@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://f50bfcd5-aaf3-458c-e146-7b8a8ee29f9a@0:0:0:0:0:ffff:d417:d6ca:29601?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Ali Monfared ┇ 0:0:0:0:0:ffff:d417:d6ca
+trojan://wj0kfbim-5keg-f3o9-8hic-wf0pzyu5wg08@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://xrwig3si-29s5-2q54-jwuh-tum0r4zrdh60@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://ikr8ag3s-qjwl-1qt0-0ahm-c661y719pgm9@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://46153d1a-ebe7-4218-9155-19618285a286@ir.bamtech.site:1720?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Ali Monfared ┇ 185.124.175.191
+vless://f50bfcd5-aaf3-458c-e146-7b8a8ee29f9a@0:0:0:0:0:ffff:d417:d6ca:29601?type=tcp&security=none#IR 🇮🇷 ┇ VLESS-TCP-NTLS - Ali Monfared ┇ 0:0:0:0:0:ffff:d417:d6ca
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1UQ1AtTlRMUyAtIEFsaSBNb25mYXJlZCBcdTI1MDcgMTg4LjIxMi45Ny40MCIsImFkZCI6IjE4OC4yMTIuOTcuNDAiLCJwb3J0Ijo1NzY4MiwiaWQiOiI3M2VjYzVkMy0yMzZlLTRkYmUtODA5YS00OTQ4NDI3N2ExMGYiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSJ9
-vless://ee1a91a0-1534-4d59-9816-8494fdcb6cf2@plusgumxyz3.lampshop.org:443?type=xhttp&security=tls&path=/&sni=afr-data-15.myket.ir&fp=chrome#IR 🇮🇷 ┇ VLESS-XHTTP-TLS - Ali Monfared ┇ 185.124.175.210
-trojan://3or8t6fj-2tbx-90wb-tnaa-yyxsbu8lsovt@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://04onmxej-d7i8-649l-3dmq-7eqghtp3tmhk@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://3b5qmb3l-uxq4-7rwf-fyix-ja4pkb1w3e1j@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://frsxd73k-5n64-my3i-7qgo-samugeqb1cfe@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

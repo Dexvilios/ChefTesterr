@@ -1,7 +1,7 @@
-trojan://xn3gxxxl-dray-ln8a-iwmu-pjao75jffrf4@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 05:36 ]
-trojan://741bqmxm-2x3p-1ylx-f5z9-59pko22d017n@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://s6bk5ckj-x8nz-uq98-78ip-nhr1goapkukr@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://wy4yi7t8-o44f-3kts-q1p2-7cza54jnngjl@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
+trojan://8ypuctct-idn9-7vuk-9p4z-1ix8uuijsl8y@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://zjnnbo5b-uodr-0g80-w9d9-68c32w0f44f1@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://c28ee61d-0d43-4e69-8e6a-6397ed0ffc03@31.43.191.99:443?type=tcp&security=reality&sni=luminous-vortex.cdn.cachefleet.com&fp=chrome&flow=xtls-rprx-vision&pbk=SHDdd617KLHHb0qlQFOHepeHFl_Ch2i-K7o891uyo2M#ZA 🇿🇦 ┇ VLESS-TCP-RLT - Telkom Internet LTD ┇ 31.43.191.99
 vless://c28ee61d-0d43-4e69-8e6a-6397ed0ffc03@31.43.191.39:443?type=tcp&security=reality&sni=luminous-vortex.cdn.cachefleet.com&fp=qq&flow=xtls-rprx-vision&pbk=SHDdd617KLHHb0qlQFOHepeHFl_Ch2i-K7o891uyo2M#ZA 🇿🇦 ┇ VLESS-TCP-RLT - Telkom Internet LTD ┇ 31.43.191.39
-trojan://bfgxdcc5-bv9h-d70r-ohb5-8ntaxe8p4cfj@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://zz6eq406-ywa6-bmrw-bzca-rampan03zw45@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://4f50njk6-jggo-463j-3f2k-23gaccj0jy27@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://15z2e66z-hwqb-laf1-lv02-xv9ns2saphlg@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
