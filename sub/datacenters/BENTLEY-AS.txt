@@ -1,6 +1,6 @@
-trojan://4f6wtarm-lyg2-qac9-7w2t-h0x5ol3laqib@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-11-15 | 12:57 ]
-trojan://ezrfizkd-7wfv-s09q-1xrl-ylo33ex09tgo@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://n2qtun8u-b9wl-m4ge-hu1b-vrqdv297cbas@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-trojan://humanity@141.133.174.88:443?sni=www.cordweave.com&peer=www.cordweave.com&security=tls#US 🇺🇸 ┇ TROJAN-TCP-TLS - BENTLEY-AS ┇ 141.133.174.88
-trojan://3tyepk2b-ffcg-jxiy-i08t-wh73wy1v1yzb@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://vzapcyoi-vuzv-23c1-l9hb-74fz2kbp7ui6@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://jxj3clfq-wcgq-cdiw-lmr6-050kjxw41c5z@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-02 | 19:16 ]
+trojan://9imuosa0-qsd1-h5y3-68i5-o36j255qwy9x@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://1z75njq0-ab9d-capf-ngci-sbkai1pfj7u0@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+vless://fb721937-6284-4892-9cbd-c3ba2cb66b4a@141.133.207.67:2083?type=xhttp&security=tls&path=/transport/xhttp&sni=141-133-207-67.sslip.io&fp=edge#US 🇺🇸 ┇ VLESS-XHTTP-TLS - BENTLEY-AS ┇ 141.133.207.67
+trojan://389zttp7-w2gk-ok86-lptu-ciegv8h6frnf@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://azva69np-889o-fxkk-ieqd-fahxfeqr6hqf@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

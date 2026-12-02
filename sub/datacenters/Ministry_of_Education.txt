@@ -1,7 +1,7 @@
-trojan://0vqawet0-02bw-jo2v-ijmn-3x24t7mq4yax@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
-trojan://y4kiwbao-w4qc-8tjf-kwwq-a77c3x1ybkt1@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://o6idmqdq-gskz-s6oo-1yi8-mdhz014yp9eg@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
+trojan://jbmxnto5-9pmm-0cfk-k3rd-r3hd4nb3oe5d@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-02 | 19:16 ]
+trojan://wc5t2wv0-94sm-mslu-ien3-pu6zrajdsilt@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://cl7adt6d-n2n6-6l0c-5bwh-99ut6urut9am@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 trojan://MiTiVPN@202.37.33.80:443?sni=ib-bbg--MiTiVPN---MiTiVPN-.Maqror.ir&peer=ib-bbg--MiTiVPN---MiTiVPN-.Maqror.ir&security=tls#NZ 🇳🇿 ┇ TROJAN-TCP-TLS - Ministry of Education ┇ 202.37.33.80
 vless://3b01a777-55e7-49f6-8637-d94ee69607c6@202.37.33.81:443?type=ws&security=tls&path=/id-tksi&sni=m.udemy.com.cyylr.eu.cc&fp=chrome#NZ 🇳🇿 ┇ VLESS-WS-TLS - Ministry of Education ┇ 202.37.33.81
-trojan://ius291cb-mgwk-egx3-q2y5-c8lez0ky5rxy@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://dbik1g02-z6fs-y4wp-8mtx-42a5nmzjjukl@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+trojan://oljut91m-4rln-dngt-zr5h-ozrjuyozs980@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://qbnct9pv-6r2w-5cr9-0dwx-xqshy6pdtqpd@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0

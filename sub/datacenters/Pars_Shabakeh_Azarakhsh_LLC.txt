@@ -1,8 +1,8 @@
-trojan://85ktlxch-vbf4-kgxe-rq75-jdlr6oss6g3v@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-01 | 22:51 ]
-trojan://b3znbq5h-nh2j-mj8s-xz56-pr5tap8uym74@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://l53r01jk-sz4r-l1pi-tryh-guoa1b6b11dk@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-ss://bnVsbDpudWxs@87.107.164.202:51811#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Pars Shabakeh Azarakhsh LLC ┇ 87.107.164.202
-vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gUGFycyBTaGFiYWtlaCBBemFyYWtoc2ggTExDIFx1MjUwNyA4Ny4xMDcuMTA1LjE2MSIsImFkZCI6Ijg3LjEwNy4xMDUuMTYxIiwicG9ydCI6OTk0LCJpZCI6ImNjYzMyZjkyLTA1MDktNDZmZi1iYmVkLWU1ZDAzYjBjNDk2ZCIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii8ifQ
+trojan://obxqi7k6-f0td-4lav-fyvs-63whg6ragwid@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-02 | 19:16 ]
+trojan://olip5mlz-pqrq-g8i9-lxor-y033jpros3ux@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://pc5uqp9i-ltk3-x7e2-ws3c-xiexnqw1cq0h@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1XUy1UTFMgLSBQYXJzIFNoYWJha2VoIEF6YXJha2hzaCBMTEMgXHUyNTA3IDg3LjEwNy41NC4xNTAiLCJhZGQiOiJwYXJzdmRzLmNvbSIsInBvcnQiOjQ0MywiaWQiOiIwM2ZjYzYxOC1iOTNkLTY3OTYtNmFlZC04YTM4Yzk3NWQ1ODEiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsImhvc3QiOiJ0ZWxlZ3JhbS0tLS1jYXNzaXVzdnBuLS0tLTExLnRpbWl2ZTg1MDkud29ya2Vycy5kZXYiLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InRlbGVncmFtLS0tLWNhc3NpdXN2cG4tLS0tMTEudGltaXZlODUwOS53b3JrZXJzLmRldiJ9
-trojan://dqzwhzo4-h8j6-ngst-2nb0-7edqfgmkusmk@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://pr7d4j43-crqm-qjme-r1k9-bpus9c11efdm@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vmess://eyJ2IjoiMiIsInBzIjoiSVIgXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IFx1MjUwNyBWTUVTUy1XUy1OVExTIC0gUGFycyBTaGFiYWtlaCBBemFyYWtoc2ggTExDIFx1MjUwNyA4Ny4xMDcuMTA1LjE2MSIsImFkZCI6Ijg3LjEwNy4xMDUuMTYxIiwicG9ydCI6OTk0LCJpZCI6ImNjYzMyZjkyLTA1MDktNDZmZi1iYmVkLWU1ZDAzYjBjNDk2ZCIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii8ifQ
+ss://bnVsbDpudWxs@87.107.164.202:51811#IR 🇮🇷 ┇ SHADOWSOCKS-TCP-NTLS - Pars Shabakeh Azarakhsh LLC ┇ 87.107.164.202
+trojan://gvdjvdge-kd6v-bmrc-g09o-c7feqd61va7a@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://uybm6i56-19vs-rq4j-uj8p-j2ece5ouuzqu@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
