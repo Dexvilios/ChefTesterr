@@ -1,7 +1,7 @@
-trojan://bvnf7ixv-mxoj-lqo2-qtbl-qivcw7v6k7kj@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-02 | 19:16 ]
-trojan://md1yr2zn-s2tz-qinp-keaa-mdpifadx40iy@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
-trojan://neri7xkl-81dg-o1mx-mo46-o44ott7gnxi3@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
-vless://75b517db-1f97-4bda-a479-863d988c31a0@92.242.165.11:2083?type=ws&security=tls&path=/vless-ws&sni=speedtestmark.com&fp=firefox#FI 🇫🇮 ┇ VLESS-WS-TLS - Karizanta LTD ┇ 92.242.165.11
+trojan://qj3dchfo-k4bp-4p5k-dqng-0j766p7okri9@127.0.0.1:1080?security=tls&type=tcp#[ LAST UPDATE: 2026-12-03 | 16:04 ]
+trojan://re6n8s63-nqr5-a4gq-pc1n-n1tu1r1t5gwn@127.0.0.1:2080?security=tls&type=tcp#「 ✨ Free Internet For All 」 @VPNineh
+trojan://m7f7z46h-lik9-vzt4-gwr3-ux7l5uhqo1rm@127.0.0.1:4080?security=tls&type=tcp#「 ☕ 」
 vless://75b517db-1f97-4bda-a479-863d988c31a0@92.242.165.10:2083?type=ws&security=tls&path=/vless-ws&sni=speedtestmark.com&fp=random#FI 🇫🇮 ┇ VLESS-WS-TLS - Karizanta LTD ┇ 92.242.165.10
-trojan://ax09eego-g193-ubjs-pild-kapjdgxzoxna@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
-trojan://62vcwrrk-4cqm-vph6-zr9s-3aqs7w1day12@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
+vless://75b517db-1f97-4bda-a479-863d988c31a0@92.242.165.11:2083?type=ws&security=tls&path=/vless-ws&sni=speedtestmark.com&fp=chrome#FI 🇫🇮 ┇ VLESS-WS-TLS - Karizanta LTD ┇ 92.242.165.11
+trojan://vyp3a124-fo59-k49i-tvyz-7lar7k6cjhud@127.0.0.1:8080?security=tls&type=tcp#❤️ Your Daily Dose of Proxies @VPNineh
+trojan://h9gtrr43-bcjn-7nmw-f8xt-ea55yem9mu2b@127.0.0.1:8081?security=tls&type=tcp#</> Collector v6.0.0
