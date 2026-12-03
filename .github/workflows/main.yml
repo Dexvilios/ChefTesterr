@@ -1,4 +1,4 @@
-name: V2Ray Config Collector
+name: Config Collector
 
 on:
   schedule:
